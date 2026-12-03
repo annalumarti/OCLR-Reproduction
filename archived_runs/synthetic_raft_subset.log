@@ -1,0 +1,1681 @@
+[2026-12-03 01:44:28] ========================================================================
+[2026-12-03 01:44:28] SYNTHETIC SUBSET RAFT FLOW GENERATION STARTED
+[2026-12-03 01:44:28] Python: <USER_HOME>\anaconda3\envs\oclr\python.exe
+[2026-12-03 01:44:28] Project: <PROJECT_ROOT>
+[2026-12-03 01:44:28] Synthetic root: <PROJECT_ROOT>\data\Synthetic
+[2026-12-03 01:44:28] ========================================================================
+[2026-12-03 01:44:28] TRAIN manifest: 300 sequences
+[2026-12-03 01:44:28] VAL manifest: 30 sequences
+[2026-12-03 01:44:28] TOTAL requested sequences: 330
+[2026-12-03 01:44:28] ========================================================================
+[2026-12-03 01:44:28] 
+[2026-12-03 01:44:28] ------------------------------------------------------------------------
+[2026-12-03 01:44:28] STARTING SYNTHETIC TRAIN SET
+[2026-12-03 01:44:28] Sequences: 300
+[2026-12-03 01:44:28] Images: <PROJECT_ROOT>\data\Synthetic\Syn-train\JPEGImages
+[2026-12-03 01:44:28] ------------------------------------------------------------------------
+[2026-12-03 01:44:28] [GLOBAL 1/330] [TRAIN 1/300] 1rhp00fdejt7a8pfpzh: 30 frames, 29 flows per direction
+[2026-12-03 01:44:28] START train/1rhp00fdejt7a8pfpzh forward: target 29 flows
+[2026-12-03 01:44:38] DONE train/1rhp00fdejt7a8pfpzh forward: 29/29 | direction 10.3s | total 0.2 min
+[2026-12-03 01:44:40] START train/1rhp00fdejt7a8pfpzh backward: target 29 flows
+[2026-12-03 01:44:47] DONE train/1rhp00fdejt7a8pfpzh backward: 29/29 | direction 7.1s | total 0.3 min
+[2026-12-03 01:44:49] [GLOBAL 2/330] [TRAIN 2/300] 1rhp00dk730b8yd7yth: 30 frames, 29 flows per direction
+[2026-12-03 01:44:49] START train/1rhp00dk730b8yd7yth forward: target 29 flows
+[2026-12-03 01:44:58] DONE train/1rhp00dk730b8yd7yth forward: 29/29 | direction 9.0s | total 0.5 min
+[2026-12-03 01:45:00] START train/1rhp00dk730b8yd7yth backward: target 29 flows
+[2026-12-03 01:45:08] DONE train/1rhp00dk730b8yd7yth backward: 29/29 | direction 7.7s | total 0.7 min
+[2026-12-03 01:45:10] [GLOBAL 3/330] [TRAIN 3/300] 1hhp00avpc7mqp8cfkk: 30 frames, 29 flows per direction
+[2026-12-03 01:45:10] START train/1hhp00avpc7mqp8cfkk forward: target 29 flows
+[2026-12-03 01:45:17] DONE train/1hhp00avpc7mqp8cfkk forward: 29/29 | direction 7.4s | total 0.8 min
+[2026-12-03 01:45:19] START train/1hhp00avpc7mqp8cfkk backward: target 29 flows
+[2026-12-03 01:45:29] DONE train/1hhp00avpc7mqp8cfkk backward: 29/29 | direction 10.1s | total 1.0 min
+[2026-12-03 01:45:31] [GLOBAL 4/330] [TRAIN 4/300] 1hhr00df0o2e13olcpm: 30 frames, 29 flows per direction
+[2026-12-03 01:45:31] START train/1hhr00df0o2e13olcpm forward: target 29 flows
+[2026-12-03 01:45:39] DONE train/1hhr00df0o2e13olcpm forward: 29/29 | direction 7.3s | total 1.2 min
+[2026-12-03 01:45:41] START train/1hhr00df0o2e13olcpm backward: target 29 flows
+[2026-12-03 01:45:48] DONE train/1hhr00df0o2e13olcpm backward: 29/29 | direction 7.7s | total 1.3 min
+[2026-12-03 01:45:50] [GLOBAL 5/330] [TRAIN 5/300] 1hhr00dqy7bf0f6002i: 30 frames, 29 flows per direction
+[2026-12-03 01:45:50] START train/1hhr00dqy7bf0f6002i forward: target 29 flows
+[2026-12-03 01:45:58] DONE train/1hhr00dqy7bf0f6002i forward: 29/29 | direction 8.2s | total 1.5 min
+[2026-12-03 01:46:00] START train/1hhr00dqy7bf0f6002i backward: target 29 flows
+[2026-12-03 01:46:07] DONE train/1hhr00dqy7bf0f6002i backward: 29/29 | direction 7.1s | total 1.7 min
+[2026-12-03 01:46:09] [GLOBAL 6/330] [TRAIN 6/300] 1rhr00ev5kfuzea3cm0: 30 frames, 29 flows per direction
+[2026-12-03 01:46:09] START train/1rhr00ev5kfuzea3cm0 forward: target 29 flows
+[2026-12-03 01:46:17] DONE train/1rhr00ev5kfuzea3cm0 forward: 29/29 | direction 7.3s | total 1.8 min
+[2026-12-03 01:46:19] START train/1rhr00ev5kfuzea3cm0 backward: target 29 flows
+[2026-12-03 01:46:26] DONE train/1rhr00ev5kfuzea3cm0 backward: 29/29 | direction 7.4s | total 2.0 min
+[2026-12-03 01:46:28] [GLOBAL 7/330] [TRAIN 7/300] 1rtp00adgq0t9q3y67j: 30 frames, 29 flows per direction
+[2026-12-03 01:46:28] START train/1rtp00adgq0t9q3y67j forward: target 29 flows
+[2026-12-03 01:46:36] DONE train/1rtp00adgq0t9q3y67j forward: 29/29 | direction 8.3s | total 2.1 min
+[2026-12-03 01:46:38] START train/1rtp00adgq0t9q3y67j backward: target 29 flows
+[2026-12-03 01:46:48] DONE train/1rtp00adgq0t9q3y67j backward: 29/29 | direction 9.4s | total 2.3 min
+[2026-12-03 01:46:50] [GLOBAL 8/330] [TRAIN 8/300] 1rtp00fihvkt8nbioac: 30 frames, 29 flows per direction
+[2026-12-03 01:46:50] START train/1rtp00fihvkt8nbioac forward: target 29 flows
+[2026-12-03 01:47:00] DONE train/1rtp00fihvkt8nbioac forward: 29/29 | direction 10.2s | total 2.5 min
+[2026-12-03 01:47:02] START train/1rtp00fihvkt8nbioac backward: target 29 flows
+[2026-12-03 01:47:19] DONE train/1rtp00fihvkt8nbioac backward: 29/29 | direction 17.4s | total 2.9 min
+[2026-12-03 01:47:21] [GLOBAL 9/330] [TRAIN 9/300] 1hhp00c6mse6bbu772z: 30 frames, 29 flows per direction
+[2026-12-03 01:47:21] START train/1hhp00c6mse6bbu772z forward: target 29 flows
+[2026-12-03 01:47:33] DONE train/1hhp00c6mse6bbu772z forward: 29/29 | direction 11.0s | total 3.1 min
+[2026-12-03 01:47:35] START train/1hhp00c6mse6bbu772z backward: target 29 flows
+[2026-12-03 01:47:43] DONE train/1hhp00c6mse6bbu772z backward: 29/29 | direction 8.7s | total 3.3 min
+[2026-12-03 01:47:45] [GLOBAL 10/330] [TRAIN 10/300] 1htp00covzqmx9ec5rx: 30 frames, 29 flows per direction
+[2026-12-03 01:47:45] START train/1htp00covzqmx9ec5rx forward: target 29 flows
+[2026-12-03 01:47:54] DONE train/1htp00covzqmx9ec5rx forward: 29/29 | direction 9.2s | total 3.4 min
+[2026-12-03 01:47:56] START train/1htp00covzqmx9ec5rx backward: target 29 flows
+[2026-12-03 01:48:07] DONE train/1htp00covzqmx9ec5rx backward: 29/29 | direction 10.7s | total 3.7 min
+[2026-12-03 01:48:09] [GLOBAL 11/330] [TRAIN 11/300] 1htr00dglscuzga8ga4: 30 frames, 29 flows per direction
+[2026-12-03 01:48:09] START train/1htr00dglscuzga8ga4 forward: target 29 flows
+[2026-12-03 01:48:17] DONE train/1htr00dglscuzga8ga4 forward: 29/29 | direction 8.0s | total 3.8 min
+[2026-12-03 01:48:19] START train/1htr00dglscuzga8ga4 backward: target 29 flows
+[2026-12-03 01:48:29] DONE train/1htr00dglscuzga8ga4 backward: 29/29 | direction 9.6s | total 4.0 min
+[2026-12-03 01:48:31] [GLOBAL 12/330] [TRAIN 12/300] 1rtr00db8r4qwm1zkea: 30 frames, 29 flows per direction
+[2026-12-03 01:48:31] START train/1rtr00db8r4qwm1zkea forward: target 29 flows
+[2026-12-03 01:48:39] DONE train/1rtr00db8r4qwm1zkea forward: 29/29 | direction 8.5s | total 4.2 min
+[2026-12-03 01:48:41] START train/1rtr00db8r4qwm1zkea backward: target 29 flows
+[2026-12-03 01:48:50] DONE train/1rtr00db8r4qwm1zkea backward: 29/29 | direction 8.5s | total 4.4 min
+[2026-12-03 01:48:52] [GLOBAL 13/330] [TRAIN 13/300] 1htr00eyi2d1herpmps: 30 frames, 29 flows per direction
+[2026-12-03 01:48:52] START train/1htr00eyi2d1herpmps forward: target 29 flows
+[2026-12-03 01:49:00] DONE train/1htr00eyi2d1herpmps forward: 29/29 | direction 8.1s | total 4.5 min
+[2026-12-03 01:49:02] START train/1htr00eyi2d1herpmps backward: target 29 flows
+[2026-12-03 01:49:11] DONE train/1htr00eyi2d1herpmps backward: 29/29 | direction 8.7s | total 4.7 min
+[2026-12-03 01:49:13] [GLOBAL 14/330] [TRAIN 14/300] 1htp00ftofclrfqv2xj: 30 frames, 29 flows per direction
+[2026-12-03 01:49:13] START train/1htp00ftofclrfqv2xj forward: target 29 flows
+[2026-12-03 01:49:21] DONE train/1htp00ftofclrfqv2xj forward: 29/29 | direction 8.3s | total 4.9 min
+[2026-12-03 01:49:23] START train/1htp00ftofclrfqv2xj backward: target 29 flows
+[2026-12-03 01:49:32] DONE train/1htp00ftofclrfqv2xj backward: 29/29 | direction 8.7s | total 5.1 min
+[2026-12-03 01:49:34] [GLOBAL 15/330] [TRAIN 15/300] 1rtr00bypp4yunskpsa: 30 frames, 29 flows per direction
+[2026-12-03 01:49:34] START train/1rtr00bypp4yunskpsa forward: target 29 flows
+[2026-12-03 01:49:42] DONE train/1rtr00bypp4yunskpsa forward: 29/29 | direction 8.5s | total 5.2 min
+[2026-12-03 01:49:44] START train/1rtr00bypp4yunskpsa backward: target 29 flows
+[2026-12-03 01:49:52] DONE train/1rtr00bypp4yunskpsa backward: 29/29 | direction 8.3s | total 5.4 min
+[2026-12-03 01:49:54] [GLOBAL 16/330] [TRAIN 16/300] 1htr00burr262hxyzn9: 30 frames, 29 flows per direction
+[2026-12-03 01:49:54] START train/1htr00burr262hxyzn9 forward: target 29 flows
+[2026-12-03 01:50:03] DONE train/1htr00burr262hxyzn9 forward: 29/29 | direction 8.5s | total 5.6 min
+[2026-12-03 01:50:05] START train/1htr00burr262hxyzn9 backward: target 29 flows
+[2026-12-03 01:50:14] DONE train/1htr00burr262hxyzn9 backward: 29/29 | direction 8.6s | total 5.8 min
+[2026-12-03 01:50:16] [GLOBAL 17/330] [TRAIN 17/300] 1rtr00d18dcipiyf26v: 30 frames, 29 flows per direction
+[2026-12-03 01:50:16] START train/1rtr00d18dcipiyf26v forward: target 29 flows
+[2026-12-03 01:50:24] DONE train/1rtr00d18dcipiyf26v forward: 29/29 | direction 8.3s | total 5.9 min
+[2026-12-03 01:50:26] START train/1rtr00d18dcipiyf26v backward: target 29 flows
+[2026-12-03 01:50:34] DONE train/1rtr00d18dcipiyf26v backward: 29/29 | direction 8.4s | total 6.1 min
+[2026-12-03 01:50:36] [GLOBAL 18/330] [TRAIN 18/300] 1htp00dlc56r9ppm05v: 30 frames, 29 flows per direction
+[2026-12-03 01:50:36] START train/1htp00dlc56r9ppm05v forward: target 29 flows
+[2026-12-03 01:50:44] DONE train/1htp00dlc56r9ppm05v forward: 29/29 | direction 8.2s | total 6.3 min
+[2026-12-03 01:50:46] START train/1htp00dlc56r9ppm05v backward: target 29 flows
+[2026-12-03 01:50:55] DONE train/1htp00dlc56r9ppm05v backward: 29/29 | direction 8.4s | total 6.5 min
+[2026-12-03 01:50:57] [GLOBAL 19/330] [TRAIN 19/300] 1hhp00azzxvshkoq0or: 30 frames, 29 flows per direction
+[2026-12-03 01:50:57] START train/1hhp00azzxvshkoq0or forward: target 29 flows
+[2026-12-03 01:51:05] DONE train/1hhp00azzxvshkoq0or forward: 29/29 | direction 7.9s | total 6.6 min
+[2026-12-03 01:51:07] START train/1hhp00azzxvshkoq0or backward: target 29 flows
+[2026-12-03 01:51:15] DONE train/1hhp00azzxvshkoq0or backward: 29/29 | direction 8.2s | total 6.8 min
+[2026-12-03 01:51:17] [GLOBAL 20/330] [TRAIN 20/300] 1hhr00f9mp5y2p1e7bx: 30 frames, 29 flows per direction
+[2026-12-03 01:51:17] START train/1hhr00f9mp5y2p1e7bx forward: target 29 flows
+[2026-12-03 01:51:25] DONE train/1hhr00f9mp5y2p1e7bx forward: 29/29 | direction 8.2s | total 7.0 min
+[2026-12-03 01:51:27] START train/1hhr00f9mp5y2p1e7bx backward: target 29 flows
+[2026-12-03 01:51:35] DONE train/1hhr00f9mp5y2p1e7bx backward: 29/29 | direction 8.1s | total 7.1 min
+[2026-12-03 01:51:37] [GLOBAL 21/330] [TRAIN 21/300] 1rtp00az6kup8fu6zmh: 30 frames, 29 flows per direction
+[2026-12-03 01:51:37] START train/1rtp00az6kup8fu6zmh forward: target 29 flows
+[2026-12-03 01:51:45] DONE train/1rtp00az6kup8fu6zmh forward: 29/29 | direction 7.6s | total 7.3 min
+[2026-12-03 01:51:47] START train/1rtp00az6kup8fu6zmh backward: target 29 flows
+[2026-12-03 01:51:55] DONE train/1rtp00az6kup8fu6zmh backward: 29/29 | direction 8.1s | total 7.5 min
+[2026-12-03 01:51:57] [GLOBAL 22/330] [TRAIN 22/300] 1rhp00d9bsm59cz3d1j: 30 frames, 29 flows per direction
+[2026-12-03 01:51:57] START train/1rhp00d9bsm59cz3d1j forward: target 29 flows
+[2026-12-03 01:52:05] DONE train/1rhp00d9bsm59cz3d1j forward: 29/29 | direction 8.5s | total 7.6 min
+[2026-12-03 01:52:07] START train/1rhp00d9bsm59cz3d1j backward: target 29 flows
+[2026-12-03 01:52:16] DONE train/1rhp00d9bsm59cz3d1j backward: 29/29 | direction 8.2s | total 7.8 min
+[2026-12-03 01:52:18] [GLOBAL 23/330] [TRAIN 23/300] 1rtr00dpo78hdvdrjet: 30 frames, 29 flows per direction
+[2026-12-03 01:52:18] START train/1rtr00dpo78hdvdrjet forward: target 29 flows
+[2026-12-03 01:52:26] DONE train/1rtr00dpo78hdvdrjet forward: 29/29 | direction 8.1s | total 8.0 min
+[2026-12-03 01:52:28] START train/1rtr00dpo78hdvdrjet backward: target 29 flows
+[2026-12-03 01:52:36] DONE train/1rtr00dpo78hdvdrjet backward: 29/29 | direction 8.0s | total 8.1 min
+[2026-12-03 01:52:38] [GLOBAL 24/330] [TRAIN 24/300] 1htr00dnqdyb4smct7e: 30 frames, 29 flows per direction
+[2026-12-03 01:52:38] START train/1htr00dnqdyb4smct7e forward: target 29 flows
+[2026-12-03 01:52:46] DONE train/1htr00dnqdyb4smct7e forward: 29/29 | direction 7.9s | total 8.3 min
+[2026-12-03 01:52:48] START train/1htr00dnqdyb4smct7e backward: target 29 flows
+[2026-12-03 01:52:56] DONE train/1htr00dnqdyb4smct7e backward: 29/29 | direction 8.1s | total 8.5 min
+[2026-12-03 01:52:58] [GLOBAL 25/330] [TRAIN 25/300] 1rtp00evgbji5gavext: 30 frames, 29 flows per direction
+[2026-12-03 01:52:58] START train/1rtp00evgbji5gavext forward: target 29 flows
+[2026-12-03 01:53:05] DONE train/1rtp00evgbji5gavext forward: 29/29 | direction 7.7s | total 8.6 min
+[2026-12-03 01:53:07] START train/1rtp00evgbji5gavext backward: target 29 flows
+[2026-12-03 01:53:16] DONE train/1rtp00evgbji5gavext backward: 29/29 | direction 8.5s | total 8.8 min
+[2026-12-03 01:53:18] [GLOBAL 26/330] [TRAIN 26/300] 1htp00bn472iowikmfu: 30 frames, 29 flows per direction
+[2026-12-03 01:53:18] START train/1htp00bn472iowikmfu forward: target 29 flows
+[2026-12-03 01:53:25] DONE train/1htp00bn472iowikmfu forward: 29/29 | direction 7.2s | total 9.0 min
+[2026-12-03 01:53:27] START train/1htp00bn472iowikmfu backward: target 29 flows
+[2026-12-03 01:53:35] DONE train/1htp00bn472iowikmfu backward: 29/29 | direction 7.9s | total 9.1 min
+[2026-12-03 01:53:37] [GLOBAL 27/330] [TRAIN 27/300] 1rtr00bcy5p4eczfs1g: 30 frames, 29 flows per direction
+[2026-12-03 01:53:37] START train/1rtr00bcy5p4eczfs1g forward: target 29 flows
+[2026-12-03 01:53:45] DONE train/1rtr00bcy5p4eczfs1g forward: 29/29 | direction 7.6s | total 9.3 min
+[2026-12-03 01:53:47] START train/1rtr00bcy5p4eczfs1g backward: target 29 flows
+[2026-12-03 01:53:55] DONE train/1rtr00bcy5p4eczfs1g backward: 29/29 | direction 8.0s | total 9.5 min
+[2026-12-03 01:53:57] [GLOBAL 28/330] [TRAIN 28/300] 1htp00d7190p53c4yw9: 30 frames, 29 flows per direction
+[2026-12-03 01:53:57] START train/1htp00d7190p53c4yw9 forward: target 29 flows
+[2026-12-03 01:54:04] DONE train/1htp00d7190p53c4yw9 forward: 29/29 | direction 7.4s | total 9.6 min
+[2026-12-03 01:54:06] START train/1htp00d7190p53c4yw9 backward: target 29 flows
+[2026-12-03 01:54:14] DONE train/1htp00d7190p53c4yw9 backward: 29/29 | direction 7.6s | total 9.8 min
+[2026-12-03 01:54:16] [GLOBAL 29/330] [TRAIN 29/300] 1htr00d76upuzav7icu: 30 frames, 29 flows per direction
+[2026-12-03 01:54:16] START train/1htr00d76upuzav7icu forward: target 29 flows
+[2026-12-03 01:54:23] DONE train/1htr00d76upuzav7icu forward: 29/29 | direction 7.6s | total 9.9 min
+[2026-12-03 01:54:25] START train/1htr00d76upuzav7icu backward: target 29 flows
+[2026-12-03 01:54:34] DONE train/1htr00d76upuzav7icu backward: 29/29 | direction 8.5s | total 10.1 min
+[2026-12-03 01:54:36] [GLOBAL 30/330] [TRAIN 30/300] 1htr00cn90wgc67dosn: 30 frames, 29 flows per direction
+[2026-12-03 01:54:36] START train/1htr00cn90wgc67dosn forward: target 29 flows
+[2026-12-03 01:54:43] DONE train/1htr00cn90wgc67dosn forward: 29/29 | direction 7.1s | total 10.3 min
+[2026-12-03 01:54:45] START train/1htr00cn90wgc67dosn backward: target 29 flows
+[2026-12-03 01:54:53] DONE train/1htr00cn90wgc67dosn backward: 29/29 | direction 8.2s | total 10.4 min
+[2026-12-03 01:54:55] [GLOBAL 31/330] [TRAIN 31/300] 1rtr00emid7d3giaylf: 30 frames, 29 flows per direction
+[2026-12-03 01:54:55] START train/1rtr00emid7d3giaylf forward: target 29 flows
+[2026-12-03 01:55:02] DONE train/1rtr00emid7d3giaylf forward: 29/29 | direction 7.2s | total 10.6 min
+[2026-12-03 01:55:04] START train/1rtr00emid7d3giaylf backward: target 29 flows
+[2026-12-03 01:55:12] DONE train/1rtr00emid7d3giaylf backward: 29/29 | direction 7.8s | total 10.7 min
+[2026-12-03 01:55:14] [GLOBAL 32/330] [TRAIN 32/300] 1hhp00fa8an2bg8kyy2: 30 frames, 29 flows per direction
+[2026-12-03 01:55:14] START train/1hhp00fa8an2bg8kyy2 forward: target 29 flows
+[2026-12-03 01:55:22] DONE train/1hhp00fa8an2bg8kyy2 forward: 29/29 | direction 7.5s | total 10.9 min
+[2026-12-03 01:55:24] START train/1hhp00fa8an2bg8kyy2 backward: target 29 flows
+[2026-12-03 01:55:31] DONE train/1hhp00fa8an2bg8kyy2 backward: 29/29 | direction 7.7s | total 11.1 min
+[2026-12-03 01:55:33] [GLOBAL 33/330] [TRAIN 33/300] 1htr00dyv5ajcjh41mr: 30 frames, 29 flows per direction
+[2026-12-03 01:55:33] START train/1htr00dyv5ajcjh41mr forward: target 29 flows
+[2026-12-03 01:55:41] DONE train/1htr00dyv5ajcjh41mr forward: 29/29 | direction 7.5s | total 11.2 min
+[2026-12-03 01:55:43] START train/1htr00dyv5ajcjh41mr backward: target 29 flows
+[2026-12-03 01:55:51] DONE train/1htr00dyv5ajcjh41mr backward: 29/29 | direction 8.2s | total 11.4 min
+[2026-12-03 01:55:53] [GLOBAL 34/330] [TRAIN 34/300] 1htp00e01wr1p2lgrlo: 30 frames, 29 flows per direction
+[2026-12-03 01:55:53] START train/1htp00e01wr1p2lgrlo forward: target 29 flows
+[2026-12-03 01:56:00] DONE train/1htp00e01wr1p2lgrlo forward: 29/29 | direction 7.4s | total 11.5 min
+[2026-12-03 01:56:02] START train/1htp00e01wr1p2lgrlo backward: target 29 flows
+[2026-12-03 01:56:10] DONE train/1htp00e01wr1p2lgrlo backward: 29/29 | direction 7.8s | total 11.7 min
+[2026-12-03 01:56:12] [GLOBAL 35/330] [TRAIN 35/300] 1htp00buplgxke8yuf5: 30 frames, 29 flows per direction
+[2026-12-03 01:56:12] START train/1htp00buplgxke8yuf5 forward: target 29 flows
+[2026-12-03 01:56:21] DONE train/1htp00buplgxke8yuf5 forward: 29/29 | direction 8.4s | total 11.9 min
+[2026-12-03 01:56:23] START train/1htp00buplgxke8yuf5 backward: target 29 flows
+[2026-12-03 01:56:30] DONE train/1htp00buplgxke8yuf5 backward: 29/29 | direction 7.7s | total 12.0 min
+[2026-12-03 01:56:32] [GLOBAL 36/330] [TRAIN 36/300] 1htr00dnp53uyy0x96x: 30 frames, 29 flows per direction
+[2026-12-03 01:56:32] START train/1htr00dnp53uyy0x96x forward: target 29 flows
+[2026-12-03 01:56:40] DONE train/1htr00dnp53uyy0x96x forward: 29/29 | direction 7.5s | total 12.2 min
+[2026-12-03 01:56:42] START train/1htr00dnp53uyy0x96x backward: target 29 flows
+[2026-12-03 01:56:50] DONE train/1htr00dnp53uyy0x96x backward: 29/29 | direction 7.9s | total 12.4 min
+[2026-12-03 01:56:52] [GLOBAL 37/330] [TRAIN 37/300] 1htp00flpukf3wd8o5i: 30 frames, 29 flows per direction
+[2026-12-03 01:56:52] START train/1htp00flpukf3wd8o5i forward: target 29 flows
+[2026-12-03 01:56:59] DONE train/1htp00flpukf3wd8o5i forward: 29/29 | direction 7.5s | total 12.5 min
+[2026-12-03 01:57:01] START train/1htp00flpukf3wd8o5i backward: target 29 flows
+[2026-12-03 01:57:09] DONE train/1htp00flpukf3wd8o5i backward: 29/29 | direction 7.5s | total 12.7 min
+[2026-12-03 01:57:11] [GLOBAL 38/330] [TRAIN 38/300] 1hhr00cq5a3huiw1elo: 30 frames, 29 flows per direction
+[2026-12-03 01:57:11] START train/1hhr00cq5a3huiw1elo forward: target 29 flows
+[2026-12-03 01:57:19] DONE train/1hhr00cq5a3huiw1elo forward: 29/29 | direction 7.8s | total 12.8 min
+[2026-12-03 01:57:21] START train/1hhr00cq5a3huiw1elo backward: target 29 flows
+[2026-12-03 01:57:29] DONE train/1hhr00cq5a3huiw1elo backward: 29/29 | direction 8.0s | total 13.0 min
+[2026-12-03 01:57:31] [GLOBAL 39/330] [TRAIN 39/300] 1hhp00d6m8vfv15fa1y: 30 frames, 29 flows per direction
+[2026-12-03 01:57:31] START train/1hhp00d6m8vfv15fa1y forward: target 29 flows
+[2026-12-03 01:57:38] DONE train/1hhp00d6m8vfv15fa1y forward: 29/29 | direction 7.5s | total 13.2 min
+[2026-12-03 01:57:40] START train/1hhp00d6m8vfv15fa1y backward: target 29 flows
+[2026-12-03 01:57:48] DONE train/1hhp00d6m8vfv15fa1y backward: 29/29 | direction 8.0s | total 13.3 min
+[2026-12-03 01:57:50] [GLOBAL 40/330] [TRAIN 40/300] 1rtr00brc3su0zap8ck: 30 frames, 29 flows per direction
+[2026-12-03 01:57:50] START train/1rtr00brc3su0zap8ck forward: target 29 flows
+[2026-12-03 01:57:58] DONE train/1rtr00brc3su0zap8ck forward: 29/29 | direction 7.5s | total 13.5 min
+[2026-12-03 01:58:00] START train/1rtr00brc3su0zap8ck backward: target 29 flows
+[2026-12-03 01:58:08] DONE train/1rtr00brc3su0zap8ck backward: 29/29 | direction 7.9s | total 13.7 min
+[2026-12-03 01:58:10] [GLOBAL 41/330] [TRAIN 41/300] 1htr00bmsyjkzlob3vx: 30 frames, 29 flows per direction
+[2026-12-03 01:58:10] START train/1htr00bmsyjkzlob3vx forward: target 29 flows
+[2026-12-03 01:58:17] DONE train/1htr00bmsyjkzlob3vx forward: 29/29 | direction 7.7s | total 13.8 min
+[2026-12-03 01:58:19] START train/1htr00bmsyjkzlob3vx backward: target 29 flows
+[2026-12-03 01:58:27] DONE train/1htr00bmsyjkzlob3vx backward: 29/29 | direction 8.0s | total 14.0 min
+[2026-12-03 01:58:29] [GLOBAL 42/330] [TRAIN 42/300] 1htp00e8isyapl4qg2f: 30 frames, 29 flows per direction
+[2026-12-03 01:58:29] START train/1htp00e8isyapl4qg2f forward: target 29 flows
+[2026-12-03 01:58:37] DONE train/1htp00e8isyapl4qg2f forward: 29/29 | direction 7.6s | total 14.2 min
+[2026-12-03 01:58:39] START train/1htp00e8isyapl4qg2f backward: target 29 flows
+[2026-12-03 01:58:47] DONE train/1htp00e8isyapl4qg2f backward: 29/29 | direction 7.8s | total 14.3 min
+[2026-12-03 01:58:49] [GLOBAL 43/330] [TRAIN 43/300] 1rtp00ee7yvjd5b2lln: 30 frames, 29 flows per direction
+[2026-12-03 01:58:49] START train/1rtp00ee7yvjd5b2lln forward: target 29 flows
+[2026-12-03 01:58:57] DONE train/1rtp00ee7yvjd5b2lln forward: 29/29 | direction 7.8s | total 14.5 min
+[2026-12-03 01:58:59] START train/1rtp00ee7yvjd5b2lln backward: target 29 flows
+[2026-12-03 01:59:07] DONE train/1rtp00ee7yvjd5b2lln backward: 29/29 | direction 7.9s | total 14.7 min
+[2026-12-03 01:59:09] [GLOBAL 44/330] [TRAIN 44/300] 1htr00bjhue5xubm1ha: 30 frames, 29 flows per direction
+[2026-12-03 01:59:09] START train/1htr00bjhue5xubm1ha forward: target 29 flows
+[2026-12-03 01:59:16] DONE train/1htr00bjhue5xubm1ha forward: 29/29 | direction 7.6s | total 14.8 min
+[2026-12-03 01:59:18] START train/1htr00bjhue5xubm1ha backward: target 29 flows
+[2026-12-03 01:59:27] DONE train/1htr00bjhue5xubm1ha backward: 29/29 | direction 8.5s | total 15.0 min
+[2026-12-03 01:59:29] [GLOBAL 45/330] [TRAIN 45/300] 1hhr00a1gmuu5m0mx3d: 30 frames, 29 flows per direction
+[2026-12-03 01:59:29] START train/1hhr00a1gmuu5m0mx3d forward: target 29 flows
+[2026-12-03 01:59:37] DONE train/1hhr00a1gmuu5m0mx3d forward: 29/29 | direction 8.1s | total 15.2 min
+[2026-12-03 01:59:39] START train/1hhr00a1gmuu5m0mx3d backward: target 29 flows
+[2026-12-03 01:59:47] DONE train/1hhr00a1gmuu5m0mx3d backward: 29/29 | direction 8.3s | total 15.3 min
+[2026-12-03 01:59:49] [GLOBAL 46/330] [TRAIN 46/300] 1rtr00fceejk1lui6sy: 30 frames, 29 flows per direction
+[2026-12-03 01:59:49] START train/1rtr00fceejk1lui6sy forward: target 29 flows
+[2026-12-03 01:59:57] DONE train/1rtr00fceejk1lui6sy forward: 29/29 | direction 7.9s | total 15.5 min
+[2026-12-03 01:59:59] START train/1rtr00fceejk1lui6sy backward: target 29 flows
+[2026-12-03 02:00:08] DONE train/1rtr00fceejk1lui6sy backward: 29/29 | direction 9.0s | total 15.7 min
+[2026-12-03 02:00:10] [GLOBAL 47/330] [TRAIN 47/300] 1htr00c9cf3een3yjwk: 30 frames, 29 flows per direction
+[2026-12-03 02:00:10] START train/1htr00c9cf3een3yjwk forward: target 29 flows
+[2026-12-03 02:00:18] DONE train/1htr00c9cf3een3yjwk forward: 29/29 | direction 7.9s | total 15.8 min
+[2026-12-03 02:00:20] START train/1htr00c9cf3een3yjwk backward: target 29 flows
+[2026-12-03 02:00:28] DONE train/1htr00c9cf3een3yjwk backward: 29/29 | direction 8.0s | total 16.0 min
+[2026-12-03 02:00:30] [GLOBAL 48/330] [TRAIN 48/300] 1rhp00evjj71rflapcc: 30 frames, 29 flows per direction
+[2026-12-03 02:00:30] START train/1rhp00evjj71rflapcc forward: target 29 flows
+[2026-12-03 02:00:38] DONE train/1rhp00evjj71rflapcc forward: 29/29 | direction 7.6s | total 16.2 min
+[2026-12-03 02:00:40] START train/1rhp00evjj71rflapcc backward: target 29 flows
+[2026-12-03 02:00:48] DONE train/1rhp00evjj71rflapcc backward: 29/29 | direction 8.0s | total 16.3 min
+[2026-12-03 02:00:50] [GLOBAL 49/330] [TRAIN 49/300] 1htr00fmgf2om8p4o74: 30 frames, 29 flows per direction
+[2026-12-03 02:00:50] START train/1htr00fmgf2om8p4o74 forward: target 29 flows
+[2026-12-03 02:00:58] DONE train/1htr00fmgf2om8p4o74 forward: 29/29 | direction 8.1s | total 16.5 min
+[2026-12-03 02:01:00] START train/1htr00fmgf2om8p4o74 backward: target 29 flows
+[2026-12-03 02:01:08] DONE train/1htr00fmgf2om8p4o74 backward: 29/29 | direction 8.0s | total 16.7 min
+[2026-12-03 02:01:10] [GLOBAL 50/330] [TRAIN 50/300] 1htr00br9ak1ergc9nw: 30 frames, 29 flows per direction
+[2026-12-03 02:01:10] START train/1htr00br9ak1ergc9nw forward: target 29 flows
+[2026-12-03 02:01:17] DONE train/1htr00br9ak1ergc9nw forward: 29/29 | direction 7.4s | total 16.8 min
+[2026-12-03 02:01:19] START train/1htr00br9ak1ergc9nw backward: target 29 flows
+[2026-12-03 02:01:28] DONE train/1htr00br9ak1ergc9nw backward: 29/29 | direction 8.3s | total 17.0 min
+[2026-12-03 02:01:30] [GLOBAL 51/330] [TRAIN 51/300] 1htp00eu52y688f6795: 30 frames, 29 flows per direction
+[2026-12-03 02:01:30] START train/1htp00eu52y688f6795 forward: target 29 flows
+[2026-12-03 02:01:37] DONE train/1htp00eu52y688f6795 forward: 29/29 | direction 7.8s | total 17.2 min
+[2026-12-03 02:01:39] START train/1htp00eu52y688f6795 backward: target 29 flows
+[2026-12-03 02:01:49] DONE train/1htp00eu52y688f6795 backward: 29/29 | direction 9.2s | total 17.3 min
+[2026-12-03 02:01:51] [GLOBAL 52/330] [TRAIN 52/300] 1hhp00fnmasfernd09h: 30 frames, 29 flows per direction
+[2026-12-03 02:01:51] START train/1hhp00fnmasfernd09h forward: target 29 flows
+[2026-12-03 02:01:59] DONE train/1hhp00fnmasfernd09h forward: 29/29 | direction 7.9s | total 17.5 min
+[2026-12-03 02:02:01] START train/1hhp00fnmasfernd09h backward: target 29 flows
+[2026-12-03 02:02:09] DONE train/1hhp00fnmasfernd09h backward: 29/29 | direction 8.1s | total 17.7 min
+[2026-12-03 02:02:11] [GLOBAL 53/330] [TRAIN 53/300] 1rhr00eeniqu172uyga: 30 frames, 29 flows per direction
+[2026-12-03 02:02:11] START train/1rhr00eeniqu172uyga forward: target 29 flows
+[2026-12-03 02:02:19] DONE train/1rhr00eeniqu172uyga forward: 29/29 | direction 8.1s | total 17.9 min
+[2026-12-03 02:02:21] START train/1rhr00eeniqu172uyga backward: target 29 flows
+[2026-12-03 02:02:29] DONE train/1rhr00eeniqu172uyga backward: 29/29 | direction 8.2s | total 18.0 min
+[2026-12-03 02:02:31] [GLOBAL 54/330] [TRAIN 54/300] 1rtp00a4jmmihwe0lv9: 30 frames, 29 flows per direction
+[2026-12-03 02:02:31] START train/1rtp00a4jmmihwe0lv9 forward: target 29 flows
+[2026-12-03 02:02:39] DONE train/1rtp00a4jmmihwe0lv9 forward: 29/29 | direction 7.9s | total 18.2 min
+[2026-12-03 02:02:41] START train/1rtp00a4jmmihwe0lv9 backward: target 29 flows
+[2026-12-03 02:02:49] DONE train/1rtp00a4jmmihwe0lv9 backward: 29/29 | direction 8.6s | total 18.4 min
+[2026-12-03 02:02:51] [GLOBAL 55/330] [TRAIN 55/300] 1rtp00duezriuhl0yev: 30 frames, 29 flows per direction
+[2026-12-03 02:02:51] START train/1rtp00duezriuhl0yev forward: target 29 flows
+[2026-12-03 02:03:00] DONE train/1rtp00duezriuhl0yev forward: 29/29 | direction 8.1s | total 18.5 min
+[2026-12-03 02:03:02] START train/1rtp00duezriuhl0yev backward: target 29 flows
+[2026-12-03 02:03:10] DONE train/1rtp00duezriuhl0yev backward: 29/29 | direction 8.2s | total 18.7 min
+[2026-12-03 02:03:12] [GLOBAL 56/330] [TRAIN 56/300] 1rhr00edtnbqozul2eu: 30 frames, 29 flows per direction
+[2026-12-03 02:03:12] START train/1rhr00edtnbqozul2eu forward: target 29 flows
+[2026-12-03 02:03:19] DONE train/1rhr00edtnbqozul2eu forward: 29/29 | direction 7.6s | total 18.9 min
+[2026-12-03 02:03:21] START train/1rhr00edtnbqozul2eu backward: target 29 flows
+[2026-12-03 02:03:30] DONE train/1rhr00edtnbqozul2eu backward: 29/29 | direction 8.2s | total 19.0 min
+[2026-12-03 02:03:32] [GLOBAL 57/330] [TRAIN 57/300] 1rtp00fjqgtaqwpm576: 30 frames, 29 flows per direction
+[2026-12-03 02:03:32] START train/1rtp00fjqgtaqwpm576 forward: target 29 flows
+[2026-12-03 02:03:39] DONE train/1rtp00fjqgtaqwpm576 forward: 29/29 | direction 7.9s | total 19.2 min
+[2026-12-03 02:03:42] START train/1rtp00fjqgtaqwpm576 backward: target 29 flows
+[2026-12-03 02:03:50] DONE train/1rtp00fjqgtaqwpm576 backward: 29/29 | direction 8.2s | total 19.4 min
+[2026-12-03 02:03:52] [GLOBAL 58/330] [TRAIN 58/300] 1htp00bh0is4w64kajr: 30 frames, 29 flows per direction
+[2026-12-03 02:03:52] START train/1htp00bh0is4w64kajr forward: target 29 flows
+[2026-12-03 02:04:00] DONE train/1htp00bh0is4w64kajr forward: 29/29 | direction 8.0s | total 19.5 min
+[2026-12-03 02:04:02] START train/1htp00bh0is4w64kajr backward: target 29 flows
+[2026-12-03 02:04:10] DONE train/1htp00bh0is4w64kajr backward: 29/29 | direction 8.1s | total 19.7 min
+[2026-12-03 02:04:12] [GLOBAL 59/330] [TRAIN 59/300] 1htp00f17aag181az9c: 30 frames, 29 flows per direction
+[2026-12-03 02:04:12] START train/1htp00f17aag181az9c forward: target 29 flows
+[2026-12-03 02:04:20] DONE train/1htp00f17aag181az9c forward: 29/29 | direction 8.1s | total 19.9 min
+[2026-12-03 02:04:22] START train/1htp00f17aag181az9c backward: target 29 flows
+[2026-12-03 02:04:30] DONE train/1htp00f17aag181az9c backward: 29/29 | direction 8.2s | total 20.0 min
+[2026-12-03 02:04:32] [GLOBAL 60/330] [TRAIN 60/300] 1htr00bypfzhx59m2s9: 30 frames, 29 flows per direction
+[2026-12-03 02:04:32] START train/1htr00bypfzhx59m2s9 forward: target 29 flows
+[2026-12-03 02:04:40] DONE train/1htr00bypfzhx59m2s9 forward: 29/29 | direction 8.3s | total 20.2 min
+[2026-12-03 02:04:42] START train/1htr00bypfzhx59m2s9 backward: target 29 flows
+[2026-12-03 02:04:51] DONE train/1htr00bypfzhx59m2s9 backward: 29/29 | direction 8.2s | total 20.4 min
+[2026-12-03 02:04:53] [GLOBAL 61/330] [TRAIN 61/300] 1htr00beg2hoamtp2yk: 30 frames, 29 flows per direction
+[2026-12-03 02:04:53] START train/1htr00beg2hoamtp2yk forward: target 29 flows
+[2026-12-03 02:05:01] DONE train/1htr00beg2hoamtp2yk forward: 29/29 | direction 8.2s | total 20.6 min
+[2026-12-03 02:05:03] START train/1htr00beg2hoamtp2yk backward: target 29 flows
+[2026-12-03 02:05:11] DONE train/1htr00beg2hoamtp2yk backward: 29/29 | direction 8.4s | total 20.7 min
+[2026-12-03 02:05:13] [GLOBAL 62/330] [TRAIN 62/300] 1rhr00ec53kcbk0s2b0: 30 frames, 29 flows per direction
+[2026-12-03 02:05:13] START train/1rhr00ec53kcbk0s2b0 forward: target 29 flows
+[2026-12-03 02:05:22] DONE train/1rhr00ec53kcbk0s2b0 forward: 29/29 | direction 8.4s | total 20.9 min
+[2026-12-03 02:05:24] START train/1rhr00ec53kcbk0s2b0 backward: target 29 flows
+[2026-12-03 02:05:32] DONE train/1rhr00ec53kcbk0s2b0 backward: 29/29 | direction 8.1s | total 21.1 min
+[2026-12-03 02:05:34] [GLOBAL 63/330] [TRAIN 63/300] 1htr00f417sloddpi8n: 30 frames, 29 flows per direction
+[2026-12-03 02:05:34] START train/1htr00f417sloddpi8n forward: target 29 flows
+[2026-12-03 02:05:41] DONE train/1htr00f417sloddpi8n forward: 29/29 | direction 7.6s | total 21.2 min
+[2026-12-03 02:05:43] START train/1htr00f417sloddpi8n backward: target 29 flows
+[2026-12-03 02:05:52] DONE train/1htr00f417sloddpi8n backward: 29/29 | direction 8.7s | total 21.4 min
+[2026-12-03 02:05:54] [GLOBAL 64/330] [TRAIN 64/300] 1rtr00b25x7u7appmgn: 30 frames, 29 flows per direction
+[2026-12-03 02:05:54] START train/1rtr00b25x7u7appmgn forward: target 29 flows
+[2026-12-03 02:06:02] DONE train/1rtr00b25x7u7appmgn forward: 29/29 | direction 7.8s | total 21.6 min
+[2026-12-03 02:06:04] START train/1rtr00b25x7u7appmgn backward: target 29 flows
+[2026-12-03 02:06:13] DONE train/1rtr00b25x7u7appmgn backward: 29/29 | direction 8.6s | total 21.7 min
+[2026-12-03 02:06:15] [GLOBAL 65/330] [TRAIN 65/300] 1rtp00f810abj60np93: 30 frames, 29 flows per direction
+[2026-12-03 02:06:15] START train/1rtp00f810abj60np93 forward: target 29 flows
+[2026-12-03 02:06:22] DONE train/1rtp00f810abj60np93 forward: 29/29 | direction 7.9s | total 21.9 min
+[2026-12-03 02:06:24] START train/1rtp00f810abj60np93 backward: target 29 flows
+[2026-12-03 02:06:32] DONE train/1rtp00f810abj60np93 backward: 29/29 | direction 8.0s | total 22.1 min
+[2026-12-03 02:06:34] [GLOBAL 66/330] [TRAIN 66/300] 1htr00az30vxph6bj2q: 30 frames, 29 flows per direction
+[2026-12-03 02:06:34] START train/1htr00az30vxph6bj2q forward: target 29 flows
+[2026-12-03 02:06:42] DONE train/1htr00az30vxph6bj2q forward: 29/29 | direction 7.9s | total 22.2 min
+[2026-12-03 02:06:44] START train/1htr00az30vxph6bj2q backward: target 29 flows
+[2026-12-03 02:06:52] DONE train/1htr00az30vxph6bj2q backward: 29/29 | direction 8.1s | total 22.4 min
+[2026-12-03 02:06:54] [GLOBAL 67/330] [TRAIN 67/300] 1rtr00dzcysm5bmo84y: 30 frames, 29 flows per direction
+[2026-12-03 02:06:54] START train/1rtr00dzcysm5bmo84y forward: target 29 flows
+[2026-12-03 02:07:02] DONE train/1rtr00dzcysm5bmo84y forward: 29/29 | direction 7.6s | total 22.6 min
+[2026-12-03 02:07:04] START train/1rtr00dzcysm5bmo84y backward: target 29 flows
+[2026-12-03 02:07:12] DONE train/1rtr00dzcysm5bmo84y backward: 29/29 | direction 8.1s | total 22.7 min
+[2026-12-03 02:07:14] [GLOBAL 68/330] [TRAIN 68/300] 1hhp00d1k9awfxygtwk: 30 frames, 29 flows per direction
+[2026-12-03 02:07:14] START train/1hhp00d1k9awfxygtwk forward: target 29 flows
+[2026-12-03 02:07:22] DONE train/1hhp00d1k9awfxygtwk forward: 29/29 | direction 7.7s | total 22.9 min
+[2026-12-03 02:07:24] START train/1hhp00d1k9awfxygtwk backward: target 29 flows
+[2026-12-03 02:07:32] DONE train/1hhp00d1k9awfxygtwk backward: 29/29 | direction 8.3s | total 23.1 min
+[2026-12-03 02:07:34] [GLOBAL 69/330] [TRAIN 69/300] 1rtr00f8wo281xr2fuv: 30 frames, 29 flows per direction
+[2026-12-03 02:07:34] START train/1rtr00f8wo281xr2fuv forward: target 29 flows
+[2026-12-03 02:07:42] DONE train/1rtr00f8wo281xr2fuv forward: 29/29 | direction 8.0s | total 23.2 min
+[2026-12-03 02:07:44] START train/1rtr00f8wo281xr2fuv backward: target 29 flows
+[2026-12-03 02:07:53] DONE train/1rtr00f8wo281xr2fuv backward: 29/29 | direction 8.8s | total 23.4 min
+[2026-12-03 02:07:55] [GLOBAL 70/330] [TRAIN 70/300] 1htr00bqn7xacazlfbm: 30 frames, 29 flows per direction
+[2026-12-03 02:07:55] START train/1htr00bqn7xacazlfbm forward: target 29 flows
+[2026-12-03 02:08:04] DONE train/1htr00bqn7xacazlfbm forward: 29/29 | direction 8.5s | total 23.6 min
+[2026-12-03 02:08:06] START train/1htr00bqn7xacazlfbm backward: target 29 flows
+[2026-12-03 02:08:14] DONE train/1htr00bqn7xacazlfbm backward: 29/29 | direction 8.1s | total 23.8 min
+[2026-12-03 02:08:16] [GLOBAL 71/330] [TRAIN 71/300] 1rtp00c3bu6mjlw1c36: 30 frames, 29 flows per direction
+[2026-12-03 02:08:16] START train/1rtp00c3bu6mjlw1c36 forward: target 29 flows
+[2026-12-03 02:08:24] DONE train/1rtp00c3bu6mjlw1c36 forward: 29/29 | direction 8.6s | total 23.9 min
+[2026-12-03 02:08:26] START train/1rtp00c3bu6mjlw1c36 backward: target 29 flows
+[2026-12-03 02:08:35] DONE train/1rtp00c3bu6mjlw1c36 backward: 29/29 | direction 8.7s | total 24.1 min
+[2026-12-03 02:08:37] [GLOBAL 72/330] [TRAIN 72/300] 1hhr00c5lpmhz4ji4xn: 30 frames, 29 flows per direction
+[2026-12-03 02:08:37] START train/1hhr00c5lpmhz4ji4xn forward: target 29 flows
+[2026-12-03 02:23:00] DONE train/1hhr00c5lpmhz4ji4xn forward: 29/29 | direction 862.7s | total 38.5 min
+[2026-12-03 02:23:02] START train/1hhr00c5lpmhz4ji4xn backward: target 29 flows
+[2026-12-03 02:23:12] DONE train/1hhr00c5lpmhz4ji4xn backward: 29/29 | direction 10.3s | total 38.7 min
+[2026-12-03 02:23:14] [GLOBAL 73/330] [TRAIN 73/300] 1rtp00eu12jungddttp: 30 frames, 29 flows per direction
+[2026-12-03 02:23:14] START train/1rtp00eu12jungddttp forward: target 29 flows
+[2026-12-03 02:23:21] DONE train/1rtp00eu12jungddttp forward: 29/29 | direction 7.2s | total 38.9 min
+[2026-12-03 02:23:23] START train/1rtp00eu12jungddttp backward: target 29 flows
+[2026-12-03 02:23:32] DONE train/1rtp00eu12jungddttp backward: 29/29 | direction 9.4s | total 39.1 min
+[2026-12-03 02:23:34] [GLOBAL 74/330] [TRAIN 74/300] 1htr00e43gw46vkom31: 30 frames, 29 flows per direction
+[2026-12-03 02:23:34] START train/1htr00e43gw46vkom31 forward: target 29 flows
+[2026-12-03 02:23:42] DONE train/1htr00e43gw46vkom31 forward: 29/29 | direction 7.2s | total 39.2 min
+[2026-12-03 02:23:44] START train/1htr00e43gw46vkom31 backward: target 29 flows
+[2026-12-03 02:23:51] DONE train/1htr00e43gw46vkom31 backward: 29/29 | direction 7.6s | total 39.4 min
+[2026-12-03 02:23:53] [GLOBAL 75/330] [TRAIN 75/300] 1htp00ee8ynydl1avv8: 30 frames, 29 flows per direction
+[2026-12-03 02:23:53] START train/1htp00ee8ynydl1avv8 forward: target 29 flows
+[2026-12-03 02:24:03] DONE train/1htp00ee8ynydl1avv8 forward: 29/29 | direction 10.0s | total 39.6 min
+[2026-12-03 02:24:05] START train/1htp00ee8ynydl1avv8 backward: target 29 flows
+[2026-12-03 02:24:13] DONE train/1htp00ee8ynydl1avv8 backward: 29/29 | direction 7.3s | total 39.8 min
+[2026-12-03 02:24:15] [GLOBAL 76/330] [TRAIN 76/300] 1hhr00esyhd3xjjyu28: 30 frames, 29 flows per direction
+[2026-12-03 02:24:15] START train/1hhr00esyhd3xjjyu28 forward: target 29 flows
+[2026-12-03 02:24:22] DONE train/1hhr00esyhd3xjjyu28 forward: 29/29 | direction 7.3s | total 39.9 min
+[2026-12-03 02:24:24] START train/1hhr00esyhd3xjjyu28 backward: target 29 flows
+[2026-12-03 02:24:32] DONE train/1hhr00esyhd3xjjyu28 backward: 29/29 | direction 8.3s | total 40.1 min
+[2026-12-03 02:24:34] [GLOBAL 77/330] [TRAIN 77/300] 1rtp00bvhg4bgr524sf: 30 frames, 29 flows per direction
+[2026-12-03 02:24:34] START train/1rtp00bvhg4bgr524sf forward: target 29 flows
+[2026-12-03 02:24:41] DONE train/1rtp00bvhg4bgr524sf forward: 29/29 | direction 7.2s | total 40.2 min
+[2026-12-03 02:24:43] START train/1rtp00bvhg4bgr524sf backward: target 29 flows
+[2026-12-03 02:24:51] DONE train/1rtp00bvhg4bgr524sf backward: 29/29 | direction 7.3s | total 40.4 min
+[2026-12-03 02:24:53] [GLOBAL 78/330] [TRAIN 78/300] 1rtp00akjtwpi7ybqc9: 30 frames, 29 flows per direction
+[2026-12-03 02:24:53] START train/1rtp00akjtwpi7ybqc9 forward: target 29 flows
+[2026-12-03 02:25:00] DONE train/1rtp00akjtwpi7ybqc9 forward: 29/29 | direction 7.4s | total 40.5 min
+[2026-12-03 02:25:02] START train/1rtp00akjtwpi7ybqc9 backward: target 29 flows
+[2026-12-03 02:25:14] DONE train/1rtp00akjtwpi7ybqc9 backward: 29/29 | direction 12.3s | total 40.8 min
+[2026-12-03 02:25:16] [GLOBAL 79/330] [TRAIN 79/300] 1rhr00b0352t1223sh6: 30 frames, 29 flows per direction
+[2026-12-03 02:25:16] START train/1rhr00b0352t1223sh6 forward: target 29 flows
+[2026-12-03 05:50:04] DONE train/1rhr00b0352t1223sh6 forward: 29/29 | direction 12287.4s | total 245.6 min
+[2026-12-03 05:50:06] START train/1rhr00b0352t1223sh6 backward: target 29 flows
+[2026-12-03 05:50:13] DONE train/1rhr00b0352t1223sh6 backward: 29/29 | direction 7.5s | total 245.8 min
+[2026-12-03 05:50:15] [GLOBAL 80/330] [TRAIN 80/300] 1rtp00frtkxkydpld15: 30 frames, 29 flows per direction
+[2026-12-03 05:50:15] START train/1rtp00frtkxkydpld15 forward: target 29 flows
+[2026-12-03 05:50:23] DONE train/1rtp00frtkxkydpld15 forward: 29/29 | direction 7.2s | total 245.9 min
+[2026-12-03 05:50:25] START train/1rtp00frtkxkydpld15 backward: target 29 flows
+[2026-12-03 05:50:32] DONE train/1rtp00frtkxkydpld15 backward: 29/29 | direction 7.7s | total 246.1 min
+[2026-12-03 05:50:34] [GLOBAL 81/330] [TRAIN 81/300] 1htr00fozavnk0eur6p: 30 frames, 29 flows per direction
+[2026-12-03 05:50:34] START train/1htr00fozavnk0eur6p forward: target 29 flows
+[2026-12-03 05:50:42] DONE train/1htr00fozavnk0eur6p forward: 29/29 | direction 7.7s | total 246.2 min
+[2026-12-03 05:50:44] START train/1htr00fozavnk0eur6p backward: target 29 flows
+[2026-12-03 05:50:51] DONE train/1htr00fozavnk0eur6p backward: 29/29 | direction 7.3s | total 246.4 min
+[2026-12-03 05:50:53] [GLOBAL 82/330] [TRAIN 82/300] 1htr00cig26r053i4ou: 30 frames, 29 flows per direction
+[2026-12-03 05:50:53] START train/1htr00cig26r053i4ou forward: target 29 flows
+[2026-12-03 05:51:01] DONE train/1htr00cig26r053i4ou forward: 29/29 | direction 7.5s | total 246.6 min
+[2026-12-03 05:51:03] START train/1htr00cig26r053i4ou backward: target 29 flows
+[2026-12-03 05:51:13] DONE train/1htr00cig26r053i4ou backward: 29/29 | direction 9.9s | total 246.8 min
+[2026-12-03 05:51:15] [GLOBAL 83/330] [TRAIN 83/300] 1rhp00ef18mjyiyt7fm: 30 frames, 29 flows per direction
+[2026-12-03 05:51:15] START train/1rhp00ef18mjyiyt7fm forward: target 29 flows
+[2026-12-03 05:51:22] DONE train/1rhp00ef18mjyiyt7fm forward: 29/29 | direction 7.4s | total 246.9 min
+[2026-12-03 05:51:24] START train/1rhp00ef18mjyiyt7fm backward: target 29 flows
+[2026-12-03 05:51:31] DONE train/1rhp00ef18mjyiyt7fm backward: 29/29 | direction 7.2s | total 247.1 min
+[2026-12-03 05:51:33] [GLOBAL 84/330] [TRAIN 84/300] 1rtp00e5tgoqjw2b1an: 30 frames, 29 flows per direction
+[2026-12-03 05:51:33] START train/1rtp00e5tgoqjw2b1an forward: target 29 flows
+[2026-12-03 05:51:42] DONE train/1rtp00e5tgoqjw2b1an forward: 29/29 | direction 8.4s | total 247.2 min
+[2026-12-03 05:51:44] START train/1rtp00e5tgoqjw2b1an backward: target 29 flows
+[2026-12-03 05:51:51] DONE train/1rtp00e5tgoqjw2b1an backward: 29/29 | direction 7.5s | total 247.4 min
+[2026-12-03 05:51:53] [GLOBAL 85/330] [TRAIN 85/300] 1htp00f39f9geonnzjc: 30 frames, 29 flows per direction
+[2026-12-03 05:51:53] START train/1htp00f39f9geonnzjc forward: target 29 flows
+[2026-12-03 05:52:01] DONE train/1htp00f39f9geonnzjc forward: 29/29 | direction 7.6s | total 247.6 min
+[2026-12-03 05:52:03] START train/1htp00f39f9geonnzjc backward: target 29 flows
+[2026-12-03 05:52:10] DONE train/1htp00f39f9geonnzjc backward: 29/29 | direction 7.6s | total 247.7 min
+[2026-12-03 05:52:12] [GLOBAL 86/330] [TRAIN 86/300] 1rtp00epmf9l7xi16kn: 30 frames, 29 flows per direction
+[2026-12-03 05:52:12] START train/1rtp00epmf9l7xi16kn forward: target 29 flows
+[2026-12-03 05:52:21] DONE train/1rtp00epmf9l7xi16kn forward: 29/29 | direction 9.0s | total 247.9 min
+[2026-12-03 05:52:23] START train/1rtp00epmf9l7xi16kn backward: target 29 flows
+[2026-12-03 05:52:31] DONE train/1rtp00epmf9l7xi16kn backward: 29/29 | direction 7.7s | total 248.1 min
+[2026-12-03 05:52:33] [GLOBAL 87/330] [TRAIN 87/300] 1htp00f230pb4cvcmzb: 30 frames, 29 flows per direction
+[2026-12-03 05:52:33] START train/1htp00f230pb4cvcmzb forward: target 29 flows
+[2026-12-03 05:52:41] DONE train/1htp00f230pb4cvcmzb forward: 29/29 | direction 7.8s | total 248.2 min
+[2026-12-03 05:52:43] START train/1htp00f230pb4cvcmzb backward: target 29 flows
+[2026-12-03 05:52:56] DONE train/1htp00f230pb4cvcmzb backward: 29/29 | direction 13.0s | total 248.5 min
+[2026-12-03 05:52:58] [GLOBAL 88/330] [TRAIN 88/300] 1rtr00bdhvk5daqk47z: 30 frames, 29 flows per direction
+[2026-12-03 05:52:58] START train/1rtr00bdhvk5daqk47z forward: target 29 flows
+[2026-12-03 05:53:05] DONE train/1rtr00bdhvk5daqk47z forward: 29/29 | direction 7.0s | total 248.6 min
+[2026-12-03 05:53:07] START train/1rtr00bdhvk5daqk47z backward: target 29 flows
+[2026-12-03 05:53:15] DONE train/1rtr00bdhvk5daqk47z backward: 29/29 | direction 7.8s | total 248.8 min
+[2026-12-03 05:53:17] [GLOBAL 89/330] [TRAIN 89/300] 1htp00cpwvwk6r2cfm2: 30 frames, 29 flows per direction
+[2026-12-03 05:53:17] START train/1htp00cpwvwk6r2cfm2 forward: target 29 flows
+[2026-12-03 05:53:25] DONE train/1htp00cpwvwk6r2cfm2 forward: 29/29 | direction 8.5s | total 249.0 min
+[2026-12-03 05:53:27] START train/1htp00cpwvwk6r2cfm2 backward: target 29 flows
+[2026-12-03 05:53:35] DONE train/1htp00cpwvwk6r2cfm2 backward: 29/29 | direction 7.6s | total 249.1 min
+[2026-12-03 05:53:37] [GLOBAL 90/330] [TRAIN 90/300] 1rtr00a7zvlde0i77yi: 30 frames, 29 flows per direction
+[2026-12-03 05:53:37] START train/1rtr00a7zvlde0i77yi forward: target 29 flows
+[2026-12-03 05:53:47] DONE train/1rtr00a7zvlde0i77yi forward: 29/29 | direction 10.1s | total 249.3 min
+[2026-12-03 05:53:49] START train/1rtr00a7zvlde0i77yi backward: target 29 flows
+[2026-12-03 05:53:57] DONE train/1rtr00a7zvlde0i77yi backward: 29/29 | direction 7.7s | total 249.5 min
+[2026-12-03 05:53:59] [GLOBAL 91/330] [TRAIN 91/300] 1htp00d5a31c5i91ply: 30 frames, 29 flows per direction
+[2026-12-03 05:53:59] START train/1htp00d5a31c5i91ply forward: target 29 flows
+[2026-12-03 05:54:06] DONE train/1htp00d5a31c5i91ply forward: 29/29 | direction 7.7s | total 249.6 min
+[2026-12-03 05:54:08] START train/1htp00d5a31c5i91ply backward: target 29 flows
+[2026-12-03 05:54:22] DONE train/1htp00d5a31c5i91ply backward: 29/29 | direction 13.6s | total 249.9 min
+[2026-12-03 05:54:24] [GLOBAL 92/330] [TRAIN 92/300] 1rhp00e01jdgamyew3p: 30 frames, 29 flows per direction
+[2026-12-03 05:54:24] START train/1rhp00e01jdgamyew3p forward: target 29 flows
+[2026-12-03 05:54:34] DONE train/1rhp00e01jdgamyew3p forward: 29/29 | direction 9.6s | total 250.1 min
+[2026-12-03 05:54:36] START train/1rhp00e01jdgamyew3p backward: target 29 flows
+[2026-12-03 05:54:46] DONE train/1rhp00e01jdgamyew3p backward: 29/29 | direction 10.0s | total 250.3 min
+[2026-12-03 05:54:48] [GLOBAL 93/330] [TRAIN 93/300] 1hhp00draumveb67guw: 30 frames, 29 flows per direction
+[2026-12-03 05:54:48] START train/1hhp00draumveb67guw forward: target 29 flows
+[2026-12-03 05:54:56] DONE train/1hhp00draumveb67guw forward: 29/29 | direction 8.2s | total 250.5 min
+[2026-12-03 05:54:58] START train/1hhp00draumveb67guw backward: target 29 flows
+[2026-12-03 05:55:05] DONE train/1hhp00draumveb67guw backward: 29/29 | direction 7.0s | total 250.6 min
+[2026-12-03 05:55:07] [GLOBAL 94/330] [TRAIN 94/300] 1hhr00abhg9cy96ah5g: 30 frames, 29 flows per direction
+[2026-12-03 05:55:07] START train/1hhr00abhg9cy96ah5g forward: target 29 flows
+[2026-12-03 05:55:14] DONE train/1hhr00abhg9cy96ah5g forward: 29/29 | direction 7.2s | total 250.8 min
+[2026-12-03 05:55:16] START train/1hhr00abhg9cy96ah5g backward: target 29 flows
+[2026-12-03 05:55:28] DONE train/1hhr00abhg9cy96ah5g backward: 29/29 | direction 12.2s | total 251.0 min
+[2026-12-03 05:55:30] [GLOBAL 95/330] [TRAIN 95/300] 1htp00at9f81l2j5w42: 30 frames, 29 flows per direction
+[2026-12-03 05:55:30] START train/1htp00at9f81l2j5w42 forward: target 29 flows
+[2026-12-03 05:55:40] DONE train/1htp00at9f81l2j5w42 forward: 29/29 | direction 10.1s | total 251.2 min
+[2026-12-03 05:55:42] START train/1htp00at9f81l2j5w42 backward: target 29 flows
+[2026-12-03 05:55:49] DONE train/1htp00at9f81l2j5w42 backward: 29/29 | direction 6.9s | total 251.4 min
+[2026-12-03 05:55:51] [GLOBAL 96/330] [TRAIN 96/300] 1rtr00e9ez5jgm7utba: 30 frames, 29 flows per direction
+[2026-12-03 05:55:51] START train/1rtr00e9ez5jgm7utba forward: target 29 flows
+[2026-12-03 05:55:59] DONE train/1rtr00e9ez5jgm7utba forward: 29/29 | direction 7.6s | total 251.5 min
+[2026-12-03 05:56:01] START train/1rtr00e9ez5jgm7utba backward: target 29 flows
+[2026-12-03 05:56:09] DONE train/1rtr00e9ez5jgm7utba backward: 29/29 | direction 8.2s | total 251.7 min
+[2026-12-03 05:56:11] [GLOBAL 97/330] [TRAIN 97/300] 1rtp00e0hla6ynwu5uf: 30 frames, 29 flows per direction
+[2026-12-03 05:56:11] START train/1rtp00e0hla6ynwu5uf forward: target 29 flows
+[2026-12-03 05:56:18] DONE train/1rtp00e0hla6ynwu5uf forward: 29/29 | direction 7.4s | total 251.8 min
+[2026-12-03 05:56:20] START train/1rtp00e0hla6ynwu5uf backward: target 29 flows
+[2026-12-03 05:56:28] DONE train/1rtp00e0hla6ynwu5uf backward: 29/29 | direction 7.6s | total 252.0 min
+[2026-12-03 05:56:30] [GLOBAL 98/330] [TRAIN 98/300] 1hhp00c54mqych3oj6x: 30 frames, 29 flows per direction
+[2026-12-03 05:56:30] START train/1hhp00c54mqych3oj6x forward: target 29 flows
+[2026-12-03 05:56:38] DONE train/1hhp00c54mqych3oj6x forward: 29/29 | direction 7.6s | total 252.2 min
+[2026-12-03 05:56:40] START train/1hhp00c54mqych3oj6x backward: target 29 flows
+[2026-12-03 05:56:49] DONE train/1hhp00c54mqych3oj6x backward: 29/29 | direction 9.4s | total 252.4 min
+[2026-12-03 05:56:51] [GLOBAL 99/330] [TRAIN 99/300] 1rtr00dognm2zg9gqv2: 30 frames, 29 flows per direction
+[2026-12-03 05:56:51] START train/1rtr00dognm2zg9gqv2 forward: target 29 flows
+[2026-12-03 05:56:58] DONE train/1rtr00dognm2zg9gqv2 forward: 29/29 | direction 7.3s | total 252.5 min
+[2026-12-03 05:57:00] START train/1rtr00dognm2zg9gqv2 backward: target 29 flows
+[2026-12-03 05:57:07] DONE train/1rtr00dognm2zg9gqv2 backward: 29/29 | direction 7.0s | total 252.7 min
+[2026-12-03 05:57:09] [GLOBAL 100/330] [TRAIN 100/300] 1htp00b6hh32pqz3nq9: 30 frames, 29 flows per direction
+[2026-12-03 05:57:09] START train/1htp00b6hh32pqz3nq9 forward: target 29 flows
+[2026-12-03 05:57:17] DONE train/1htp00b6hh32pqz3nq9 forward: 29/29 | direction 7.2s | total 252.8 min
+[2026-12-03 05:57:19] START train/1htp00b6hh32pqz3nq9 backward: target 29 flows
+[2026-12-03 05:57:26] DONE train/1htp00b6hh32pqz3nq9 backward: 29/29 | direction 7.0s | total 253.0 min
+[2026-12-03 05:57:28] [GLOBAL 101/330] [TRAIN 101/300] 2rtr00c2iy3zrptxc17: 30 frames, 29 flows per direction
+[2026-12-03 05:57:28] START train/2rtr00c2iy3zrptxc17 forward: target 29 flows
+[2026-12-03 05:57:35] DONE train/2rtr00c2iy3zrptxc17 forward: 29/29 | direction 6.9s | total 253.1 min
+[2026-12-03 05:57:37] START train/2rtr00c2iy3zrptxc17 backward: target 29 flows
+[2026-12-03 05:57:44] DONE train/2rtr00c2iy3zrptxc17 backward: 29/29 | direction 7.1s | total 253.3 min
+[2026-12-03 05:57:46] [GLOBAL 102/330] [TRAIN 102/300] 2htp00b6h7qrg54gb8d: 30 frames, 29 flows per direction
+[2026-12-03 05:57:46] START train/2htp00b6h7qrg54gb8d forward: target 29 flows
+[2026-12-03 05:57:53] DONE train/2htp00b6h7qrg54gb8d forward: 29/29 | direction 6.8s | total 253.4 min
+[2026-12-03 05:57:55] START train/2htp00b6h7qrg54gb8d backward: target 29 flows
+[2026-12-03 05:58:01] DONE train/2htp00b6h7qrg54gb8d backward: 29/29 | direction 6.8s | total 253.6 min
+[2026-12-03 05:58:03] [GLOBAL 103/330] [TRAIN 103/300] 2htp00bw26scxf63ch8: 30 frames, 29 flows per direction
+[2026-12-03 05:58:03] START train/2htp00bw26scxf63ch8 forward: target 29 flows
+[2026-12-03 05:58:10] DONE train/2htp00bw26scxf63ch8 forward: 29/29 | direction 6.9s | total 253.7 min
+[2026-12-03 05:58:12] START train/2htp00bw26scxf63ch8 backward: target 29 flows
+[2026-12-03 05:58:19] DONE train/2htp00bw26scxf63ch8 backward: 29/29 | direction 7.0s | total 253.9 min
+[2026-12-03 05:58:21] [GLOBAL 104/330] [TRAIN 104/300] 2htp00ae5ztmlr0nyul: 30 frames, 29 flows per direction
+[2026-12-03 05:58:21] START train/2htp00ae5ztmlr0nyul forward: target 29 flows
+[2026-12-03 05:58:28] DONE train/2htp00ae5ztmlr0nyul forward: 29/29 | direction 6.9s | total 254.0 min
+[2026-12-03 05:58:30] START train/2htp00ae5ztmlr0nyul backward: target 29 flows
+[2026-12-03 05:58:37] DONE train/2htp00ae5ztmlr0nyul backward: 29/29 | direction 6.9s | total 254.2 min
+[2026-12-03 05:58:39] [GLOBAL 105/330] [TRAIN 105/300] 2htp00cue7hlgzldoal: 30 frames, 29 flows per direction
+[2026-12-03 05:58:39] START train/2htp00cue7hlgzldoal forward: target 29 flows
+[2026-12-03 05:58:46] DONE train/2htp00cue7hlgzldoal forward: 29/29 | direction 6.8s | total 254.3 min
+[2026-12-03 05:58:48] START train/2htp00cue7hlgzldoal backward: target 29 flows
+[2026-12-03 05:58:55] DONE train/2htp00cue7hlgzldoal backward: 29/29 | direction 7.0s | total 254.5 min
+[2026-12-03 05:58:57] [GLOBAL 106/330] [TRAIN 106/300] 2rtp00ftvmhst57vbsm: 30 frames, 29 flows per direction
+[2026-12-03 05:58:57] START train/2rtp00ftvmhst57vbsm forward: target 29 flows
+[2026-12-03 05:59:04] DONE train/2rtp00ftvmhst57vbsm forward: 29/29 | direction 7.2s | total 254.6 min
+[2026-12-03 05:59:06] START train/2rtp00ftvmhst57vbsm backward: target 29 flows
+[2026-12-03 05:59:13] DONE train/2rtp00ftvmhst57vbsm backward: 29/29 | direction 7.0s | total 254.8 min
+[2026-12-03 05:59:15] [GLOBAL 107/330] [TRAIN 107/300] 2rtr00bvocdbvb6o0yh: 30 frames, 29 flows per direction
+[2026-12-03 05:59:15] START train/2rtr00bvocdbvb6o0yh forward: target 29 flows
+[2026-12-03 05:59:22] DONE train/2rtr00bvocdbvb6o0yh forward: 29/29 | direction 6.9s | total 254.9 min
+[2026-12-03 05:59:24] START train/2rtr00bvocdbvb6o0yh backward: target 29 flows
+[2026-12-03 05:59:31] DONE train/2rtr00bvocdbvb6o0yh backward: 29/29 | direction 6.5s | total 255.0 min
+[2026-12-03 05:59:33] [GLOBAL 108/330] [TRAIN 108/300] 2htr00ck0ql56xbm3lz: 30 frames, 29 flows per direction
+[2026-12-03 05:59:33] START train/2htr00ck0ql56xbm3lz forward: target 29 flows
+[2026-12-03 05:59:40] DONE train/2htr00ck0ql56xbm3lz forward: 29/29 | direction 7.0s | total 255.2 min
+[2026-12-03 05:59:42] START train/2htr00ck0ql56xbm3lz backward: target 29 flows
+[2026-12-03 05:59:48] DONE train/2htr00ck0ql56xbm3lz backward: 29/29 | direction 6.9s | total 255.3 min
+[2026-12-03 05:59:50] [GLOBAL 109/330] [TRAIN 109/300] 2hhp00bik25350idk5h: 30 frames, 29 flows per direction
+[2026-12-03 05:59:50] START train/2hhp00bik25350idk5h forward: target 29 flows
+[2026-12-03 05:59:57] DONE train/2hhp00bik25350idk5h forward: 29/29 | direction 7.0s | total 255.5 min
+[2026-12-03 05:59:59] START train/2hhp00bik25350idk5h backward: target 29 flows
+[2026-12-03 06:00:07] DONE train/2hhp00bik25350idk5h backward: 29/29 | direction 7.1s | total 255.6 min
+[2026-12-03 06:00:09] [GLOBAL 110/330] [TRAIN 110/300] 2rtp00efhdlhnr6t9up: 30 frames, 29 flows per direction
+[2026-12-03 06:00:09] START train/2rtp00efhdlhnr6t9up forward: target 29 flows
+[2026-12-03 06:00:15] DONE train/2rtp00efhdlhnr6t9up forward: 29/29 | direction 6.9s | total 255.8 min
+[2026-12-03 06:00:17] START train/2rtp00efhdlhnr6t9up backward: target 29 flows
+[2026-12-03 06:00:24] DONE train/2rtp00efhdlhnr6t9up backward: 29/29 | direction 7.0s | total 255.9 min
+[2026-12-03 06:00:26] [GLOBAL 111/330] [TRAIN 111/300] 2rhr00cl7kpucm4y9cy: 30 frames, 29 flows per direction
+[2026-12-03 06:00:26] START train/2rhr00cl7kpucm4y9cy forward: target 29 flows
+[2026-12-03 06:00:33] DONE train/2rhr00cl7kpucm4y9cy forward: 29/29 | direction 7.0s | total 256.1 min
+[2026-12-03 06:00:35] START train/2rhr00cl7kpucm4y9cy backward: target 29 flows
+[2026-12-03 06:00:42] DONE train/2rhr00cl7kpucm4y9cy backward: 29/29 | direction 7.0s | total 256.2 min
+[2026-12-03 06:00:44] [GLOBAL 112/330] [TRAIN 112/300] 2rtp00agtqfgdtntbut: 30 frames, 29 flows per direction
+[2026-12-03 06:00:44] START train/2rtp00agtqfgdtntbut forward: target 29 flows
+[2026-12-03 06:00:51] DONE train/2rtp00agtqfgdtntbut forward: 29/29 | direction 6.9s | total 256.4 min
+[2026-12-03 06:00:53] START train/2rtp00agtqfgdtntbut backward: target 29 flows
+[2026-12-03 06:01:00] DONE train/2rtp00agtqfgdtntbut backward: 29/29 | direction 6.8s | total 256.5 min
+[2026-12-03 06:01:02] [GLOBAL 113/330] [TRAIN 113/300] 2htp00fuw76f46zzx5a: 30 frames, 29 flows per direction
+[2026-12-03 06:01:02] START train/2htp00fuw76f46zzx5a forward: target 29 flows
+[2026-12-03 06:01:09] DONE train/2htp00fuw76f46zzx5a forward: 29/29 | direction 7.0s | total 256.7 min
+[2026-12-03 06:01:11] START train/2htp00fuw76f46zzx5a backward: target 29 flows
+[2026-12-03 06:01:18] DONE train/2htp00fuw76f46zzx5a backward: 29/29 | direction 6.9s | total 256.8 min
+[2026-12-03 06:01:20] [GLOBAL 114/330] [TRAIN 114/300] 2htp00d1w6lwvvku091: 30 frames, 29 flows per direction
+[2026-12-03 06:01:20] START train/2htp00d1w6lwvvku091 forward: target 29 flows
+[2026-12-03 06:01:27] DONE train/2htp00d1w6lwvvku091 forward: 29/29 | direction 7.0s | total 257.0 min
+[2026-12-03 06:01:29] START train/2htp00d1w6lwvvku091 backward: target 29 flows
+[2026-12-03 06:01:36] DONE train/2htp00d1w6lwvvku091 backward: 29/29 | direction 7.0s | total 257.1 min
+[2026-12-03 06:01:38] [GLOBAL 115/330] [TRAIN 115/300] 2htp00cqtim4xyd3dj3: 30 frames, 29 flows per direction
+[2026-12-03 06:01:38] START train/2htp00cqtim4xyd3dj3 forward: target 29 flows
+[2026-12-03 06:01:45] DONE train/2htp00cqtim4xyd3dj3 forward: 29/29 | direction 6.9s | total 257.3 min
+[2026-12-03 06:01:47] START train/2htp00cqtim4xyd3dj3 backward: target 29 flows
+[2026-12-03 06:01:54] DONE train/2htp00cqtim4xyd3dj3 backward: 29/29 | direction 7.0s | total 257.4 min
+[2026-12-03 06:01:56] [GLOBAL 116/330] [TRAIN 116/300] 2htr00bpnvb0eeq2meb: 30 frames, 29 flows per direction
+[2026-12-03 06:01:56] START train/2htr00bpnvb0eeq2meb forward: target 29 flows
+[2026-12-03 06:02:03] DONE train/2htr00bpnvb0eeq2meb forward: 29/29 | direction 7.0s | total 257.6 min
+[2026-12-03 06:02:05] START train/2htr00bpnvb0eeq2meb backward: target 29 flows
+[2026-12-03 06:02:12] DONE train/2htr00bpnvb0eeq2meb backward: 29/29 | direction 7.0s | total 257.7 min
+[2026-12-03 06:02:14] [GLOBAL 117/330] [TRAIN 117/300] 2rtp00ch5qv2xs3f22g: 30 frames, 29 flows per direction
+[2026-12-03 06:02:14] START train/2rtp00ch5qv2xs3f22g forward: target 29 flows
+[2026-12-03 06:02:21] DONE train/2rtp00ch5qv2xs3f22g forward: 29/29 | direction 7.0s | total 257.9 min
+[2026-12-03 06:02:23] START train/2rtp00ch5qv2xs3f22g backward: target 29 flows
+[2026-12-03 06:02:30] DONE train/2rtp00ch5qv2xs3f22g backward: 29/29 | direction 7.2s | total 258.0 min
+[2026-12-03 06:02:32] [GLOBAL 118/330] [TRAIN 118/300] 2htr00cb5ois10zkm5o: 30 frames, 29 flows per direction
+[2026-12-03 06:02:32] START train/2htr00cb5ois10zkm5o forward: target 29 flows
+[2026-12-03 06:02:39] DONE train/2htr00cb5ois10zkm5o forward: 29/29 | direction 7.0s | total 258.2 min
+[2026-12-03 06:02:41] START train/2htr00cb5ois10zkm5o backward: target 29 flows
+[2026-12-03 06:02:48] DONE train/2htr00cb5ois10zkm5o backward: 29/29 | direction 7.1s | total 258.3 min
+[2026-12-03 06:02:50] [GLOBAL 119/330] [TRAIN 119/300] 2rtr00d8t10twjc145t: 30 frames, 29 flows per direction
+[2026-12-03 06:02:50] START train/2rtr00d8t10twjc145t forward: target 29 flows
+[2026-12-03 06:02:57] DONE train/2rtr00d8t10twjc145t forward: 29/29 | direction 6.9s | total 258.5 min
+[2026-12-03 06:02:59] START train/2rtr00d8t10twjc145t backward: target 29 flows
+[2026-12-03 06:03:06] DONE train/2rtr00d8t10twjc145t backward: 29/29 | direction 7.1s | total 258.6 min
+[2026-12-03 06:03:08] [GLOBAL 120/330] [TRAIN 120/300] 2rtp00d760tpe7jacae: 30 frames, 29 flows per direction
+[2026-12-03 06:03:08] START train/2rtp00d760tpe7jacae forward: target 29 flows
+[2026-12-03 06:03:15] DONE train/2rtp00d760tpe7jacae forward: 29/29 | direction 6.8s | total 258.8 min
+[2026-12-03 06:03:17] START train/2rtp00d760tpe7jacae backward: target 29 flows
+[2026-12-03 06:03:24] DONE train/2rtp00d760tpe7jacae backward: 29/29 | direction 7.0s | total 258.9 min
+[2026-12-03 06:03:26] [GLOBAL 121/330] [TRAIN 121/300] 2htr00cs7z6712ioes9: 30 frames, 29 flows per direction
+[2026-12-03 06:03:26] START train/2htr00cs7z6712ioes9 forward: target 29 flows
+[2026-12-03 06:03:33] DONE train/2htr00cs7z6712ioes9 forward: 29/29 | direction 7.0s | total 259.1 min
+[2026-12-03 06:03:35] START train/2htr00cs7z6712ioes9 backward: target 29 flows
+[2026-12-03 06:03:42] DONE train/2htr00cs7z6712ioes9 backward: 29/29 | direction 7.0s | total 259.2 min
+[2026-12-03 06:03:44] [GLOBAL 122/330] [TRAIN 122/300] 2rtr00cqf8uwe9wdlg0: 30 frames, 29 flows per direction
+[2026-12-03 06:03:44] START train/2rtr00cqf8uwe9wdlg0 forward: target 29 flows
+[2026-12-03 06:03:51] DONE train/2rtr00cqf8uwe9wdlg0 forward: 29/29 | direction 7.0s | total 259.4 min
+[2026-12-03 06:03:53] START train/2rtr00cqf8uwe9wdlg0 backward: target 29 flows
+[2026-12-03 06:04:00] DONE train/2rtr00cqf8uwe9wdlg0 backward: 29/29 | direction 6.9s | total 259.5 min
+[2026-12-03 06:04:02] [GLOBAL 123/330] [TRAIN 123/300] 2hhr00cxi5m51lyyk99: 30 frames, 29 flows per direction
+[2026-12-03 06:04:02] START train/2hhr00cxi5m51lyyk99 forward: target 29 flows
+[2026-12-03 06:04:09] DONE train/2hhr00cxi5m51lyyk99 forward: 29/29 | direction 6.9s | total 259.7 min
+[2026-12-03 06:04:11] START train/2hhr00cxi5m51lyyk99 backward: target 29 flows
+[2026-12-03 06:04:18] DONE train/2hhr00cxi5m51lyyk99 backward: 29/29 | direction 6.9s | total 259.8 min
+[2026-12-03 06:04:20] [GLOBAL 124/330] [TRAIN 124/300] 2hhr00fhs404fyd1ksv: 30 frames, 29 flows per direction
+[2026-12-03 06:04:20] START train/2hhr00fhs404fyd1ksv forward: target 29 flows
+[2026-12-03 06:04:27] DONE train/2hhr00fhs404fyd1ksv forward: 29/29 | direction 6.9s | total 260.0 min
+[2026-12-03 06:04:29] START train/2hhr00fhs404fyd1ksv backward: target 29 flows
+[2026-12-03 06:04:36] DONE train/2hhr00fhs404fyd1ksv backward: 29/29 | direction 6.9s | total 260.1 min
+[2026-12-03 06:04:38] [GLOBAL 125/330] [TRAIN 125/300] 2hhr00by6h7m18i9e65: 30 frames, 29 flows per direction
+[2026-12-03 06:04:38] START train/2hhr00by6h7m18i9e65 forward: target 29 flows
+[2026-12-03 06:04:45] DONE train/2hhr00by6h7m18i9e65 forward: 29/29 | direction 7.0s | total 260.3 min
+[2026-12-03 06:04:47] START train/2hhr00by6h7m18i9e65 backward: target 29 flows
+[2026-12-03 06:04:54] DONE train/2hhr00by6h7m18i9e65 backward: 29/29 | direction 7.4s | total 260.4 min
+[2026-12-03 06:04:56] [GLOBAL 126/330] [TRAIN 126/300] 2htp00dumjp01achpr2: 30 frames, 29 flows per direction
+[2026-12-03 06:04:56] START train/2htp00dumjp01achpr2 forward: target 29 flows
+[2026-12-03 06:05:03] DONE train/2htp00dumjp01achpr2 forward: 29/29 | direction 7.2s | total 260.6 min
+[2026-12-03 06:05:05] START train/2htp00dumjp01achpr2 backward: target 29 flows
+[2026-12-03 06:05:12] DONE train/2htp00dumjp01achpr2 backward: 29/29 | direction 6.8s | total 260.7 min
+[2026-12-03 06:05:14] [GLOBAL 127/330] [TRAIN 127/300] 2rhr00d6uqur617fdr7: 30 frames, 29 flows per direction
+[2026-12-03 06:05:14] START train/2rhr00d6uqur617fdr7 forward: target 29 flows
+[2026-12-03 06:05:21] DONE train/2rhr00d6uqur617fdr7 forward: 29/29 | direction 6.6s | total 260.9 min
+[2026-12-03 06:05:23] START train/2rhr00d6uqur617fdr7 backward: target 29 flows
+[2026-12-03 06:05:29] DONE train/2rhr00d6uqur617fdr7 backward: 29/29 | direction 6.7s | total 261.0 min
+[2026-12-03 06:05:31] [GLOBAL 128/330] [TRAIN 128/300] 2htr00ehfgjl3qsj2se: 30 frames, 29 flows per direction
+[2026-12-03 06:05:31] START train/2htr00ehfgjl3qsj2se forward: target 29 flows
+[2026-12-03 06:05:38] DONE train/2htr00ehfgjl3qsj2se forward: 29/29 | direction 6.9s | total 261.2 min
+[2026-12-03 06:05:40] START train/2htr00ehfgjl3qsj2se backward: target 29 flows
+[2026-12-03 06:05:47] DONE train/2htr00ehfgjl3qsj2se backward: 29/29 | direction 7.0s | total 261.3 min
+[2026-12-03 06:05:49] [GLOBAL 129/330] [TRAIN 129/300] 2rtp00fd0c18ugw6dwg: 30 frames, 29 flows per direction
+[2026-12-03 06:05:49] START train/2rtp00fd0c18ugw6dwg forward: target 29 flows
+[2026-12-03 06:05:56] DONE train/2rtp00fd0c18ugw6dwg forward: 29/29 | direction 7.0s | total 261.5 min
+[2026-12-03 06:05:58] START train/2rtp00fd0c18ugw6dwg backward: target 29 flows
+[2026-12-03 06:06:05] DONE train/2rtp00fd0c18ugw6dwg backward: 29/29 | direction 7.1s | total 261.6 min
+[2026-12-03 06:06:07] [GLOBAL 130/330] [TRAIN 130/300] 2htr00fubxdj4dsu0d0: 30 frames, 29 flows per direction
+[2026-12-03 06:06:07] START train/2htr00fubxdj4dsu0d0 forward: target 29 flows
+[2026-12-03 06:06:14] DONE train/2htr00fubxdj4dsu0d0 forward: 29/29 | direction 6.8s | total 261.8 min
+[2026-12-03 06:06:16] START train/2htr00fubxdj4dsu0d0 backward: target 29 flows
+[2026-12-03 06:06:23] DONE train/2htr00fubxdj4dsu0d0 backward: 29/29 | direction 6.9s | total 261.9 min
+[2026-12-03 06:06:25] [GLOBAL 131/330] [TRAIN 131/300] 2rtp00cdkxwq2ifueap: 30 frames, 29 flows per direction
+[2026-12-03 06:06:25] START train/2rtp00cdkxwq2ifueap forward: target 29 flows
+[2026-12-03 06:06:32] DONE train/2rtp00cdkxwq2ifueap forward: 29/29 | direction 6.8s | total 262.1 min
+[2026-12-03 06:06:34] START train/2rtp00cdkxwq2ifueap backward: target 29 flows
+[2026-12-03 06:06:41] DONE train/2rtp00cdkxwq2ifueap backward: 29/29 | direction 6.9s | total 262.2 min
+[2026-12-03 06:06:43] [GLOBAL 132/330] [TRAIN 132/300] 2rhp00cqeacqpgku8zx: 30 frames, 29 flows per direction
+[2026-12-03 06:06:43] START train/2rhp00cqeacqpgku8zx forward: target 29 flows
+[2026-12-03 06:06:50] DONE train/2rhp00cqeacqpgku8zx forward: 29/29 | direction 7.1s | total 262.4 min
+[2026-12-03 06:06:52] START train/2rhp00cqeacqpgku8zx backward: target 29 flows
+[2026-12-03 06:06:59] DONE train/2rhp00cqeacqpgku8zx backward: 29/29 | direction 7.1s | total 262.5 min
+[2026-12-03 06:07:01] [GLOBAL 133/330] [TRAIN 133/300] 2rtr00cd2gq6yu7br6v: 30 frames, 29 flows per direction
+[2026-12-03 06:07:01] START train/2rtr00cd2gq6yu7br6v forward: target 29 flows
+[2026-12-03 06:07:08] DONE train/2rtr00cd2gq6yu7br6v forward: 29/29 | direction 6.9s | total 262.7 min
+[2026-12-03 06:07:10] START train/2rtr00cd2gq6yu7br6v backward: target 29 flows
+[2026-12-03 06:07:17] DONE train/2rtr00cd2gq6yu7br6v backward: 29/29 | direction 6.9s | total 262.8 min
+[2026-12-03 06:07:19] [GLOBAL 134/330] [TRAIN 134/300] 2htr00csh882kczd6uf: 30 frames, 29 flows per direction
+[2026-12-03 06:07:19] START train/2htr00csh882kczd6uf forward: target 29 flows
+[2026-12-03 06:07:26] DONE train/2htr00csh882kczd6uf forward: 29/29 | direction 7.0s | total 263.0 min
+[2026-12-03 06:07:28] START train/2htr00csh882kczd6uf backward: target 29 flows
+[2026-12-03 06:07:35] DONE train/2htr00csh882kczd6uf backward: 29/29 | direction 6.9s | total 263.1 min
+[2026-12-03 06:07:37] [GLOBAL 135/330] [TRAIN 135/300] 2rhp00fwn466s7ym841: 30 frames, 29 flows per direction
+[2026-12-03 06:07:37] START train/2rhp00fwn466s7ym841 forward: target 29 flows
+[2026-12-03 06:07:44] DONE train/2rhp00fwn466s7ym841 forward: 29/29 | direction 7.0s | total 263.3 min
+[2026-12-03 06:07:46] START train/2rhp00fwn466s7ym841 backward: target 29 flows
+[2026-12-03 06:07:53] DONE train/2rhp00fwn466s7ym841 backward: 29/29 | direction 6.9s | total 263.4 min
+[2026-12-03 06:07:55] [GLOBAL 136/330] [TRAIN 136/300] 2rtp00af2rghhgv6r97: 30 frames, 29 flows per direction
+[2026-12-03 06:07:55] START train/2rtp00af2rghhgv6r97 forward: target 29 flows
+[2026-12-03 06:08:02] DONE train/2rtp00af2rghhgv6r97 forward: 29/29 | direction 6.8s | total 263.6 min
+[2026-12-03 06:08:04] START train/2rtp00af2rghhgv6r97 backward: target 29 flows
+[2026-12-03 06:08:10] DONE train/2rtp00af2rghhgv6r97 backward: 29/29 | direction 6.9s | total 263.7 min
+[2026-12-03 06:08:13] [GLOBAL 137/330] [TRAIN 137/300] 2hhr00b21sodarrxjly: 30 frames, 29 flows per direction
+[2026-12-03 06:08:13] START train/2hhr00b21sodarrxjly forward: target 29 flows
+[2026-12-03 06:08:19] DONE train/2hhr00b21sodarrxjly forward: 29/29 | direction 6.8s | total 263.9 min
+[2026-12-03 06:08:21] START train/2hhr00b21sodarrxjly backward: target 29 flows
+[2026-12-03 06:08:28] DONE train/2hhr00b21sodarrxjly backward: 29/29 | direction 6.9s | total 264.0 min
+[2026-12-03 06:08:30] [GLOBAL 138/330] [TRAIN 138/300] 2hhr00ci15amir0ebwh: 30 frames, 29 flows per direction
+[2026-12-03 06:08:30] START train/2hhr00ci15amir0ebwh forward: target 29 flows
+[2026-12-03 06:08:37] DONE train/2hhr00ci15amir0ebwh forward: 29/29 | direction 6.8s | total 264.2 min
+[2026-12-03 06:08:39] START train/2hhr00ci15amir0ebwh backward: target 29 flows
+[2026-12-03 06:08:46] DONE train/2hhr00ci15amir0ebwh backward: 29/29 | direction 7.0s | total 264.3 min
+[2026-12-03 06:08:48] [GLOBAL 139/330] [TRAIN 139/300] 2htp00bh87jm14moajl: 30 frames, 29 flows per direction
+[2026-12-03 06:08:48] START train/2htp00bh87jm14moajl forward: target 29 flows
+[2026-12-03 06:08:55] DONE train/2htp00bh87jm14moajl forward: 29/29 | direction 6.9s | total 264.5 min
+[2026-12-03 06:08:57] START train/2htp00bh87jm14moajl backward: target 29 flows
+[2026-12-03 06:09:04] DONE train/2htp00bh87jm14moajl backward: 29/29 | direction 7.1s | total 264.6 min
+[2026-12-03 06:09:06] [GLOBAL 140/330] [TRAIN 140/300] 2rtp00fhwsntvsfhq7e: 30 frames, 29 flows per direction
+[2026-12-03 06:09:06] START train/2rtp00fhwsntvsfhq7e forward: target 29 flows
+[2026-12-03 06:09:13] DONE train/2rtp00fhwsntvsfhq7e forward: 29/29 | direction 7.0s | total 264.8 min
+[2026-12-03 06:09:15] START train/2rtp00fhwsntvsfhq7e backward: target 29 flows
+[2026-12-03 06:09:22] DONE train/2rtp00fhwsntvsfhq7e backward: 29/29 | direction 6.9s | total 264.9 min
+[2026-12-03 06:09:24] [GLOBAL 141/330] [TRAIN 141/300] 2htp00dq5q4b62d45o2: 30 frames, 29 flows per direction
+[2026-12-03 06:09:24] START train/2htp00dq5q4b62d45o2 forward: target 29 flows
+[2026-12-03 06:09:31] DONE train/2htp00dq5q4b62d45o2 forward: 29/29 | direction 6.8s | total 265.1 min
+[2026-12-03 06:09:33] START train/2htp00dq5q4b62d45o2 backward: target 29 flows
+[2026-12-03 06:09:40] DONE train/2htp00dq5q4b62d45o2 backward: 29/29 | direction 7.0s | total 265.2 min
+[2026-12-03 06:09:42] [GLOBAL 142/330] [TRAIN 142/300] 2rtr00fcnsj6y5p2bix: 30 frames, 29 flows per direction
+[2026-12-03 06:09:42] START train/2rtr00fcnsj6y5p2bix forward: target 29 flows
+[2026-12-03 06:09:49] DONE train/2rtr00fcnsj6y5p2bix forward: 29/29 | direction 6.9s | total 265.4 min
+[2026-12-03 06:09:51] START train/2rtr00fcnsj6y5p2bix backward: target 29 flows
+[2026-12-03 06:09:58] DONE train/2rtr00fcnsj6y5p2bix backward: 29/29 | direction 7.0s | total 265.5 min
+[2026-12-03 06:10:00] [GLOBAL 143/330] [TRAIN 143/300] 2htp00f2jiep6bwc9ft: 30 frames, 29 flows per direction
+[2026-12-03 06:10:00] START train/2htp00f2jiep6bwc9ft forward: target 29 flows
+[2026-12-03 06:10:07] DONE train/2htp00f2jiep6bwc9ft forward: 29/29 | direction 7.0s | total 265.7 min
+[2026-12-03 06:10:09] START train/2htp00f2jiep6bwc9ft backward: target 29 flows
+[2026-12-03 06:10:16] DONE train/2htp00f2jiep6bwc9ft backward: 29/29 | direction 6.9s | total 265.8 min
+[2026-12-03 06:10:18] [GLOBAL 144/330] [TRAIN 144/300] 2htp00dvjroatxec7h7: 30 frames, 29 flows per direction
+[2026-12-03 06:10:18] START train/2htp00dvjroatxec7h7 forward: target 29 flows
+[2026-12-03 06:10:25] DONE train/2htp00dvjroatxec7h7 forward: 29/29 | direction 7.0s | total 265.9 min
+[2026-12-03 06:10:27] START train/2htp00dvjroatxec7h7 backward: target 29 flows
+[2026-12-03 06:10:33] DONE train/2htp00dvjroatxec7h7 backward: 29/29 | direction 6.9s | total 266.1 min
+[2026-12-03 06:10:35] [GLOBAL 145/330] [TRAIN 145/300] 2htp00eghzlkgvxubm4: 30 frames, 29 flows per direction
+[2026-12-03 06:10:35] START train/2htp00eghzlkgvxubm4 forward: target 29 flows
+[2026-12-03 06:10:42] DONE train/2htp00eghzlkgvxubm4 forward: 29/29 | direction 6.9s | total 266.2 min
+[2026-12-03 06:10:44] START train/2htp00eghzlkgvxubm4 backward: target 29 flows
+[2026-12-03 06:10:51] DONE train/2htp00eghzlkgvxubm4 backward: 29/29 | direction 7.0s | total 266.4 min
+[2026-12-03 06:10:53] [GLOBAL 146/330] [TRAIN 146/300] 2htp00dvomlnpdhxerf: 30 frames, 29 flows per direction
+[2026-12-03 06:10:53] START train/2htp00dvomlnpdhxerf forward: target 29 flows
+[2026-12-03 06:11:00] DONE train/2htp00dvomlnpdhxerf forward: 29/29 | direction 7.0s | total 266.5 min
+[2026-12-03 06:11:02] START train/2htp00dvomlnpdhxerf backward: target 29 flows
+[2026-12-03 06:11:09] DONE train/2htp00dvomlnpdhxerf backward: 29/29 | direction 7.0s | total 266.7 min
+[2026-12-03 06:11:11] [GLOBAL 147/330] [TRAIN 147/300] 2htp00dm7iwo58i5kap: 30 frames, 29 flows per direction
+[2026-12-03 06:11:11] START train/2htp00dm7iwo58i5kap forward: target 29 flows
+[2026-12-03 06:11:18] DONE train/2htp00dm7iwo58i5kap forward: 29/29 | direction 6.9s | total 266.8 min
+[2026-12-03 06:11:20] START train/2htp00dm7iwo58i5kap backward: target 29 flows
+[2026-12-03 06:11:27] DONE train/2htp00dm7iwo58i5kap backward: 29/29 | direction 6.9s | total 267.0 min
+[2026-12-03 06:11:29] [GLOBAL 148/330] [TRAIN 148/300] 2htr00ch53p07se5kyk: 30 frames, 29 flows per direction
+[2026-12-03 06:11:29] START train/2htr00ch53p07se5kyk forward: target 29 flows
+[2026-12-03 06:11:36] DONE train/2htr00ch53p07se5kyk forward: 29/29 | direction 7.0s | total 267.1 min
+[2026-12-03 06:11:38] START train/2htr00ch53p07se5kyk backward: target 29 flows
+[2026-12-03 06:11:45] DONE train/2htr00ch53p07se5kyk backward: 29/29 | direction 7.0s | total 267.3 min
+[2026-12-03 06:11:47] [GLOBAL 149/330] [TRAIN 149/300] 2htp00b0rd0nloi536m: 30 frames, 29 flows per direction
+[2026-12-03 06:11:47] START train/2htp00b0rd0nloi536m forward: target 29 flows
+[2026-12-03 06:11:54] DONE train/2htp00b0rd0nloi536m forward: 29/29 | direction 6.9s | total 267.4 min
+[2026-12-03 06:11:56] START train/2htp00b0rd0nloi536m backward: target 29 flows
+[2026-12-03 06:12:03] DONE train/2htp00b0rd0nloi536m backward: 29/29 | direction 7.1s | total 267.6 min
+[2026-12-03 06:12:05] [GLOBAL 150/330] [TRAIN 150/300] 2rhp00ajn0z4zh5nmoo: 30 frames, 29 flows per direction
+[2026-12-03 06:12:05] START train/2rhp00ajn0z4zh5nmoo forward: target 29 flows
+[2026-12-03 06:12:12] DONE train/2rhp00ajn0z4zh5nmoo forward: 29/29 | direction 7.0s | total 267.7 min
+[2026-12-03 06:12:14] START train/2rhp00ajn0z4zh5nmoo backward: target 29 flows
+[2026-12-03 06:12:21] DONE train/2rhp00ajn0z4zh5nmoo backward: 29/29 | direction 7.0s | total 267.9 min
+[2026-12-03 06:12:23] [GLOBAL 151/330] [TRAIN 151/300] 2htp00ceerbfral80h7: 30 frames, 29 flows per direction
+[2026-12-03 06:12:23] START train/2htp00ceerbfral80h7 forward: target 29 flows
+[2026-12-03 06:12:30] DONE train/2htp00ceerbfral80h7 forward: 29/29 | direction 6.9s | total 268.0 min
+[2026-12-03 06:12:32] START train/2htp00ceerbfral80h7 backward: target 29 flows
+[2026-12-03 06:12:39] DONE train/2htp00ceerbfral80h7 backward: 29/29 | direction 7.0s | total 268.2 min
+[2026-12-03 06:12:41] [GLOBAL 152/330] [TRAIN 152/300] 2htp00a1ba0s1dyc5fe: 30 frames, 29 flows per direction
+[2026-12-03 06:12:41] START train/2htp00a1ba0s1dyc5fe forward: target 29 flows
+[2026-12-03 06:12:48] DONE train/2htp00a1ba0s1dyc5fe forward: 29/29 | direction 7.0s | total 268.3 min
+[2026-12-03 06:12:50] START train/2htp00a1ba0s1dyc5fe backward: target 29 flows
+[2026-12-03 06:12:57] DONE train/2htp00a1ba0s1dyc5fe backward: 29/29 | direction 7.0s | total 268.5 min
+[2026-12-03 06:12:59] [GLOBAL 153/330] [TRAIN 153/300] 2htr00aj5ekqw0hz4qd: 30 frames, 29 flows per direction
+[2026-12-03 06:12:59] START train/2htr00aj5ekqw0hz4qd forward: target 29 flows
+[2026-12-03 06:13:06] DONE train/2htr00aj5ekqw0hz4qd forward: 29/29 | direction 7.1s | total 268.6 min
+[2026-12-03 06:13:08] START train/2htr00aj5ekqw0hz4qd backward: target 29 flows
+[2026-12-03 06:13:15] DONE train/2htr00aj5ekqw0hz4qd backward: 29/29 | direction 7.0s | total 268.8 min
+[2026-12-03 06:13:17] [GLOBAL 154/330] [TRAIN 154/300] 2rtp00fux6t1tnusv0r: 30 frames, 29 flows per direction
+[2026-12-03 06:13:17] START train/2rtp00fux6t1tnusv0r forward: target 29 flows
+[2026-12-03 06:13:24] DONE train/2rtp00fux6t1tnusv0r forward: 29/29 | direction 7.0s | total 268.9 min
+[2026-12-03 06:13:26] START train/2rtp00fux6t1tnusv0r backward: target 29 flows
+[2026-12-03 06:13:33] DONE train/2rtp00fux6t1tnusv0r backward: 29/29 | direction 6.8s | total 269.1 min
+[2026-12-03 06:13:35] [GLOBAL 155/330] [TRAIN 155/300] 2rtp00a5ukjtm3drj6k: 30 frames, 29 flows per direction
+[2026-12-03 06:13:35] START train/2rtp00a5ukjtm3drj6k forward: target 29 flows
+[2026-12-03 06:13:42] DONE train/2rtp00a5ukjtm3drj6k forward: 29/29 | direction 6.9s | total 269.2 min
+[2026-12-03 06:13:44] START train/2rtp00a5ukjtm3drj6k backward: target 29 flows
+[2026-12-03 06:13:51] DONE train/2rtp00a5ukjtm3drj6k backward: 29/29 | direction 6.8s | total 269.4 min
+[2026-12-03 06:13:53] [GLOBAL 156/330] [TRAIN 156/300] 2htp00fh6sk1ffbbcok: 30 frames, 29 flows per direction
+[2026-12-03 06:13:53] START train/2htp00fh6sk1ffbbcok forward: target 29 flows
+[2026-12-03 06:14:00] DONE train/2htp00fh6sk1ffbbcok forward: 29/29 | direction 7.0s | total 269.5 min
+[2026-12-03 06:14:02] START train/2htp00fh6sk1ffbbcok backward: target 29 flows
+[2026-12-03 06:14:09] DONE train/2htp00fh6sk1ffbbcok backward: 29/29 | direction 6.9s | total 269.7 min
+[2026-12-03 06:14:11] [GLOBAL 157/330] [TRAIN 157/300] 2rtr00bstosq9pdmj4k: 30 frames, 29 flows per direction
+[2026-12-03 06:14:11] START train/2rtr00bstosq9pdmj4k forward: target 29 flows
+[2026-12-03 06:14:18] DONE train/2rtr00bstosq9pdmj4k forward: 29/29 | direction 6.9s | total 269.8 min
+[2026-12-03 06:14:20] START train/2rtr00bstosq9pdmj4k backward: target 29 flows
+[2026-12-03 06:14:27] DONE train/2rtr00bstosq9pdmj4k backward: 29/29 | direction 7.1s | total 270.0 min
+[2026-12-03 06:14:29] [GLOBAL 158/330] [TRAIN 158/300] 2htr00dfkvmiuhz9ogi: 30 frames, 29 flows per direction
+[2026-12-03 06:14:29] START train/2htr00dfkvmiuhz9ogi forward: target 29 flows
+[2026-12-03 06:14:36] DONE train/2htr00dfkvmiuhz9ogi forward: 29/29 | direction 7.0s | total 270.1 min
+[2026-12-03 06:14:38] START train/2htr00dfkvmiuhz9ogi backward: target 29 flows
+[2026-12-03 06:14:45] DONE train/2htr00dfkvmiuhz9ogi backward: 29/29 | direction 7.1s | total 270.3 min
+[2026-12-03 06:14:47] [GLOBAL 159/330] [TRAIN 159/300] 2rhr00ephm9ekdmdixs: 30 frames, 29 flows per direction
+[2026-12-03 06:14:47] START train/2rhr00ephm9ekdmdixs forward: target 29 flows
+[2026-12-03 06:14:54] DONE train/2rhr00ephm9ekdmdixs forward: 29/29 | direction 6.9s | total 270.4 min
+[2026-12-03 06:14:56] START train/2rhr00ephm9ekdmdixs backward: target 29 flows
+[2026-12-03 06:15:03] DONE train/2rhr00ephm9ekdmdixs backward: 29/29 | direction 7.0s | total 270.6 min
+[2026-12-03 06:15:05] [GLOBAL 160/330] [TRAIN 160/300] 2htp00axa8gzavyksj9: 30 frames, 29 flows per direction
+[2026-12-03 06:15:05] START train/2htp00axa8gzavyksj9 forward: target 29 flows
+[2026-12-03 06:15:12] DONE train/2htp00axa8gzavyksj9 forward: 29/29 | direction 6.9s | total 270.7 min
+[2026-12-03 06:15:14] START train/2htp00axa8gzavyksj9 backward: target 29 flows
+[2026-12-03 06:15:21] DONE train/2htp00axa8gzavyksj9 backward: 29/29 | direction 7.0s | total 270.9 min
+[2026-12-03 06:15:23] [GLOBAL 161/330] [TRAIN 161/300] 2htr00bh7szfslxwhcm: 30 frames, 29 flows per direction
+[2026-12-03 06:15:23] START train/2htr00bh7szfslxwhcm forward: target 29 flows
+[2026-12-03 06:15:30] DONE train/2htr00bh7szfslxwhcm forward: 29/29 | direction 7.0s | total 271.0 min
+[2026-12-03 06:15:32] START train/2htr00bh7szfslxwhcm backward: target 29 flows
+[2026-12-03 06:15:39] DONE train/2htr00bh7szfslxwhcm backward: 29/29 | direction 6.9s | total 271.2 min
+[2026-12-03 06:15:41] [GLOBAL 162/330] [TRAIN 162/300] 2rtp00bf6pjhnw8xcbh: 30 frames, 29 flows per direction
+[2026-12-03 06:15:41] START train/2rtp00bf6pjhnw8xcbh forward: target 29 flows
+[2026-12-03 06:15:47] DONE train/2rtp00bf6pjhnw8xcbh forward: 29/29 | direction 6.9s | total 271.3 min
+[2026-12-03 06:15:49] START train/2rtp00bf6pjhnw8xcbh backward: target 29 flows
+[2026-12-03 06:15:56] DONE train/2rtp00bf6pjhnw8xcbh backward: 29/29 | direction 6.9s | total 271.5 min
+[2026-12-03 06:15:58] [GLOBAL 163/330] [TRAIN 163/300] 2htr00cpvakzq2qp5il: 30 frames, 29 flows per direction
+[2026-12-03 06:15:58] START train/2htr00cpvakzq2qp5il forward: target 29 flows
+[2026-12-03 06:16:05] DONE train/2htr00cpvakzq2qp5il forward: 29/29 | direction 7.1s | total 271.6 min
+[2026-12-03 06:16:07] START train/2htr00cpvakzq2qp5il backward: target 29 flows
+[2026-12-03 06:16:14] DONE train/2htr00cpvakzq2qp5il backward: 29/29 | direction 6.8s | total 271.8 min
+[2026-12-03 06:16:16] [GLOBAL 164/330] [TRAIN 164/300] 2hhr00a1ubcsue1syta: 30 frames, 29 flows per direction
+[2026-12-03 06:16:16] START train/2hhr00a1ubcsue1syta forward: target 29 flows
+[2026-12-03 06:16:23] DONE train/2hhr00a1ubcsue1syta forward: 29/29 | direction 7.0s | total 271.9 min
+[2026-12-03 06:16:25] START train/2hhr00a1ubcsue1syta backward: target 29 flows
+[2026-12-03 06:16:32] DONE train/2hhr00a1ubcsue1syta backward: 29/29 | direction 7.0s | total 272.1 min
+[2026-12-03 06:16:34] [GLOBAL 165/330] [TRAIN 165/300] 2rtr00afoz166gle34f: 30 frames, 29 flows per direction
+[2026-12-03 06:16:34] START train/2rtr00afoz166gle34f forward: target 29 flows
+[2026-12-03 06:16:41] DONE train/2rtr00afoz166gle34f forward: 29/29 | direction 6.9s | total 272.2 min
+[2026-12-03 06:16:43] START train/2rtr00afoz166gle34f backward: target 29 flows
+[2026-12-03 06:16:50] DONE train/2rtr00afoz166gle34f backward: 29/29 | direction 6.9s | total 272.4 min
+[2026-12-03 06:16:52] [GLOBAL 166/330] [TRAIN 166/300] 2rhp00fg9sv1xxqhkx0: 30 frames, 29 flows per direction
+[2026-12-03 06:16:52] START train/2rhp00fg9sv1xxqhkx0 forward: target 29 flows
+[2026-12-03 06:16:59] DONE train/2rhp00fg9sv1xxqhkx0 forward: 29/29 | direction 6.9s | total 272.5 min
+[2026-12-03 06:17:01] START train/2rhp00fg9sv1xxqhkx0 backward: target 29 flows
+[2026-12-03 06:17:08] DONE train/2rhp00fg9sv1xxqhkx0 backward: 29/29 | direction 7.0s | total 272.7 min
+[2026-12-03 06:17:10] [GLOBAL 167/330] [TRAIN 167/300] 2rhp00f0duk5z1jynmk: 30 frames, 29 flows per direction
+[2026-12-03 06:17:10] START train/2rhp00f0duk5z1jynmk forward: target 29 flows
+[2026-12-03 06:17:17] DONE train/2rhp00f0duk5z1jynmk forward: 29/29 | direction 6.9s | total 272.8 min
+[2026-12-03 06:17:19] START train/2rhp00f0duk5z1jynmk backward: target 29 flows
+[2026-12-03 06:17:26] DONE train/2rhp00f0duk5z1jynmk backward: 29/29 | direction 6.9s | total 273.0 min
+[2026-12-03 06:17:28] [GLOBAL 168/330] [TRAIN 168/300] 2rhr00fpoecm0ovf9po: 30 frames, 29 flows per direction
+[2026-12-03 06:17:28] START train/2rhr00fpoecm0ovf9po forward: target 29 flows
+[2026-12-03 06:17:35] DONE train/2rhr00fpoecm0ovf9po forward: 29/29 | direction 7.0s | total 273.1 min
+[2026-12-03 06:17:37] START train/2rhr00fpoecm0ovf9po backward: target 29 flows
+[2026-12-03 06:17:44] DONE train/2rhr00fpoecm0ovf9po backward: 29/29 | direction 7.0s | total 273.3 min
+[2026-12-03 06:17:46] [GLOBAL 169/330] [TRAIN 169/300] 2hhp00d6fzfreht87jt: 30 frames, 29 flows per direction
+[2026-12-03 06:17:46] START train/2hhp00d6fzfreht87jt forward: target 29 flows
+[2026-12-03 06:17:53] DONE train/2hhp00d6fzfreht87jt forward: 29/29 | direction 6.9s | total 273.4 min
+[2026-12-03 06:17:55] START train/2hhp00d6fzfreht87jt backward: target 29 flows
+[2026-12-03 06:18:02] DONE train/2hhp00d6fzfreht87jt backward: 29/29 | direction 7.1s | total 273.6 min
+[2026-12-03 06:18:04] [GLOBAL 170/330] [TRAIN 170/300] 2rtp00d4acszz285oho: 30 frames, 29 flows per direction
+[2026-12-03 06:18:04] START train/2rtp00d4acszz285oho forward: target 29 flows
+[2026-12-03 06:18:11] DONE train/2rtp00d4acszz285oho forward: 29/29 | direction 7.4s | total 273.7 min
+[2026-12-03 06:18:13] START train/2rtp00d4acszz285oho backward: target 29 flows
+[2026-12-03 06:18:21] DONE train/2rtp00d4acszz285oho backward: 29/29 | direction 7.3s | total 273.9 min
+[2026-12-03 06:18:23] [GLOBAL 171/330] [TRAIN 171/300] 2hhp00e6ybwdn9abj4g: 30 frames, 29 flows per direction
+[2026-12-03 06:18:23] START train/2hhp00e6ybwdn9abj4g forward: target 29 flows
+[2026-12-03 06:18:30] DONE train/2hhp00e6ybwdn9abj4g forward: 29/29 | direction 7.0s | total 274.0 min
+[2026-12-03 06:18:32] START train/2hhp00e6ybwdn9abj4g backward: target 29 flows
+[2026-12-03 06:18:39] DONE train/2hhp00e6ybwdn9abj4g backward: 29/29 | direction 6.9s | total 274.2 min
+[2026-12-03 06:18:41] [GLOBAL 172/330] [TRAIN 172/300] 2rtr00b0lp8b83gu5l8: 30 frames, 29 flows per direction
+[2026-12-03 06:18:41] START train/2rtr00b0lp8b83gu5l8 forward: target 29 flows
+[2026-12-03 06:18:48] DONE train/2rtr00b0lp8b83gu5l8 forward: 29/29 | direction 7.0s | total 274.3 min
+[2026-12-03 06:18:50] START train/2rtr00b0lp8b83gu5l8 backward: target 29 flows
+[2026-12-03 06:18:57] DONE train/2rtr00b0lp8b83gu5l8 backward: 29/29 | direction 7.0s | total 274.5 min
+[2026-12-03 06:18:59] [GLOBAL 173/330] [TRAIN 173/300] 2htr00ce3m2hju0qztx: 30 frames, 29 flows per direction
+[2026-12-03 06:18:59] START train/2htr00ce3m2hju0qztx forward: target 29 flows
+[2026-12-03 06:19:06] DONE train/2htr00ce3m2hju0qztx forward: 29/29 | direction 7.1s | total 274.6 min
+[2026-12-03 06:19:08] START train/2htr00ce3m2hju0qztx backward: target 29 flows
+[2026-12-03 06:19:15] DONE train/2htr00ce3m2hju0qztx backward: 29/29 | direction 6.9s | total 274.8 min
+[2026-12-03 06:19:17] [GLOBAL 174/330] [TRAIN 174/300] 2rtr00b0ft4b2h8e0sn: 30 frames, 29 flows per direction
+[2026-12-03 06:19:17] START train/2rtr00b0ft4b2h8e0sn forward: target 29 flows
+[2026-12-03 06:19:24] DONE train/2rtr00b0ft4b2h8e0sn forward: 29/29 | direction 7.0s | total 274.9 min
+[2026-12-03 06:19:26] START train/2rtr00b0ft4b2h8e0sn backward: target 29 flows
+[2026-12-03 06:19:33] DONE train/2rtr00b0ft4b2h8e0sn backward: 29/29 | direction 6.8s | total 275.1 min
+[2026-12-03 06:19:35] [GLOBAL 175/330] [TRAIN 175/300] 2rtp00cy0dpl6bpkgk0: 30 frames, 29 flows per direction
+[2026-12-03 06:19:35] START train/2rtp00cy0dpl6bpkgk0 forward: target 29 flows
+[2026-12-03 06:19:41] DONE train/2rtp00cy0dpl6bpkgk0 forward: 29/29 | direction 6.9s | total 275.2 min
+[2026-12-03 06:19:43] START train/2rtp00cy0dpl6bpkgk0 backward: target 29 flows
+[2026-12-03 06:19:50] DONE train/2rtp00cy0dpl6bpkgk0 backward: 29/29 | direction 6.9s | total 275.4 min
+[2026-12-03 06:19:52] [GLOBAL 176/330] [TRAIN 176/300] 2rhp00dlhiw74hnqnl3: 30 frames, 29 flows per direction
+[2026-12-03 06:19:52] START train/2rhp00dlhiw74hnqnl3 forward: target 29 flows
+[2026-12-03 06:19:59] DONE train/2rhp00dlhiw74hnqnl3 forward: 29/29 | direction 7.1s | total 275.5 min
+[2026-12-03 06:20:01] START train/2rhp00dlhiw74hnqnl3 backward: target 29 flows
+[2026-12-03 06:20:08] DONE train/2rhp00dlhiw74hnqnl3 backward: 29/29 | direction 6.9s | total 275.7 min
+[2026-12-03 06:20:10] [GLOBAL 177/330] [TRAIN 177/300] 2hhp00cnncyzb5gy64r: 30 frames, 29 flows per direction
+[2026-12-03 06:20:10] START train/2hhp00cnncyzb5gy64r forward: target 29 flows
+[2026-12-03 06:20:17] DONE train/2hhp00cnncyzb5gy64r forward: 29/29 | direction 6.8s | total 275.8 min
+[2026-12-03 06:20:19] START train/2hhp00cnncyzb5gy64r backward: target 29 flows
+[2026-12-03 06:20:26] DONE train/2hhp00cnncyzb5gy64r backward: 29/29 | direction 7.0s | total 276.0 min
+[2026-12-03 06:20:28] [GLOBAL 178/330] [TRAIN 178/300] 2rhp00blds0ion8k9c9: 30 frames, 29 flows per direction
+[2026-12-03 06:20:28] START train/2rhp00blds0ion8k9c9 forward: target 29 flows
+[2026-12-03 06:20:35] DONE train/2rhp00blds0ion8k9c9 forward: 29/29 | direction 6.8s | total 276.1 min
+[2026-12-03 06:20:37] START train/2rhp00blds0ion8k9c9 backward: target 29 flows
+[2026-12-03 06:20:44] DONE train/2rhp00blds0ion8k9c9 backward: 29/29 | direction 7.1s | total 276.3 min
+[2026-12-03 06:20:46] [GLOBAL 179/330] [TRAIN 179/300] 2rtp00co5uw6nzb5thg: 30 frames, 29 flows per direction
+[2026-12-03 06:20:46] START train/2rtp00co5uw6nzb5thg forward: target 29 flows
+[2026-12-03 06:20:53] DONE train/2rtp00co5uw6nzb5thg forward: 29/29 | direction 6.9s | total 276.4 min
+[2026-12-03 06:20:55] START train/2rtp00co5uw6nzb5thg backward: target 29 flows
+[2026-12-03 06:21:02] DONE train/2rtp00co5uw6nzb5thg backward: 29/29 | direction 7.1s | total 276.6 min
+[2026-12-03 06:21:04] [GLOBAL 180/330] [TRAIN 180/300] 2rhr00d1p1klv24hsya: 30 frames, 29 flows per direction
+[2026-12-03 06:21:04] START train/2rhr00d1p1klv24hsya forward: target 29 flows
+[2026-12-03 06:21:11] DONE train/2rhr00d1p1klv24hsya forward: 29/29 | direction 6.9s | total 276.7 min
+[2026-12-03 06:21:13] START train/2rhr00d1p1klv24hsya backward: target 29 flows
+[2026-12-03 06:21:20] DONE train/2rhr00d1p1klv24hsya backward: 29/29 | direction 7.1s | total 276.9 min
+[2026-12-03 06:21:22] [GLOBAL 181/330] [TRAIN 181/300] 2htr00c3wpc4ubtobl3: 30 frames, 29 flows per direction
+[2026-12-03 06:21:22] START train/2htr00c3wpc4ubtobl3 forward: target 29 flows
+[2026-12-03 06:21:29] DONE train/2htr00c3wpc4ubtobl3 forward: 29/29 | direction 6.9s | total 277.0 min
+[2026-12-03 06:21:31] START train/2htr00c3wpc4ubtobl3 backward: target 29 flows
+[2026-12-03 06:21:38] DONE train/2htr00c3wpc4ubtobl3 backward: 29/29 | direction 6.9s | total 277.2 min
+[2026-12-03 06:21:40] [GLOBAL 182/330] [TRAIN 182/300] 2rtr00fncuo9rl35aou: 30 frames, 29 flows per direction
+[2026-12-03 06:21:40] START train/2rtr00fncuo9rl35aou forward: target 29 flows
+[2026-12-03 06:21:47] DONE train/2rtr00fncuo9rl35aou forward: 29/29 | direction 7.0s | total 277.3 min
+[2026-12-03 06:21:49] START train/2rtr00fncuo9rl35aou backward: target 29 flows
+[2026-12-03 06:21:56] DONE train/2rtr00fncuo9rl35aou backward: 29/29 | direction 7.0s | total 277.5 min
+[2026-12-03 06:21:58] [GLOBAL 183/330] [TRAIN 183/300] 2hhp00dr64qi67nb924: 30 frames, 29 flows per direction
+[2026-12-03 06:21:58] START train/2hhp00dr64qi67nb924 forward: target 29 flows
+[2026-12-03 06:22:05] DONE train/2hhp00dr64qi67nb924 forward: 29/29 | direction 7.0s | total 277.6 min
+[2026-12-03 06:22:07] START train/2hhp00dr64qi67nb924 backward: target 29 flows
+[2026-12-03 06:22:14] DONE train/2hhp00dr64qi67nb924 backward: 29/29 | direction 6.9s | total 277.8 min
+[2026-12-03 06:22:16] [GLOBAL 184/330] [TRAIN 184/300] 2rtp00c7y7fafhbon9s: 30 frames, 29 flows per direction
+[2026-12-03 06:22:16] START train/2rtp00c7y7fafhbon9s forward: target 29 flows
+[2026-12-03 06:22:23] DONE train/2rtp00c7y7fafhbon9s forward: 29/29 | direction 7.0s | total 277.9 min
+[2026-12-03 06:22:25] START train/2rtp00c7y7fafhbon9s backward: target 29 flows
+[2026-12-03 06:22:32] DONE train/2rtp00c7y7fafhbon9s backward: 29/29 | direction 7.2s | total 278.1 min
+[2026-12-03 06:22:34] [GLOBAL 185/330] [TRAIN 185/300] 2htp00cmujqqxi623al: 30 frames, 29 flows per direction
+[2026-12-03 06:22:34] START train/2htp00cmujqqxi623al forward: target 29 flows
+[2026-12-03 06:22:41] DONE train/2htp00cmujqqxi623al forward: 29/29 | direction 6.9s | total 278.2 min
+[2026-12-03 06:22:43] START train/2htp00cmujqqxi623al backward: target 29 flows
+[2026-12-03 06:22:50] DONE train/2htp00cmujqqxi623al backward: 29/29 | direction 7.0s | total 278.4 min
+[2026-12-03 06:22:52] [GLOBAL 186/330] [TRAIN 186/300] 2rtp00fx2wosrrwd1zk: 30 frames, 29 flows per direction
+[2026-12-03 06:22:52] START train/2rtp00fx2wosrrwd1zk forward: target 29 flows
+[2026-12-03 06:23:00] DONE train/2rtp00fx2wosrrwd1zk forward: 29/29 | direction 7.4s | total 278.5 min
+[2026-12-03 06:23:02] START train/2rtp00fx2wosrrwd1zk backward: target 29 flows
+[2026-12-03 06:23:08] DONE train/2rtp00fx2wosrrwd1zk backward: 29/29 | direction 6.9s | total 278.7 min
+[2026-12-03 06:23:10] [GLOBAL 187/330] [TRAIN 187/300] 2hhp00eiy1b4nfe69rw: 30 frames, 29 flows per direction
+[2026-12-03 06:23:10] START train/2hhp00eiy1b4nfe69rw forward: target 29 flows
+[2026-12-03 06:23:17] DONE train/2hhp00eiy1b4nfe69rw forward: 29/29 | direction 7.0s | total 278.8 min
+[2026-12-03 06:23:19] START train/2hhp00eiy1b4nfe69rw backward: target 29 flows
+[2026-12-03 06:23:26] DONE train/2hhp00eiy1b4nfe69rw backward: 29/29 | direction 7.0s | total 279.0 min
+[2026-12-03 06:23:28] [GLOBAL 188/330] [TRAIN 188/300] 2htp00czqgntka7o1r5: 30 frames, 29 flows per direction
+[2026-12-03 06:23:28] START train/2htp00czqgntka7o1r5 forward: target 29 flows
+[2026-12-03 06:23:35] DONE train/2htp00czqgntka7o1r5 forward: 29/29 | direction 6.9s | total 279.1 min
+[2026-12-03 06:23:37] START train/2htp00czqgntka7o1r5 backward: target 29 flows
+[2026-12-03 06:23:44] DONE train/2htp00czqgntka7o1r5 backward: 29/29 | direction 7.0s | total 279.3 min
+[2026-12-03 06:23:46] [GLOBAL 189/330] [TRAIN 189/300] 2rtr00c4akckou8lvnr: 30 frames, 29 flows per direction
+[2026-12-03 06:23:46] START train/2rtr00c4akckou8lvnr forward: target 29 flows
+[2026-12-03 06:23:53] DONE train/2rtr00c4akckou8lvnr forward: 29/29 | direction 6.9s | total 279.4 min
+[2026-12-03 06:23:55] START train/2rtr00c4akckou8lvnr backward: target 29 flows
+[2026-12-03 06:24:03] DONE train/2rtr00c4akckou8lvnr backward: 29/29 | direction 7.3s | total 279.6 min
+[2026-12-03 06:24:05] [GLOBAL 190/330] [TRAIN 190/300] 2rtp00cfnmhq87gmjeh: 30 frames, 29 flows per direction
+[2026-12-03 06:24:05] START train/2rtp00cfnmhq87gmjeh forward: target 29 flows
+[2026-12-03 06:24:11] DONE train/2rtp00cfnmhq87gmjeh forward: 29/29 | direction 6.8s | total 279.7 min
+[2026-12-03 06:24:13] START train/2rtp00cfnmhq87gmjeh backward: target 29 flows
+[2026-12-03 06:24:20] DONE train/2rtp00cfnmhq87gmjeh backward: 29/29 | direction 7.0s | total 279.9 min
+[2026-12-03 06:24:22] [GLOBAL 191/330] [TRAIN 191/300] 2rtr00f53v40it0apvt: 30 frames, 29 flows per direction
+[2026-12-03 06:24:22] START train/2rtr00f53v40it0apvt forward: target 29 flows
+[2026-12-03 06:24:29] DONE train/2rtr00f53v40it0apvt forward: 29/29 | direction 6.9s | total 280.0 min
+[2026-12-03 06:24:31] START train/2rtr00f53v40it0apvt backward: target 29 flows
+[2026-12-03 06:24:38] DONE train/2rtr00f53v40it0apvt backward: 29/29 | direction 6.8s | total 280.2 min
+[2026-12-03 06:24:40] [GLOBAL 192/330] [TRAIN 192/300] 2rtr00br860umw1e7nn: 30 frames, 29 flows per direction
+[2026-12-03 06:24:40] START train/2rtr00br860umw1e7nn forward: target 29 flows
+[2026-12-03 06:24:47] DONE train/2rtr00br860umw1e7nn forward: 29/29 | direction 7.0s | total 280.3 min
+[2026-12-03 06:24:49] START train/2rtr00br860umw1e7nn backward: target 29 flows
+[2026-12-03 06:24:56] DONE train/2rtr00br860umw1e7nn backward: 29/29 | direction 6.9s | total 280.5 min
+[2026-12-03 06:24:58] [GLOBAL 193/330] [TRAIN 193/300] 2htr00flhmfgomj8erp: 30 frames, 29 flows per direction
+[2026-12-03 06:24:58] START train/2htr00flhmfgomj8erp forward: target 29 flows
+[2026-12-03 06:25:05] DONE train/2htr00flhmfgomj8erp forward: 29/29 | direction 7.0s | total 280.6 min
+[2026-12-03 06:25:07] START train/2htr00flhmfgomj8erp backward: target 29 flows
+[2026-12-03 06:25:14] DONE train/2htr00flhmfgomj8erp backward: 29/29 | direction 6.9s | total 280.8 min
+[2026-12-03 06:25:16] [GLOBAL 194/330] [TRAIN 194/300] 2rtr00fgpkxx2wv8qkq: 30 frames, 29 flows per direction
+[2026-12-03 06:25:16] START train/2rtr00fgpkxx2wv8qkq forward: target 29 flows
+[2026-12-03 06:25:23] DONE train/2rtr00fgpkxx2wv8qkq forward: 29/29 | direction 6.9s | total 280.9 min
+[2026-12-03 06:25:25] START train/2rtr00fgpkxx2wv8qkq backward: target 29 flows
+[2026-12-03 06:25:32] DONE train/2rtr00fgpkxx2wv8qkq backward: 29/29 | direction 7.2s | total 281.1 min
+[2026-12-03 06:25:34] [GLOBAL 195/330] [TRAIN 195/300] 2htp00ek9owy1ygelaf: 30 frames, 29 flows per direction
+[2026-12-03 06:25:34] START train/2htp00ek9owy1ygelaf forward: target 29 flows
+[2026-12-03 06:25:41] DONE train/2htp00ek9owy1ygelaf forward: 29/29 | direction 6.9s | total 281.2 min
+[2026-12-03 06:25:43] START train/2htp00ek9owy1ygelaf backward: target 29 flows
+[2026-12-03 06:25:50] DONE train/2htp00ek9owy1ygelaf backward: 29/29 | direction 6.9s | total 281.4 min
+[2026-12-03 06:25:52] [GLOBAL 196/330] [TRAIN 196/300] 2htr00fr2i3emmo92y8: 30 frames, 29 flows per direction
+[2026-12-03 06:25:52] START train/2htr00fr2i3emmo92y8 forward: target 29 flows
+[2026-12-03 06:25:59] DONE train/2htr00fr2i3emmo92y8 forward: 29/29 | direction 7.0s | total 281.5 min
+[2026-12-03 06:26:01] START train/2htr00fr2i3emmo92y8 backward: target 29 flows
+[2026-12-03 06:26:08] DONE train/2htr00fr2i3emmo92y8 backward: 29/29 | direction 6.9s | total 281.7 min
+[2026-12-03 06:26:10] [GLOBAL 197/330] [TRAIN 197/300] 2htr00fzjty1fa0dj97: 30 frames, 29 flows per direction
+[2026-12-03 06:26:10] START train/2htr00fzjty1fa0dj97 forward: target 29 flows
+[2026-12-03 06:26:17] DONE train/2htr00fzjty1fa0dj97 forward: 29/29 | direction 7.0s | total 281.8 min
+[2026-12-03 06:26:19] START train/2htr00fzjty1fa0dj97 backward: target 29 flows
+[2026-12-03 06:26:26] DONE train/2htr00fzjty1fa0dj97 backward: 29/29 | direction 6.9s | total 282.0 min
+[2026-12-03 06:26:28] [GLOBAL 198/330] [TRAIN 198/300] 2rtr00cjy25ubrz6gyf: 30 frames, 29 flows per direction
+[2026-12-03 06:26:28] START train/2rtr00cjy25ubrz6gyf forward: target 29 flows
+[2026-12-03 06:26:35] DONE train/2rtr00cjy25ubrz6gyf forward: 29/29 | direction 6.9s | total 282.1 min
+[2026-12-03 06:26:37] START train/2rtr00cjy25ubrz6gyf backward: target 29 flows
+[2026-12-03 06:26:44] DONE train/2rtr00cjy25ubrz6gyf backward: 29/29 | direction 7.0s | total 282.3 min
+[2026-12-03 06:26:46] [GLOBAL 199/330] [TRAIN 199/300] 2htr00eksiod40yk4q7: 30 frames, 29 flows per direction
+[2026-12-03 06:26:46] START train/2htr00eksiod40yk4q7 forward: target 29 flows
+[2026-12-03 06:26:53] DONE train/2htr00eksiod40yk4q7 forward: 29/29 | direction 7.0s | total 282.4 min
+[2026-12-03 06:26:55] START train/2htr00eksiod40yk4q7 backward: target 29 flows
+[2026-12-03 06:27:01] DONE train/2htr00eksiod40yk4q7 backward: 29/29 | direction 6.7s | total 282.6 min
+[2026-12-03 06:27:03] [GLOBAL 200/330] [TRAIN 200/300] 2rtr00d32b40rjxe7xo: 30 frames, 29 flows per direction
+[2026-12-03 06:27:03] START train/2rtr00d32b40rjxe7xo forward: target 29 flows
+[2026-12-03 06:27:10] DONE train/2rtr00d32b40rjxe7xo forward: 29/29 | direction 6.9s | total 282.7 min
+[2026-12-03 06:27:12] START train/2rtr00d32b40rjxe7xo backward: target 29 flows
+[2026-12-03 06:27:19] DONE train/2rtr00d32b40rjxe7xo backward: 29/29 | direction 6.9s | total 282.9 min
+[2026-12-03 06:27:21] [GLOBAL 201/330] [TRAIN 201/300] 3htr00evi767khsvv3r: 30 frames, 29 flows per direction
+[2026-12-03 06:27:21] START train/3htr00evi767khsvv3r forward: target 29 flows
+[2026-12-03 06:27:28] DONE train/3htr00evi767khsvv3r forward: 29/29 | direction 6.9s | total 283.0 min
+[2026-12-03 06:27:30] START train/3htr00evi767khsvv3r backward: target 29 flows
+[2026-12-03 06:27:37] DONE train/3htr00evi767khsvv3r backward: 29/29 | direction 7.2s | total 283.2 min
+[2026-12-03 06:27:39] [GLOBAL 202/330] [TRAIN 202/300] 3rtp00e2cnef7mvo0h9: 30 frames, 29 flows per direction
+[2026-12-03 06:27:39] START train/3rtp00e2cnef7mvo0h9 forward: target 29 flows
+[2026-12-03 06:27:46] DONE train/3rtp00e2cnef7mvo0h9 forward: 29/29 | direction 7.0s | total 283.3 min
+[2026-12-03 06:27:48] START train/3rtp00e2cnef7mvo0h9 backward: target 29 flows
+[2026-12-03 06:27:55] DONE train/3rtp00e2cnef7mvo0h9 backward: 29/29 | direction 6.9s | total 283.5 min
+[2026-12-03 06:27:57] [GLOBAL 203/330] [TRAIN 203/300] 3htr00f4yjtvhqye3l2: 30 frames, 29 flows per direction
+[2026-12-03 06:27:57] START train/3htr00f4yjtvhqye3l2 forward: target 29 flows
+[2026-12-03 06:28:04] DONE train/3htr00f4yjtvhqye3l2 forward: 29/29 | direction 6.9s | total 283.6 min
+[2026-12-03 06:28:06] START train/3htr00f4yjtvhqye3l2 backward: target 29 flows
+[2026-12-03 06:28:13] DONE train/3htr00f4yjtvhqye3l2 backward: 29/29 | direction 7.1s | total 283.8 min
+[2026-12-03 06:28:15] [GLOBAL 204/330] [TRAIN 204/300] 3rtr00a620lxc3k2a3c: 30 frames, 29 flows per direction
+[2026-12-03 06:28:15] START train/3rtr00a620lxc3k2a3c forward: target 29 flows
+[2026-12-03 06:28:22] DONE train/3rtr00a620lxc3k2a3c forward: 29/29 | direction 6.9s | total 283.9 min
+[2026-12-03 06:28:24] START train/3rtr00a620lxc3k2a3c backward: target 29 flows
+[2026-12-03 06:28:31] DONE train/3rtr00a620lxc3k2a3c backward: 29/29 | direction 7.0s | total 284.1 min
+[2026-12-03 06:28:33] [GLOBAL 205/330] [TRAIN 205/300] 3rtr00bl5j5eutyo39g: 30 frames, 29 flows per direction
+[2026-12-03 06:28:33] START train/3rtr00bl5j5eutyo39g forward: target 29 flows
+[2026-12-03 06:28:40] DONE train/3rtr00bl5j5eutyo39g forward: 29/29 | direction 7.1s | total 284.2 min
+[2026-12-03 06:28:42] START train/3rtr00bl5j5eutyo39g backward: target 29 flows
+[2026-12-03 06:28:49] DONE train/3rtr00bl5j5eutyo39g backward: 29/29 | direction 7.1s | total 284.4 min
+[2026-12-03 06:28:51] [GLOBAL 206/330] [TRAIN 206/300] 3hhr00caipqe1lzuku8: 30 frames, 29 flows per direction
+[2026-12-03 06:28:51] START train/3hhr00caipqe1lzuku8 forward: target 29 flows
+[2026-12-03 06:28:59] DONE train/3hhr00caipqe1lzuku8 forward: 29/29 | direction 7.2s | total 284.5 min
+[2026-12-03 06:29:01] START train/3hhr00caipqe1lzuku8 backward: target 29 flows
+[2026-12-03 06:29:07] DONE train/3hhr00caipqe1lzuku8 backward: 29/29 | direction 6.9s | total 284.7 min
+[2026-12-03 06:29:09] [GLOBAL 207/330] [TRAIN 207/300] 3hhp00doeuhw2fnecwh: 30 frames, 29 flows per direction
+[2026-12-03 06:29:09] START train/3hhp00doeuhw2fnecwh forward: target 29 flows
+[2026-12-03 06:29:16] DONE train/3hhp00doeuhw2fnecwh forward: 29/29 | direction 6.7s | total 284.8 min
+[2026-12-03 06:29:18] START train/3hhp00doeuhw2fnecwh backward: target 29 flows
+[2026-12-03 06:29:25] DONE train/3hhp00doeuhw2fnecwh backward: 29/29 | direction 7.0s | total 285.0 min
+[2026-12-03 06:29:27] [GLOBAL 208/330] [TRAIN 208/300] 3htr00c33hpsydxpe76: 30 frames, 29 flows per direction
+[2026-12-03 06:29:27] START train/3htr00c33hpsydxpe76 forward: target 29 flows
+[2026-12-03 06:29:34] DONE train/3htr00c33hpsydxpe76 forward: 29/29 | direction 7.2s | total 285.1 min
+[2026-12-03 06:29:36] START train/3htr00c33hpsydxpe76 backward: target 29 flows
+[2026-12-03 06:29:43] DONE train/3htr00c33hpsydxpe76 backward: 29/29 | direction 7.0s | total 285.3 min
+[2026-12-03 06:29:45] [GLOBAL 209/330] [TRAIN 209/300] 3rtp00cfgk2e9bzoeyp: 30 frames, 29 flows per direction
+[2026-12-03 06:29:45] START train/3rtp00cfgk2e9bzoeyp forward: target 29 flows
+[2026-12-03 06:29:52] DONE train/3rtp00cfgk2e9bzoeyp forward: 29/29 | direction 7.0s | total 285.4 min
+[2026-12-03 06:29:54] START train/3rtp00cfgk2e9bzoeyp backward: target 29 flows
+[2026-12-03 06:30:02] DONE train/3rtp00cfgk2e9bzoeyp backward: 29/29 | direction 7.2s | total 285.6 min
+[2026-12-03 06:30:04] [GLOBAL 210/330] [TRAIN 210/300] 3rhp00b4vfkjicoeemr: 30 frames, 29 flows per direction
+[2026-12-03 06:30:04] START train/3rhp00b4vfkjicoeemr forward: target 29 flows
+[2026-12-03 06:30:10] DONE train/3rhp00b4vfkjicoeemr forward: 29/29 | direction 6.9s | total 285.7 min
+[2026-12-03 06:30:12] START train/3rhp00b4vfkjicoeemr backward: target 29 flows
+[2026-12-03 06:30:19] DONE train/3rhp00b4vfkjicoeemr backward: 29/29 | direction 6.9s | total 285.9 min
+[2026-12-03 06:30:21] [GLOBAL 211/330] [TRAIN 211/300] 3htp00chlkd11qz9if9: 30 frames, 29 flows per direction
+[2026-12-03 06:30:21] START train/3htp00chlkd11qz9if9 forward: target 29 flows
+[2026-12-03 06:30:28] DONE train/3htp00chlkd11qz9if9 forward: 29/29 | direction 7.0s | total 286.0 min
+[2026-12-03 06:30:30] START train/3htp00chlkd11qz9if9 backward: target 29 flows
+[2026-12-03 06:30:37] DONE train/3htp00chlkd11qz9if9 backward: 29/29 | direction 6.9s | total 286.2 min
+[2026-12-03 06:30:39] [GLOBAL 212/330] [TRAIN 212/300] 3rtp00ej06dt7gi8nge: 30 frames, 29 flows per direction
+[2026-12-03 06:30:39] START train/3rtp00ej06dt7gi8nge forward: target 29 flows
+[2026-12-03 06:30:46] DONE train/3rtp00ej06dt7gi8nge forward: 29/29 | direction 7.0s | total 286.3 min
+[2026-12-03 06:30:48] START train/3rtp00ej06dt7gi8nge backward: target 29 flows
+[2026-12-03 06:30:55] DONE train/3rtp00ej06dt7gi8nge backward: 29/29 | direction 7.0s | total 286.5 min
+[2026-12-03 06:30:57] [GLOBAL 213/330] [TRAIN 213/300] 3rtr00dbfknr1sk6xpp: 30 frames, 29 flows per direction
+[2026-12-03 06:30:57] START train/3rtr00dbfknr1sk6xpp forward: target 29 flows
+[2026-12-03 06:31:04] DONE train/3rtr00dbfknr1sk6xpp forward: 29/29 | direction 7.0s | total 286.6 min
+[2026-12-03 06:31:06] START train/3rtr00dbfknr1sk6xpp backward: target 29 flows
+[2026-12-03 06:31:13] DONE train/3rtr00dbfknr1sk6xpp backward: 29/29 | direction 6.9s | total 286.8 min
+[2026-12-03 06:31:15] [GLOBAL 214/330] [TRAIN 214/300] 3rhr00ecn2pqipyhxnc: 30 frames, 29 flows per direction
+[2026-12-03 06:31:15] START train/3rhr00ecn2pqipyhxnc forward: target 29 flows
+[2026-12-03 06:31:22] DONE train/3rhr00ecn2pqipyhxnc forward: 29/29 | direction 7.0s | total 286.9 min
+[2026-12-03 06:31:24] START train/3rhr00ecn2pqipyhxnc backward: target 29 flows
+[2026-12-03 06:31:31] DONE train/3rhr00ecn2pqipyhxnc backward: 29/29 | direction 7.0s | total 287.1 min
+[2026-12-03 06:31:33] [GLOBAL 215/330] [TRAIN 215/300] 3hhp00a900ugptp2z48: 30 frames, 29 flows per direction
+[2026-12-03 06:31:33] START train/3hhp00a900ugptp2z48 forward: target 29 flows
+[2026-12-03 06:31:40] DONE train/3hhp00a900ugptp2z48 forward: 29/29 | direction 6.8s | total 287.2 min
+[2026-12-03 06:31:42] START train/3hhp00a900ugptp2z48 backward: target 29 flows
+[2026-12-03 06:31:49] DONE train/3hhp00a900ugptp2z48 backward: 29/29 | direction 7.1s | total 287.4 min
+[2026-12-03 06:31:51] [GLOBAL 216/330] [TRAIN 216/300] 3htp00b4bdfiiau6d70: 30 frames, 29 flows per direction
+[2026-12-03 06:31:51] START train/3htp00b4bdfiiau6d70 forward: target 29 flows
+[2026-12-03 06:31:58] DONE train/3htp00b4bdfiiau6d70 forward: 29/29 | direction 7.1s | total 287.5 min
+[2026-12-03 06:32:00] START train/3htp00b4bdfiiau6d70 backward: target 29 flows
+[2026-12-03 06:32:07] DONE train/3htp00b4bdfiiau6d70 backward: 29/29 | direction 7.3s | total 287.7 min
+[2026-12-03 06:32:09] [GLOBAL 217/330] [TRAIN 217/300] 3rtr00ef1oyarowdm4x: 30 frames, 29 flows per direction
+[2026-12-03 06:32:09] START train/3rtr00ef1oyarowdm4x forward: target 29 flows
+[2026-12-03 06:32:16] DONE train/3rtr00ef1oyarowdm4x forward: 29/29 | direction 6.8s | total 287.8 min
+[2026-12-03 06:32:18] START train/3rtr00ef1oyarowdm4x backward: target 29 flows
+[2026-12-03 06:32:25] DONE train/3rtr00ef1oyarowdm4x backward: 29/29 | direction 7.1s | total 288.0 min
+[2026-12-03 06:32:27] [GLOBAL 218/330] [TRAIN 218/300] 3rtp00c6pb4q32m398y: 30 frames, 29 flows per direction
+[2026-12-03 06:32:27] START train/3rtp00c6pb4q32m398y forward: target 29 flows
+[2026-12-03 06:32:34] DONE train/3rtp00c6pb4q32m398y forward: 29/29 | direction 7.0s | total 288.1 min
+[2026-12-03 06:32:36] START train/3rtp00c6pb4q32m398y backward: target 29 flows
+[2026-12-03 06:32:43] DONE train/3rtp00c6pb4q32m398y backward: 29/29 | direction 7.1s | total 288.3 min
+[2026-12-03 06:32:45] [GLOBAL 219/330] [TRAIN 219/300] 3rtp00bas95l64rlxf3: 30 frames, 29 flows per direction
+[2026-12-03 06:32:45] START train/3rtp00bas95l64rlxf3 forward: target 29 flows
+[2026-12-03 06:32:52] DONE train/3rtp00bas95l64rlxf3 forward: 29/29 | direction 6.9s | total 288.4 min
+[2026-12-03 06:32:54] START train/3rtp00bas95l64rlxf3 backward: target 29 flows
+[2026-12-03 06:33:01] DONE train/3rtp00bas95l64rlxf3 backward: 29/29 | direction 7.1s | total 288.6 min
+[2026-12-03 06:33:03] [GLOBAL 220/330] [TRAIN 220/300] 3htp00culkl8sm2b2r4: 30 frames, 29 flows per direction
+[2026-12-03 06:33:03] START train/3htp00culkl8sm2b2r4 forward: target 29 flows
+[2026-12-03 06:33:10] DONE train/3htp00culkl8sm2b2r4 forward: 29/29 | direction 6.7s | total 288.7 min
+[2026-12-03 06:33:12] START train/3htp00culkl8sm2b2r4 backward: target 29 flows
+[2026-12-03 06:33:19] DONE train/3htp00culkl8sm2b2r4 backward: 29/29 | direction 7.0s | total 288.9 min
+[2026-12-03 06:33:21] [GLOBAL 221/330] [TRAIN 221/300] 3rtp00aiarhtqkgno85: 30 frames, 29 flows per direction
+[2026-12-03 06:33:21] START train/3rtp00aiarhtqkgno85 forward: target 29 flows
+[2026-12-03 06:33:28] DONE train/3rtp00aiarhtqkgno85 forward: 29/29 | direction 7.2s | total 289.0 min
+[2026-12-03 06:33:30] START train/3rtp00aiarhtqkgno85 backward: target 29 flows
+[2026-12-03 06:33:37] DONE train/3rtp00aiarhtqkgno85 backward: 29/29 | direction 7.0s | total 289.2 min
+[2026-12-03 06:33:39] [GLOBAL 222/330] [TRAIN 222/300] 3rtp00fbgepnqcymlpz: 30 frames, 29 flows per direction
+[2026-12-03 06:33:39] START train/3rtp00fbgepnqcymlpz forward: target 29 flows
+[2026-12-03 06:33:46] DONE train/3rtp00fbgepnqcymlpz forward: 29/29 | direction 7.0s | total 289.3 min
+[2026-12-03 06:33:48] START train/3rtp00fbgepnqcymlpz backward: target 29 flows
+[2026-12-03 06:33:55] DONE train/3rtp00fbgepnqcymlpz backward: 29/29 | direction 7.1s | total 289.5 min
+[2026-12-03 06:33:57] [GLOBAL 223/330] [TRAIN 223/300] 3rtp00bqln3g5edd6n7: 30 frames, 29 flows per direction
+[2026-12-03 06:33:57] START train/3rtp00bqln3g5edd6n7 forward: target 29 flows
+[2026-12-03 06:34:05] DONE train/3rtp00bqln3g5edd6n7 forward: 29/29 | direction 7.1s | total 289.6 min
+[2026-12-03 06:34:07] START train/3rtp00bqln3g5edd6n7 backward: target 29 flows
+[2026-12-03 06:34:14] DONE train/3rtp00bqln3g5edd6n7 backward: 29/29 | direction 7.0s | total 289.8 min
+[2026-12-03 06:34:16] [GLOBAL 224/330] [TRAIN 224/300] 3rtr00doeumrhksxvhn: 30 frames, 29 flows per direction
+[2026-12-03 06:34:16] START train/3rtr00doeumrhksxvhn forward: target 29 flows
+[2026-12-03 06:34:23] DONE train/3rtr00doeumrhksxvhn forward: 29/29 | direction 7.1s | total 289.9 min
+[2026-12-03 06:34:25] START train/3rtr00doeumrhksxvhn backward: target 29 flows
+[2026-12-03 06:34:32] DONE train/3rtr00doeumrhksxvhn backward: 29/29 | direction 7.1s | total 290.1 min
+[2026-12-03 06:34:34] [GLOBAL 225/330] [TRAIN 225/300] 3rhr00asd60n6bg9o8a: 30 frames, 29 flows per direction
+[2026-12-03 06:34:34] START train/3rhr00asd60n6bg9o8a forward: target 29 flows
+[2026-12-03 06:34:40] DONE train/3rhr00asd60n6bg9o8a forward: 29/29 | direction 6.6s | total 290.2 min
+[2026-12-03 06:34:42] START train/3rhr00asd60n6bg9o8a backward: target 29 flows
+[2026-12-03 06:34:49] DONE train/3rhr00asd60n6bg9o8a backward: 29/29 | direction 7.0s | total 290.4 min
+[2026-12-03 06:34:51] [GLOBAL 226/330] [TRAIN 226/300] 3rtp00e19y53sle6bvr: 30 frames, 29 flows per direction
+[2026-12-03 06:34:51] START train/3rtp00e19y53sle6bvr forward: target 29 flows
+[2026-12-03 06:34:59] DONE train/3rtp00e19y53sle6bvr forward: 29/29 | direction 7.2s | total 290.5 min
+[2026-12-03 06:35:01] START train/3rtp00e19y53sle6bvr backward: target 29 flows
+[2026-12-03 06:35:07] DONE train/3rtp00e19y53sle6bvr backward: 29/29 | direction 6.9s | total 290.7 min
+[2026-12-03 06:35:09] [GLOBAL 227/330] [TRAIN 227/300] 3rtr00ejk36xht9mj4q: 30 frames, 29 flows per direction
+[2026-12-03 06:35:09] START train/3rtr00ejk36xht9mj4q forward: target 29 flows
+[2026-12-03 06:35:16] DONE train/3rtr00ejk36xht9mj4q forward: 29/29 | direction 6.9s | total 290.8 min
+[2026-12-03 06:35:18] START train/3rtr00ejk36xht9mj4q backward: target 29 flows
+[2026-12-03 06:35:25] DONE train/3rtr00ejk36xht9mj4q backward: 29/29 | direction 7.0s | total 291.0 min
+[2026-12-03 06:35:27] [GLOBAL 228/330] [TRAIN 228/300] 3rtr00esqy5h34dpeod: 30 frames, 29 flows per direction
+[2026-12-03 06:35:27] START train/3rtr00esqy5h34dpeod forward: target 29 flows
+[2026-12-03 06:35:34] DONE train/3rtr00esqy5h34dpeod forward: 29/29 | direction 7.1s | total 291.1 min
+[2026-12-03 06:35:36] START train/3rtr00esqy5h34dpeod backward: target 29 flows
+[2026-12-03 06:35:43] DONE train/3rtr00esqy5h34dpeod backward: 29/29 | direction 6.8s | total 291.3 min
+[2026-12-03 06:35:45] [GLOBAL 229/330] [TRAIN 229/300] 3rtr00fz9pded77yz1y: 30 frames, 29 flows per direction
+[2026-12-03 06:35:45] START train/3rtr00fz9pded77yz1y forward: target 29 flows
+[2026-12-03 06:35:52] DONE train/3rtr00fz9pded77yz1y forward: 29/29 | direction 7.0s | total 291.4 min
+[2026-12-03 06:35:54] START train/3rtr00fz9pded77yz1y backward: target 29 flows
+[2026-12-03 06:36:01] DONE train/3rtr00fz9pded77yz1y backward: 29/29 | direction 7.0s | total 291.6 min
+[2026-12-03 06:36:03] [GLOBAL 230/330] [TRAIN 230/300] 3rtr00ebernanro6ff6: 30 frames, 29 flows per direction
+[2026-12-03 06:36:03] START train/3rtr00ebernanro6ff6 forward: target 29 flows
+[2026-12-03 06:36:10] DONE train/3rtr00ebernanro6ff6 forward: 29/29 | direction 7.0s | total 291.7 min
+[2026-12-03 06:36:12] START train/3rtr00ebernanro6ff6 backward: target 29 flows
+[2026-12-03 06:36:19] DONE train/3rtr00ebernanro6ff6 backward: 29/29 | direction 7.0s | total 291.9 min
+[2026-12-03 06:36:21] [GLOBAL 231/330] [TRAIN 231/300] 3rtr00e8n2v3n2d1vu8: 30 frames, 29 flows per direction
+[2026-12-03 06:36:21] START train/3rtr00e8n2v3n2d1vu8 forward: target 29 flows
+[2026-12-03 06:36:28] DONE train/3rtr00e8n2v3n2d1vu8 forward: 29/29 | direction 7.0s | total 292.0 min
+[2026-12-03 06:36:30] START train/3rtr00e8n2v3n2d1vu8 backward: target 29 flows
+[2026-12-03 06:36:37] DONE train/3rtr00e8n2v3n2d1vu8 backward: 29/29 | direction 6.9s | total 292.2 min
+[2026-12-03 06:36:39] [GLOBAL 232/330] [TRAIN 232/300] 3rtp00ex7x3btr6knyo: 30 frames, 29 flows per direction
+[2026-12-03 06:36:39] START train/3rtp00ex7x3btr6knyo forward: target 29 flows
+[2026-12-03 06:36:46] DONE train/3rtp00ex7x3btr6knyo forward: 29/29 | direction 7.0s | total 292.3 min
+[2026-12-03 06:36:48] START train/3rtp00ex7x3btr6knyo backward: target 29 flows
+[2026-12-03 06:36:55] DONE train/3rtp00ex7x3btr6knyo backward: 29/29 | direction 7.0s | total 292.5 min
+[2026-12-03 06:36:57] [GLOBAL 233/330] [TRAIN 233/300] 3rtr00dxdl9ydvmzgly: 30 frames, 29 flows per direction
+[2026-12-03 06:36:57] START train/3rtr00dxdl9ydvmzgly forward: target 29 flows
+[2026-12-03 06:37:04] DONE train/3rtr00dxdl9ydvmzgly forward: 29/29 | direction 7.2s | total 292.6 min
+[2026-12-03 06:37:07] START train/3rtr00dxdl9ydvmzgly backward: target 29 flows
+[2026-12-03 06:37:14] DONE train/3rtr00dxdl9ydvmzgly backward: 29/29 | direction 7.1s | total 292.8 min
+[2026-12-03 06:37:16] [GLOBAL 234/330] [TRAIN 234/300] 3rtr00ejh0jtgm1un97: 30 frames, 29 flows per direction
+[2026-12-03 06:37:16] START train/3rtr00ejh0jtgm1un97 forward: target 29 flows
+[2026-12-03 06:37:23] DONE train/3rtr00ejh0jtgm1un97 forward: 29/29 | direction 7.4s | total 292.9 min
+[2026-12-03 06:37:25] START train/3rtr00ejh0jtgm1un97 backward: target 29 flows
+[2026-12-03 06:37:32] DONE train/3rtr00ejh0jtgm1un97 backward: 29/29 | direction 6.9s | total 293.1 min
+[2026-12-03 06:37:34] [GLOBAL 235/330] [TRAIN 235/300] 3htp00fjcib34jecp4r: 30 frames, 29 flows per direction
+[2026-12-03 06:37:34] START train/3htp00fjcib34jecp4r forward: target 29 flows
+[2026-12-03 06:37:41] DONE train/3htp00fjcib34jecp4r forward: 29/29 | direction 6.8s | total 293.2 min
+[2026-12-03 06:37:43] START train/3htp00fjcib34jecp4r backward: target 29 flows
+[2026-12-03 06:37:50] DONE train/3htp00fjcib34jecp4r backward: 29/29 | direction 6.9s | total 293.4 min
+[2026-12-03 06:37:52] [GLOBAL 236/330] [TRAIN 236/300] 3rtp00d6wx4caga2oft: 30 frames, 29 flows per direction
+[2026-12-03 06:37:52] START train/3rtp00d6wx4caga2oft forward: target 29 flows
+[2026-12-03 06:37:59] DONE train/3rtp00d6wx4caga2oft forward: 29/29 | direction 7.0s | total 293.5 min
+[2026-12-03 06:38:01] START train/3rtp00d6wx4caga2oft backward: target 29 flows
+[2026-12-03 06:38:08] DONE train/3rtp00d6wx4caga2oft backward: 29/29 | direction 6.9s | total 293.7 min
+[2026-12-03 06:38:10] [GLOBAL 237/330] [TRAIN 237/300] 3htp00b8tyi1u80mmvg: 30 frames, 29 flows per direction
+[2026-12-03 06:38:10] START train/3htp00b8tyi1u80mmvg forward: target 29 flows
+[2026-12-03 06:38:17] DONE train/3htp00b8tyi1u80mmvg forward: 29/29 | direction 6.9s | total 293.8 min
+[2026-12-03 06:38:19] START train/3htp00b8tyi1u80mmvg backward: target 29 flows
+[2026-12-03 06:38:26] DONE train/3htp00b8tyi1u80mmvg backward: 29/29 | direction 7.0s | total 294.0 min
+[2026-12-03 06:38:28] [GLOBAL 238/330] [TRAIN 238/300] 3htp00b3ncg88vhtgtn: 30 frames, 29 flows per direction
+[2026-12-03 06:38:28] START train/3htp00b3ncg88vhtgtn forward: target 29 flows
+[2026-12-03 06:38:35] DONE train/3htp00b3ncg88vhtgtn forward: 29/29 | direction 7.0s | total 294.1 min
+[2026-12-03 06:38:37] START train/3htp00b3ncg88vhtgtn backward: target 29 flows
+[2026-12-03 06:38:43] DONE train/3htp00b3ncg88vhtgtn backward: 29/29 | direction 6.9s | total 294.3 min
+[2026-12-03 06:38:45] [GLOBAL 239/330] [TRAIN 239/300] 3htr00d6g7tp473vwps: 30 frames, 29 flows per direction
+[2026-12-03 06:38:45] START train/3htr00d6g7tp473vwps forward: target 29 flows
+[2026-12-03 06:38:53] DONE train/3htr00d6g7tp473vwps forward: 29/29 | direction 7.0s | total 294.4 min
+[2026-12-03 06:38:55] START train/3htr00d6g7tp473vwps backward: target 29 flows
+[2026-12-03 06:39:02] DONE train/3htr00d6g7tp473vwps backward: 29/29 | direction 7.1s | total 294.6 min
+[2026-12-03 06:39:04] [GLOBAL 240/330] [TRAIN 240/300] 3rtp00ad4yvvq33rvny: 30 frames, 29 flows per direction
+[2026-12-03 06:39:04] START train/3rtp00ad4yvvq33rvny forward: target 29 flows
+[2026-12-03 06:39:10] DONE train/3rtp00ad4yvvq33rvny forward: 29/29 | direction 6.8s | total 294.7 min
+[2026-12-03 06:39:12] START train/3rtp00ad4yvvq33rvny backward: target 29 flows
+[2026-12-03 06:39:19] DONE train/3rtp00ad4yvvq33rvny backward: 29/29 | direction 6.9s | total 294.9 min
+[2026-12-03 06:39:21] [GLOBAL 241/330] [TRAIN 241/300] 3hhr00avbw7bgu4zdvi: 30 frames, 29 flows per direction
+[2026-12-03 06:39:21] START train/3hhr00avbw7bgu4zdvi forward: target 29 flows
+[2026-12-03 06:39:28] DONE train/3hhr00avbw7bgu4zdvi forward: 29/29 | direction 6.9s | total 295.0 min
+[2026-12-03 06:39:30] START train/3hhr00avbw7bgu4zdvi backward: target 29 flows
+[2026-12-03 06:39:37] DONE train/3hhr00avbw7bgu4zdvi backward: 29/29 | direction 7.0s | total 295.2 min
+[2026-12-03 06:39:39] [GLOBAL 242/330] [TRAIN 242/300] 3rhr00ffsu6oepff6oh: 30 frames, 29 flows per direction
+[2026-12-03 06:39:39] START train/3rhr00ffsu6oepff6oh forward: target 29 flows
+[2026-12-03 06:39:46] DONE train/3rhr00ffsu6oepff6oh forward: 29/29 | direction 6.7s | total 295.3 min
+[2026-12-03 06:39:48] START train/3rhr00ffsu6oepff6oh backward: target 29 flows
+[2026-12-03 06:39:55] DONE train/3rhr00ffsu6oepff6oh backward: 29/29 | direction 6.9s | total 295.5 min
+[2026-12-03 06:39:57] [GLOBAL 243/330] [TRAIN 243/300] 3htr00a8r2ycyx8xzyv: 30 frames, 29 flows per direction
+[2026-12-03 06:39:57] START train/3htr00a8r2ycyx8xzyv forward: target 29 flows
+[2026-12-03 06:40:04] DONE train/3htr00a8r2ycyx8xzyv forward: 29/29 | direction 6.9s | total 295.6 min
+[2026-12-03 06:40:06] START train/3htr00a8r2ycyx8xzyv backward: target 29 flows
+[2026-12-03 06:40:13] DONE train/3htr00a8r2ycyx8xzyv backward: 29/29 | direction 6.9s | total 295.8 min
+[2026-12-03 06:40:15] [GLOBAL 244/330] [TRAIN 244/300] 3rtr00fqnzxi643tgis: 30 frames, 29 flows per direction
+[2026-12-03 06:40:15] START train/3rtr00fqnzxi643tgis forward: target 29 flows
+[2026-12-03 06:40:21] DONE train/3rtr00fqnzxi643tgis forward: 29/29 | direction 6.8s | total 295.9 min
+[2026-12-03 06:40:23] START train/3rtr00fqnzxi643tgis backward: target 29 flows
+[2026-12-03 06:40:30] DONE train/3rtr00fqnzxi643tgis backward: 29/29 | direction 7.0s | total 296.0 min
+[2026-12-03 06:40:32] [GLOBAL 245/330] [TRAIN 245/300] 3rtp00ar9kh67rwq7ry: 30 frames, 29 flows per direction
+[2026-12-03 06:40:32] START train/3rtp00ar9kh67rwq7ry forward: target 29 flows
+[2026-12-03 06:40:39] DONE train/3rtp00ar9kh67rwq7ry forward: 29/29 | direction 6.9s | total 296.2 min
+[2026-12-03 06:40:41] START train/3rtp00ar9kh67rwq7ry backward: target 29 flows
+[2026-12-03 06:40:48] DONE train/3rtp00ar9kh67rwq7ry backward: 29/29 | direction 7.0s | total 296.3 min
+[2026-12-03 06:40:50] [GLOBAL 246/330] [TRAIN 246/300] 3hhr00ehqowb6dil0hq: 30 frames, 29 flows per direction
+[2026-12-03 06:40:50] START train/3hhr00ehqowb6dil0hq forward: target 29 flows
+[2026-12-03 06:40:57] DONE train/3hhr00ehqowb6dil0hq forward: 29/29 | direction 6.9s | total 296.5 min
+[2026-12-03 06:40:59] START train/3hhr00ehqowb6dil0hq backward: target 29 flows
+[2026-12-03 06:41:06] DONE train/3hhr00ehqowb6dil0hq backward: 29/29 | direction 6.9s | total 296.6 min
+[2026-12-03 06:41:08] [GLOBAL 247/330] [TRAIN 247/300] 3rhp00ex301l0e47zzq: 30 frames, 29 flows per direction
+[2026-12-03 06:41:08] START train/3rhp00ex301l0e47zzq forward: target 29 flows
+[2026-12-03 06:41:15] DONE train/3rhp00ex301l0e47zzq forward: 29/29 | direction 6.8s | total 296.8 min
+[2026-12-03 06:41:17] START train/3rhp00ex301l0e47zzq backward: target 29 flows
+[2026-12-03 06:41:24] DONE train/3rhp00ex301l0e47zzq backward: 29/29 | direction 7.0s | total 296.9 min
+[2026-12-03 06:41:26] [GLOBAL 248/330] [TRAIN 248/300] 3rhr00fmb9f0zfdf9w2: 30 frames, 29 flows per direction
+[2026-12-03 06:41:26] START train/3rhr00fmb9f0zfdf9w2 forward: target 29 flows
+[2026-12-03 06:41:33] DONE train/3rhr00fmb9f0zfdf9w2 forward: 29/29 | direction 7.0s | total 297.1 min
+[2026-12-03 06:41:35] START train/3rhr00fmb9f0zfdf9w2 backward: target 29 flows
+[2026-12-03 06:41:42] DONE train/3rhr00fmb9f0zfdf9w2 backward: 29/29 | direction 7.0s | total 297.2 min
+[2026-12-03 06:41:44] [GLOBAL 249/330] [TRAIN 249/300] 3htr00avknzyj7z9u24: 30 frames, 29 flows per direction
+[2026-12-03 06:41:44] START train/3htr00avknzyj7z9u24 forward: target 29 flows
+[2026-12-03 06:41:51] DONE train/3htr00avknzyj7z9u24 forward: 29/29 | direction 6.9s | total 297.4 min
+[2026-12-03 06:41:53] START train/3htr00avknzyj7z9u24 backward: target 29 flows
+[2026-12-03 06:42:00] DONE train/3htr00avknzyj7z9u24 backward: 29/29 | direction 7.1s | total 297.5 min
+[2026-12-03 06:42:02] [GLOBAL 250/330] [TRAIN 250/300] 3htp00faa2e1rz5o6xz: 30 frames, 29 flows per direction
+[2026-12-03 06:42:02] START train/3htp00faa2e1rz5o6xz forward: target 29 flows
+[2026-12-03 06:42:09] DONE train/3htp00faa2e1rz5o6xz forward: 29/29 | direction 6.8s | total 297.7 min
+[2026-12-03 06:42:11] START train/3htp00faa2e1rz5o6xz backward: target 29 flows
+[2026-12-03 06:42:18] DONE train/3htp00faa2e1rz5o6xz backward: 29/29 | direction 6.9s | total 297.8 min
+[2026-12-03 06:42:20] [GLOBAL 251/330] [TRAIN 251/300] 3hhr00dro84d0g2vs0u: 30 frames, 29 flows per direction
+[2026-12-03 06:42:20] START train/3hhr00dro84d0g2vs0u forward: target 29 flows
+[2026-12-03 06:42:27] DONE train/3hhr00dro84d0g2vs0u forward: 29/29 | direction 7.1s | total 298.0 min
+[2026-12-03 06:42:29] START train/3hhr00dro84d0g2vs0u backward: target 29 flows
+[2026-12-03 06:42:36] DONE train/3hhr00dro84d0g2vs0u backward: 29/29 | direction 7.0s | total 298.1 min
+[2026-12-03 06:42:38] [GLOBAL 252/330] [TRAIN 252/300] 3htr00fbqt5p6cy7p03: 30 frames, 29 flows per direction
+[2026-12-03 06:42:38] START train/3htr00fbqt5p6cy7p03 forward: target 29 flows
+[2026-12-03 06:42:45] DONE train/3htr00fbqt5p6cy7p03 forward: 29/29 | direction 6.9s | total 298.3 min
+[2026-12-03 06:42:47] START train/3htr00fbqt5p6cy7p03 backward: target 29 flows
+[2026-12-03 06:42:54] DONE train/3htr00fbqt5p6cy7p03 backward: 29/29 | direction 6.9s | total 298.4 min
+[2026-12-03 06:42:56] [GLOBAL 253/330] [TRAIN 253/300] 3rtp00f8uw3n62kkr3o: 30 frames, 29 flows per direction
+[2026-12-03 06:42:56] START train/3rtp00f8uw3n62kkr3o forward: target 29 flows
+[2026-12-03 06:43:02] DONE train/3rtp00f8uw3n62kkr3o forward: 29/29 | direction 6.8s | total 298.6 min
+[2026-12-03 06:43:04] START train/3rtp00f8uw3n62kkr3o backward: target 29 flows
+[2026-12-03 06:43:11] DONE train/3rtp00f8uw3n62kkr3o backward: 29/29 | direction 6.9s | total 298.7 min
+[2026-12-03 06:43:13] [GLOBAL 254/330] [TRAIN 254/300] 3rtr00ak7dxa5730v3g: 30 frames, 29 flows per direction
+[2026-12-03 06:43:13] START train/3rtr00ak7dxa5730v3g forward: target 29 flows
+[2026-12-03 06:43:20] DONE train/3rtr00ak7dxa5730v3g forward: 29/29 | direction 7.0s | total 298.9 min
+[2026-12-03 06:43:22] START train/3rtr00ak7dxa5730v3g backward: target 29 flows
+[2026-12-03 06:43:29] DONE train/3rtr00ak7dxa5730v3g backward: 29/29 | direction 7.0s | total 299.0 min
+[2026-12-03 06:43:31] [GLOBAL 255/330] [TRAIN 255/300] 3htp00e6n6xlwisw84t: 30 frames, 29 flows per direction
+[2026-12-03 06:43:31] START train/3htp00e6n6xlwisw84t forward: target 29 flows
+[2026-12-03 06:43:38] DONE train/3htp00e6n6xlwisw84t forward: 29/29 | direction 7.0s | total 299.2 min
+[2026-12-03 06:43:40] START train/3htp00e6n6xlwisw84t backward: target 29 flows
+[2026-12-03 06:43:47] DONE train/3htp00e6n6xlwisw84t backward: 29/29 | direction 6.9s | total 299.3 min
+[2026-12-03 06:43:49] [GLOBAL 256/330] [TRAIN 256/300] 3htp00caw6dlskbikb0: 30 frames, 29 flows per direction
+[2026-12-03 06:43:49] START train/3htp00caw6dlskbikb0 forward: target 29 flows
+[2026-12-03 06:43:56] DONE train/3htp00caw6dlskbikb0 forward: 29/29 | direction 7.0s | total 299.5 min
+[2026-12-03 06:43:58] START train/3htp00caw6dlskbikb0 backward: target 29 flows
+[2026-12-03 06:44:05] DONE train/3htp00caw6dlskbikb0 backward: 29/29 | direction 7.0s | total 299.6 min
+[2026-12-03 06:44:07] [GLOBAL 257/330] [TRAIN 257/300] 3rtp00f1sf3cqeu7tal: 30 frames, 29 flows per direction
+[2026-12-03 06:44:07] START train/3rtp00f1sf3cqeu7tal forward: target 29 flows
+[2026-12-03 06:44:14] DONE train/3rtp00f1sf3cqeu7tal forward: 29/29 | direction 6.9s | total 299.8 min
+[2026-12-03 06:44:16] START train/3rtp00f1sf3cqeu7tal backward: target 29 flows
+[2026-12-03 06:44:23] DONE train/3rtp00f1sf3cqeu7tal backward: 29/29 | direction 6.9s | total 299.9 min
+[2026-12-03 06:44:25] [GLOBAL 258/330] [TRAIN 258/300] 3htr00be4xiqyrutfzl: 30 frames, 29 flows per direction
+[2026-12-03 06:44:25] START train/3htr00be4xiqyrutfzl forward: target 29 flows
+[2026-12-03 06:44:32] DONE train/3htr00be4xiqyrutfzl forward: 29/29 | direction 6.9s | total 300.1 min
+[2026-12-03 06:44:34] START train/3htr00be4xiqyrutfzl backward: target 29 flows
+[2026-12-03 06:44:41] DONE train/3htr00be4xiqyrutfzl backward: 29/29 | direction 6.9s | total 300.2 min
+[2026-12-03 06:44:43] [GLOBAL 259/330] [TRAIN 259/300] 3htp00bnth4vj02h0om: 30 frames, 29 flows per direction
+[2026-12-03 06:44:43] START train/3htp00bnth4vj02h0om forward: target 29 flows
+[2026-12-03 06:44:50] DONE train/3htp00bnth4vj02h0om forward: 29/29 | direction 6.8s | total 300.4 min
+[2026-12-03 06:44:52] START train/3htp00bnth4vj02h0om backward: target 29 flows
+[2026-12-03 06:44:59] DONE train/3htp00bnth4vj02h0om backward: 29/29 | direction 7.2s | total 300.5 min
+[2026-12-03 06:45:01] [GLOBAL 260/330] [TRAIN 260/300] 3rtr00c91chapuoejci: 30 frames, 29 flows per direction
+[2026-12-03 06:45:01] START train/3rtr00c91chapuoejci forward: target 29 flows
+[2026-12-03 06:45:08] DONE train/3rtr00c91chapuoejci forward: 29/29 | direction 6.9s | total 300.7 min
+[2026-12-03 06:45:10] START train/3rtr00c91chapuoejci backward: target 29 flows
+[2026-12-03 06:45:17] DONE train/3rtr00c91chapuoejci backward: 29/29 | direction 7.0s | total 300.8 min
+[2026-12-03 06:45:19] [GLOBAL 261/330] [TRAIN 261/300] 3rhr00bhuub5r0hpgl4: 30 frames, 29 flows per direction
+[2026-12-03 06:45:19] START train/3rhr00bhuub5r0hpgl4 forward: target 29 flows
+[2026-12-03 06:45:26] DONE train/3rhr00bhuub5r0hpgl4 forward: 29/29 | direction 6.9s | total 301.0 min
+[2026-12-03 06:45:28] START train/3rhr00bhuub5r0hpgl4 backward: target 29 flows
+[2026-12-03 06:45:35] DONE train/3rhr00bhuub5r0hpgl4 backward: 29/29 | direction 7.2s | total 301.1 min
+[2026-12-03 06:45:37] [GLOBAL 262/330] [TRAIN 262/300] 3hhr00c1bczhugzh9y8: 30 frames, 29 flows per direction
+[2026-12-03 06:45:37] START train/3hhr00c1bczhugzh9y8 forward: target 29 flows
+[2026-12-03 06:45:44] DONE train/3hhr00c1bczhugzh9y8 forward: 29/29 | direction 6.9s | total 301.3 min
+[2026-12-03 06:45:46] START train/3hhr00c1bczhugzh9y8 backward: target 29 flows
+[2026-12-03 06:45:53] DONE train/3hhr00c1bczhugzh9y8 backward: 29/29 | direction 7.0s | total 301.4 min
+[2026-12-03 06:45:55] [GLOBAL 263/330] [TRAIN 263/300] 3rtr00flmlehoxnuyq6: 30 frames, 29 flows per direction
+[2026-12-03 06:45:55] START train/3rtr00flmlehoxnuyq6 forward: target 29 flows
+[2026-12-03 06:46:02] DONE train/3rtr00flmlehoxnuyq6 forward: 29/29 | direction 7.0s | total 301.6 min
+[2026-12-03 06:46:04] START train/3rtr00flmlehoxnuyq6 backward: target 29 flows
+[2026-12-03 06:46:11] DONE train/3rtr00flmlehoxnuyq6 backward: 29/29 | direction 6.9s | total 301.7 min
+[2026-12-03 06:46:13] [GLOBAL 264/330] [TRAIN 264/300] 3htp00fzoy4aj9ke75z: 30 frames, 29 flows per direction
+[2026-12-03 06:46:13] START train/3htp00fzoy4aj9ke75z forward: target 29 flows
+[2026-12-03 06:46:19] DONE train/3htp00fzoy4aj9ke75z forward: 29/29 | direction 6.9s | total 301.9 min
+[2026-12-03 06:46:21] START train/3htp00fzoy4aj9ke75z backward: target 29 flows
+[2026-12-03 06:46:29] DONE train/3htp00fzoy4aj9ke75z backward: 29/29 | direction 7.0s | total 302.0 min
+[2026-12-03 06:46:31] [GLOBAL 265/330] [TRAIN 265/300] 3rtr00fwlis8e6d62wx: 30 frames, 29 flows per direction
+[2026-12-03 06:46:31] START train/3rtr00fwlis8e6d62wx forward: target 29 flows
+[2026-12-03 06:46:38] DONE train/3rtr00fwlis8e6d62wx forward: 29/29 | direction 7.0s | total 302.2 min
+[2026-12-03 06:46:40] START train/3rtr00fwlis8e6d62wx backward: target 29 flows
+[2026-12-03 06:46:47] DONE train/3rtr00fwlis8e6d62wx backward: 29/29 | direction 7.1s | total 302.3 min
+[2026-12-03 06:46:49] [GLOBAL 266/330] [TRAIN 266/300] 3htr00bi4o4zg5q6m4a: 30 frames, 29 flows per direction
+[2026-12-03 06:46:49] START train/3htr00bi4o4zg5q6m4a forward: target 29 flows
+[2026-12-03 06:46:56] DONE train/3htr00bi4o4zg5q6m4a forward: 29/29 | direction 6.9s | total 302.5 min
+[2026-12-03 06:46:58] START train/3htr00bi4o4zg5q6m4a backward: target 29 flows
+[2026-12-03 06:47:05] DONE train/3htr00bi4o4zg5q6m4a backward: 29/29 | direction 7.3s | total 302.6 min
+[2026-12-03 06:47:07] [GLOBAL 267/330] [TRAIN 267/300] 3rtp00ahjhvsn5tpgql: 30 frames, 29 flows per direction
+[2026-12-03 06:47:07] START train/3rtp00ahjhvsn5tpgql forward: target 29 flows
+[2026-12-03 06:47:14] DONE train/3rtp00ahjhvsn5tpgql forward: 29/29 | direction 6.8s | total 302.8 min
+[2026-12-03 06:47:16] START train/3rtp00ahjhvsn5tpgql backward: target 29 flows
+[2026-12-03 06:47:23] DONE train/3rtp00ahjhvsn5tpgql backward: 29/29 | direction 7.0s | total 302.9 min
+[2026-12-03 06:47:25] [GLOBAL 268/330] [TRAIN 268/300] 3rtr00asalpvcrkz69s: 30 frames, 29 flows per direction
+[2026-12-03 06:47:25] START train/3rtr00asalpvcrkz69s forward: target 29 flows
+[2026-12-03 06:47:32] DONE train/3rtr00asalpvcrkz69s forward: 29/29 | direction 7.3s | total 303.1 min
+[2026-12-03 06:47:34] START train/3rtr00asalpvcrkz69s backward: target 29 flows
+[2026-12-03 06:47:41] DONE train/3rtr00asalpvcrkz69s backward: 29/29 | direction 6.9s | total 303.2 min
+[2026-12-03 06:47:43] [GLOBAL 269/330] [TRAIN 269/300] 3rtp00b2tlfzhyg3hmx: 30 frames, 29 flows per direction
+[2026-12-03 06:47:43] START train/3rtp00b2tlfzhyg3hmx forward: target 29 flows
+[2026-12-03 06:47:50] DONE train/3rtp00b2tlfzhyg3hmx forward: 29/29 | direction 7.2s | total 303.4 min
+[2026-12-03 06:47:52] START train/3rtp00b2tlfzhyg3hmx backward: target 29 flows
+[2026-12-03 06:47:59] DONE train/3rtp00b2tlfzhyg3hmx backward: 29/29 | direction 7.0s | total 303.5 min
+[2026-12-03 06:48:01] [GLOBAL 270/330] [TRAIN 270/300] 3htr00ca3eyqn8hs8t9: 30 frames, 29 flows per direction
+[2026-12-03 06:48:01] START train/3htr00ca3eyqn8hs8t9 forward: target 29 flows
+[2026-12-03 06:48:08] DONE train/3htr00ca3eyqn8hs8t9 forward: 29/29 | direction 7.0s | total 303.7 min
+[2026-12-03 06:48:10] START train/3htr00ca3eyqn8hs8t9 backward: target 29 flows
+[2026-12-03 06:48:17] DONE train/3htr00ca3eyqn8hs8t9 backward: 29/29 | direction 6.9s | total 303.8 min
+[2026-12-03 06:48:19] [GLOBAL 271/330] [TRAIN 271/300] 3rtr00f7a372fzvhlz9: 30 frames, 29 flows per direction
+[2026-12-03 06:48:19] START train/3rtr00f7a372fzvhlz9 forward: target 29 flows
+[2026-12-03 06:48:26] DONE train/3rtr00f7a372fzvhlz9 forward: 29/29 | direction 6.9s | total 304.0 min
+[2026-12-03 06:48:28] START train/3rtr00f7a372fzvhlz9 backward: target 29 flows
+[2026-12-03 06:48:35] DONE train/3rtr00f7a372fzvhlz9 backward: 29/29 | direction 7.1s | total 304.1 min
+[2026-12-03 06:48:37] [GLOBAL 272/330] [TRAIN 272/300] 3rtr00c8sgxm2ami745: 30 frames, 29 flows per direction
+[2026-12-03 06:48:37] START train/3rtr00c8sgxm2ami745 forward: target 29 flows
+[2026-12-03 06:48:44] DONE train/3rtr00c8sgxm2ami745 forward: 29/29 | direction 7.2s | total 304.3 min
+[2026-12-03 06:48:46] START train/3rtr00c8sgxm2ami745 backward: target 29 flows
+[2026-12-03 06:48:53] DONE train/3rtr00c8sgxm2ami745 backward: 29/29 | direction 7.1s | total 304.4 min
+[2026-12-03 06:48:55] [GLOBAL 273/330] [TRAIN 273/300] 3hhr00by4dzr6yc020e: 30 frames, 29 flows per direction
+[2026-12-03 06:48:55] START train/3hhr00by4dzr6yc020e forward: target 29 flows
+[2026-12-03 06:49:02] DONE train/3hhr00by4dzr6yc020e forward: 29/29 | direction 6.6s | total 304.6 min
+[2026-12-03 06:49:04] START train/3hhr00by4dzr6yc020e backward: target 29 flows
+[2026-12-03 06:49:11] DONE train/3hhr00by4dzr6yc020e backward: 29/29 | direction 7.0s | total 304.7 min
+[2026-12-03 06:49:13] [GLOBAL 274/330] [TRAIN 274/300] 3htr00f2snpxjb3b1dr: 30 frames, 29 flows per direction
+[2026-12-03 06:49:13] START train/3htr00f2snpxjb3b1dr forward: target 29 flows
+[2026-12-03 06:49:20] DONE train/3htr00f2snpxjb3b1dr forward: 29/29 | direction 6.9s | total 304.9 min
+[2026-12-03 06:49:22] START train/3htr00f2snpxjb3b1dr backward: target 29 flows
+[2026-12-03 06:49:29] DONE train/3htr00f2snpxjb3b1dr backward: 29/29 | direction 7.0s | total 305.0 min
+[2026-12-03 06:49:31] [GLOBAL 275/330] [TRAIN 275/300] 3hhp00dre1w9lp7jdrc: 30 frames, 29 flows per direction
+[2026-12-03 06:49:31] START train/3hhp00dre1w9lp7jdrc forward: target 29 flows
+[2026-12-03 06:49:38] DONE train/3hhp00dre1w9lp7jdrc forward: 29/29 | direction 6.9s | total 305.2 min
+[2026-12-03 06:49:40] START train/3hhp00dre1w9lp7jdrc backward: target 29 flows
+[2026-12-03 06:49:47] DONE train/3hhp00dre1w9lp7jdrc backward: 29/29 | direction 7.1s | total 305.3 min
+[2026-12-03 06:49:49] [GLOBAL 276/330] [TRAIN 276/300] 3htr00f7vztbiypoodu: 30 frames, 29 flows per direction
+[2026-12-03 06:49:49] START train/3htr00f7vztbiypoodu forward: target 29 flows
+[2026-12-03 06:49:56] DONE train/3htr00f7vztbiypoodu forward: 29/29 | direction 7.0s | total 305.5 min
+[2026-12-03 06:49:58] START train/3htr00f7vztbiypoodu backward: target 29 flows
+[2026-12-03 06:50:05] DONE train/3htr00f7vztbiypoodu backward: 29/29 | direction 7.1s | total 305.6 min
+[2026-12-03 06:50:07] [GLOBAL 277/330] [TRAIN 277/300] 3rhp00ap32m2iynp9mo: 30 frames, 29 flows per direction
+[2026-12-03 06:50:07] START train/3rhp00ap32m2iynp9mo forward: target 29 flows
+[2026-12-03 06:50:14] DONE train/3rhp00ap32m2iynp9mo forward: 29/29 | direction 6.9s | total 305.8 min
+[2026-12-03 06:50:16] START train/3rhp00ap32m2iynp9mo backward: target 29 flows
+[2026-12-03 06:50:23] DONE train/3rhp00ap32m2iynp9mo backward: 29/29 | direction 7.2s | total 305.9 min
+[2026-12-03 06:50:25] [GLOBAL 278/330] [TRAIN 278/300] 3htp00d5fv0vckdfk8n: 30 frames, 29 flows per direction
+[2026-12-03 06:50:25] START train/3htp00d5fv0vckdfk8n forward: target 29 flows
+[2026-12-03 06:50:32] DONE train/3htp00d5fv0vckdfk8n forward: 29/29 | direction 7.1s | total 306.1 min
+[2026-12-03 06:50:34] START train/3htp00d5fv0vckdfk8n backward: target 29 flows
+[2026-12-03 06:50:41] DONE train/3htp00d5fv0vckdfk8n backward: 29/29 | direction 6.8s | total 306.2 min
+[2026-12-03 06:50:43] [GLOBAL 279/330] [TRAIN 279/300] 3rtr00b7mwakybftrmm: 30 frames, 29 flows per direction
+[2026-12-03 06:50:43] START train/3rtr00b7mwakybftrmm forward: target 29 flows
+[2026-12-03 06:50:50] DONE train/3rtr00b7mwakybftrmm forward: 29/29 | direction 6.7s | total 306.4 min
+[2026-12-03 06:50:52] START train/3rtr00b7mwakybftrmm backward: target 29 flows
+[2026-12-03 06:50:59] DONE train/3rtr00b7mwakybftrmm backward: 29/29 | direction 6.9s | total 306.5 min
+[2026-12-03 06:51:01] [GLOBAL 280/330] [TRAIN 280/300] 3htp00b1wyt7qg2aa9n: 30 frames, 29 flows per direction
+[2026-12-03 06:51:01] START train/3htp00b1wyt7qg2aa9n forward: target 29 flows
+[2026-12-03 06:51:07] DONE train/3htp00b1wyt7qg2aa9n forward: 29/29 | direction 6.7s | total 306.7 min
+[2026-12-03 06:51:09] START train/3htp00b1wyt7qg2aa9n backward: target 29 flows
+[2026-12-03 06:51:16] DONE train/3htp00b1wyt7qg2aa9n backward: 29/29 | direction 7.0s | total 306.8 min
+[2026-12-03 06:51:18] [GLOBAL 281/330] [TRAIN 281/300] 3rtr00bfm53mplzkhyq: 30 frames, 29 flows per direction
+[2026-12-03 06:51:18] START train/3rtr00bfm53mplzkhyq forward: target 29 flows
+[2026-12-03 06:51:25] DONE train/3rtr00bfm53mplzkhyq forward: 29/29 | direction 7.0s | total 307.0 min
+[2026-12-03 06:51:27] START train/3rtr00bfm53mplzkhyq backward: target 29 flows
+[2026-12-03 06:51:34] DONE train/3rtr00bfm53mplzkhyq backward: 29/29 | direction 6.9s | total 307.1 min
+[2026-12-03 06:51:36] [GLOBAL 282/330] [TRAIN 282/300] 3rtr00cmsplu56lndxr: 30 frames, 29 flows per direction
+[2026-12-03 06:51:36] START train/3rtr00cmsplu56lndxr forward: target 29 flows
+[2026-12-03 06:51:43] DONE train/3rtr00cmsplu56lndxr forward: 29/29 | direction 7.0s | total 307.3 min
+[2026-12-03 06:51:45] START train/3rtr00cmsplu56lndxr backward: target 29 flows
+[2026-12-03 06:51:53] DONE train/3rtr00cmsplu56lndxr backward: 29/29 | direction 7.4s | total 307.4 min
+[2026-12-03 06:51:55] [GLOBAL 283/330] [TRAIN 283/300] 3rtr00fsesmp5w91hg5: 30 frames, 29 flows per direction
+[2026-12-03 06:51:55] START train/3rtr00fsesmp5w91hg5 forward: target 29 flows
+[2026-12-03 06:52:02] DONE train/3rtr00fsesmp5w91hg5 forward: 29/29 | direction 7.1s | total 307.6 min
+[2026-12-03 06:52:04] START train/3rtr00fsesmp5w91hg5 backward: target 29 flows
+[2026-12-03 06:52:11] DONE train/3rtr00fsesmp5w91hg5 backward: 29/29 | direction 7.3s | total 307.7 min
+[2026-12-03 06:52:13] [GLOBAL 284/330] [TRAIN 284/300] 3htp00b2kj7su7sbvrw: 30 frames, 29 flows per direction
+[2026-12-03 06:52:13] START train/3htp00b2kj7su7sbvrw forward: target 29 flows
+[2026-12-03 06:52:20] DONE train/3htp00b2kj7su7sbvrw forward: 29/29 | direction 6.7s | total 307.9 min
+[2026-12-03 06:52:22] START train/3htp00b2kj7su7sbvrw backward: target 29 flows
+[2026-12-03 06:52:29] DONE train/3htp00b2kj7su7sbvrw backward: 29/29 | direction 7.0s | total 308.0 min
+[2026-12-03 06:52:31] [GLOBAL 285/330] [TRAIN 285/300] 3rtr00bd7dfsv7b23mx: 30 frames, 29 flows per direction
+[2026-12-03 06:52:31] START train/3rtr00bd7dfsv7b23mx forward: target 29 flows
+[2026-12-03 06:52:38] DONE train/3rtr00bd7dfsv7b23mx forward: 29/29 | direction 6.8s | total 308.2 min
+[2026-12-03 06:52:40] START train/3rtr00bd7dfsv7b23mx backward: target 29 flows
+[2026-12-03 06:52:47] DONE train/3rtr00bd7dfsv7b23mx backward: 29/29 | direction 6.9s | total 308.3 min
+[2026-12-03 06:52:49] [GLOBAL 286/330] [TRAIN 286/300] 3htp00fgl8epbtkext8: 30 frames, 29 flows per direction
+[2026-12-03 06:52:49] START train/3htp00fgl8epbtkext8 forward: target 29 flows
+[2026-12-03 06:52:56] DONE train/3htp00fgl8epbtkext8 forward: 29/29 | direction 7.0s | total 308.5 min
+[2026-12-03 06:52:58] START train/3htp00fgl8epbtkext8 backward: target 29 flows
+[2026-12-03 06:53:05] DONE train/3htp00fgl8epbtkext8 backward: 29/29 | direction 7.2s | total 308.6 min
+[2026-12-03 06:53:07] [GLOBAL 287/330] [TRAIN 287/300] 3htr00c8si6zmpkko0s: 30 frames, 29 flows per direction
+[2026-12-03 06:53:07] START train/3htr00c8si6zmpkko0s forward: target 29 flows
+[2026-12-03 06:53:14] DONE train/3htr00c8si6zmpkko0s forward: 29/29 | direction 7.2s | total 308.8 min
+[2026-12-03 06:53:16] START train/3htr00c8si6zmpkko0s backward: target 29 flows
+[2026-12-03 06:53:23] DONE train/3htr00c8si6zmpkko0s backward: 29/29 | direction 6.9s | total 308.9 min
+[2026-12-03 06:53:25] [GLOBAL 288/330] [TRAIN 288/300] 3htr00elk5flkwud86l: 30 frames, 29 flows per direction
+[2026-12-03 06:53:25] START train/3htr00elk5flkwud86l forward: target 29 flows
+[2026-12-03 06:53:32] DONE train/3htr00elk5flkwud86l forward: 29/29 | direction 7.0s | total 309.1 min
+[2026-12-03 06:53:34] START train/3htr00elk5flkwud86l backward: target 29 flows
+[2026-12-03 06:53:41] DONE train/3htr00elk5flkwud86l backward: 29/29 | direction 7.0s | total 309.2 min
+[2026-12-03 06:53:43] [GLOBAL 289/330] [TRAIN 289/300] 3htp00d3vtkfrpoj6ek: 30 frames, 29 flows per direction
+[2026-12-03 06:53:43] START train/3htp00d3vtkfrpoj6ek forward: target 29 flows
+[2026-12-03 06:53:50] DONE train/3htp00d3vtkfrpoj6ek forward: 29/29 | direction 7.0s | total 309.4 min
+[2026-12-03 06:53:52] START train/3htp00d3vtkfrpoj6ek backward: target 29 flows
+[2026-12-03 06:53:59] DONE train/3htp00d3vtkfrpoj6ek backward: 29/29 | direction 7.0s | total 309.5 min
+[2026-12-03 06:54:01] [GLOBAL 290/330] [TRAIN 290/300] 3htp00aaayjyjbgu7vm: 30 frames, 29 flows per direction
+[2026-12-03 06:54:01] START train/3htp00aaayjyjbgu7vm forward: target 29 flows
+[2026-12-03 06:54:08] DONE train/3htp00aaayjyjbgu7vm forward: 29/29 | direction 6.9s | total 309.7 min
+[2026-12-03 06:54:10] START train/3htp00aaayjyjbgu7vm backward: target 29 flows
+[2026-12-03 06:54:17] DONE train/3htp00aaayjyjbgu7vm backward: 29/29 | direction 7.0s | total 309.8 min
+[2026-12-03 06:54:19] [GLOBAL 291/330] [TRAIN 291/300] 3rtr00e0kcur5tyhhat: 30 frames, 29 flows per direction
+[2026-12-03 06:54:19] START train/3rtr00e0kcur5tyhhat forward: target 29 flows
+[2026-12-03 06:54:26] DONE train/3rtr00e0kcur5tyhhat forward: 29/29 | direction 6.9s | total 310.0 min
+[2026-12-03 06:54:28] START train/3rtr00e0kcur5tyhhat backward: target 29 flows
+[2026-12-03 06:54:35] DONE train/3rtr00e0kcur5tyhhat backward: 29/29 | direction 7.0s | total 310.1 min
+[2026-12-03 06:54:37] [GLOBAL 292/330] [TRAIN 292/300] 3rtp00cb3q5czndi5wx: 30 frames, 29 flows per direction
+[2026-12-03 06:54:37] START train/3rtp00cb3q5czndi5wx forward: target 29 flows
+[2026-12-03 06:54:44] DONE train/3rtp00cb3q5czndi5wx forward: 29/29 | direction 6.9s | total 310.3 min
+[2026-12-03 06:54:46] START train/3rtp00cb3q5czndi5wx backward: target 29 flows
+[2026-12-03 06:54:53] DONE train/3rtp00cb3q5czndi5wx backward: 29/29 | direction 7.0s | total 310.4 min
+[2026-12-03 06:54:55] [GLOBAL 293/330] [TRAIN 293/300] 3rhp00a68c4mbpzhf8q: 30 frames, 29 flows per direction
+[2026-12-03 06:54:55] START train/3rhp00a68c4mbpzhf8q forward: target 29 flows
+[2026-12-03 06:55:02] DONE train/3rhp00a68c4mbpzhf8q forward: 29/29 | direction 6.7s | total 310.6 min
+[2026-12-03 06:55:04] START train/3rhp00a68c4mbpzhf8q backward: target 29 flows
+[2026-12-03 06:55:11] DONE train/3rhp00a68c4mbpzhf8q backward: 29/29 | direction 7.0s | total 310.7 min
+[2026-12-03 06:55:13] [GLOBAL 294/330] [TRAIN 294/300] 3htp00cdm3pxaclgzrm: 30 frames, 29 flows per direction
+[2026-12-03 06:55:13] START train/3htp00cdm3pxaclgzrm forward: target 29 flows
+[2026-12-03 06:55:19] DONE train/3htp00cdm3pxaclgzrm forward: 29/29 | direction 6.8s | total 310.9 min
+[2026-12-03 06:55:21] START train/3htp00cdm3pxaclgzrm backward: target 29 flows
+[2026-12-03 06:55:28] DONE train/3htp00cdm3pxaclgzrm backward: 29/29 | direction 6.9s | total 311.0 min
+[2026-12-03 06:55:30] [GLOBAL 295/330] [TRAIN 295/300] 3htp00drk5bw2h8ktt0: 30 frames, 29 flows per direction
+[2026-12-03 06:55:30] START train/3htp00drk5bw2h8ktt0 forward: target 29 flows
+[2026-12-03 06:55:37] DONE train/3htp00drk5bw2h8ktt0 forward: 29/29 | direction 6.9s | total 311.2 min
+[2026-12-03 06:55:39] START train/3htp00drk5bw2h8ktt0 backward: target 29 flows
+[2026-12-03 06:55:46] DONE train/3htp00drk5bw2h8ktt0 backward: 29/29 | direction 7.0s | total 311.3 min
+[2026-12-03 06:55:48] [GLOBAL 296/330] [TRAIN 296/300] 3htr00bbuv8gi6cccql: 30 frames, 29 flows per direction
+[2026-12-03 06:55:48] START train/3htr00bbuv8gi6cccql forward: target 29 flows
+[2026-12-03 06:55:55] DONE train/3htr00bbuv8gi6cccql forward: 29/29 | direction 6.8s | total 311.5 min
+[2026-12-03 06:55:57] START train/3htr00bbuv8gi6cccql backward: target 29 flows
+[2026-12-03 06:56:04] DONE train/3htr00bbuv8gi6cccql backward: 29/29 | direction 7.3s | total 311.6 min
+[2026-12-03 06:56:06] [GLOBAL 297/330] [TRAIN 297/300] 3hhp00fxabl9j3l9k1f: 30 frames, 29 flows per direction
+[2026-12-03 06:56:06] START train/3hhp00fxabl9j3l9k1f forward: target 29 flows
+[2026-12-03 06:56:13] DONE train/3hhp00fxabl9j3l9k1f forward: 29/29 | direction 6.9s | total 311.8 min
+[2026-12-03 06:56:15] START train/3hhp00fxabl9j3l9k1f backward: target 29 flows
+[2026-12-03 06:56:22] DONE train/3hhp00fxabl9j3l9k1f backward: 29/29 | direction 6.8s | total 311.9 min
+[2026-12-03 06:56:24] [GLOBAL 298/330] [TRAIN 298/300] 3hhp00b3drtm9qmk295: 30 frames, 29 flows per direction
+[2026-12-03 06:56:24] START train/3hhp00b3drtm9qmk295 forward: target 29 flows
+[2026-12-03 06:56:31] DONE train/3hhp00b3drtm9qmk295 forward: 29/29 | direction 6.9s | total 312.1 min
+[2026-12-03 06:56:33] START train/3hhp00b3drtm9qmk295 backward: target 29 flows
+[2026-12-03 06:56:40] DONE train/3hhp00b3drtm9qmk295 backward: 29/29 | direction 6.9s | total 312.2 min
+[2026-12-03 06:56:42] [GLOBAL 299/330] [TRAIN 299/300] 3htr00c6za41hso7f4v: 30 frames, 29 flows per direction
+[2026-12-03 06:56:42] START train/3htr00c6za41hso7f4v forward: target 29 flows
+[2026-12-03 06:56:49] DONE train/3htr00c6za41hso7f4v forward: 29/29 | direction 6.9s | total 312.4 min
+[2026-12-03 06:56:51] START train/3htr00c6za41hso7f4v backward: target 29 flows
+[2026-12-03 06:56:58] DONE train/3htr00c6za41hso7f4v backward: 29/29 | direction 7.1s | total 312.5 min
+[2026-12-03 06:57:00] [GLOBAL 300/330] [TRAIN 300/300] 3rtp00cah5lhcqpsd5v: 30 frames, 29 flows per direction
+[2026-12-03 06:57:00] START train/3rtp00cah5lhcqpsd5v forward: target 29 flows
+[2026-12-03 06:57:07] DONE train/3rtp00cah5lhcqpsd5v forward: 29/29 | direction 7.0s | total 312.7 min
+[2026-12-03 06:57:09] START train/3rtp00cah5lhcqpsd5v backward: target 29 flows
+[2026-12-03 06:57:16] DONE train/3rtp00cah5lhcqpsd5v backward: 29/29 | direction 7.0s | total 312.8 min
+[2026-12-03 06:57:18] 
+[2026-12-03 06:57:18] ------------------------------------------------------------------------
+[2026-12-03 06:57:18] STARTING SYNTHETIC VAL SET
+[2026-12-03 06:57:18] Sequences: 30
+[2026-12-03 06:57:18] Images: <PROJECT_ROOT>\data\Synthetic\Syn-val\JPEGImages
+[2026-12-03 06:57:18] ------------------------------------------------------------------------
+[2026-12-03 06:57:18] [GLOBAL 301/330] [VAL 1/30] 1htr00vbp0y283zcufj: 30 frames, 29 flows per direction
+[2026-12-03 06:57:18] START val/1htr00vbp0y283zcufj forward: target 29 flows
+[2026-12-03 06:57:25] DONE val/1htr00vbp0y283zcufj forward: 29/29 | direction 6.9s | total 313.0 min
+[2026-12-03 06:57:27] START val/1htr00vbp0y283zcufj backward: target 29 flows
+[2026-12-03 06:57:34] DONE val/1htr00vbp0y283zcufj backward: 29/29 | direction 7.0s | total 313.1 min
+[2026-12-03 06:57:36] [GLOBAL 302/330] [VAL 2/30] 1rtr00vfoltlc9mjv9a: 30 frames, 29 flows per direction
+[2026-12-03 06:57:36] START val/1rtr00vfoltlc9mjv9a forward: target 29 flows
+[2026-12-03 06:57:43] DONE val/1rtr00vfoltlc9mjv9a forward: 29/29 | direction 6.9s | total 313.3 min
+[2026-12-03 06:57:45] START val/1rtr00vfoltlc9mjv9a backward: target 29 flows
+[2026-12-03 06:57:52] DONE val/1rtr00vfoltlc9mjv9a backward: 29/29 | direction 7.0s | total 313.4 min
+[2026-12-03 06:57:54] [GLOBAL 303/330] [VAL 3/30] 1htr00vc89tvm5wi5dq: 30 frames, 29 flows per direction
+[2026-12-03 06:57:54] START val/1htr00vc89tvm5wi5dq forward: target 29 flows
+[2026-12-03 06:58:01] DONE val/1htr00vc89tvm5wi5dq forward: 29/29 | direction 7.0s | total 313.6 min
+[2026-12-03 06:58:03] START val/1htr00vc89tvm5wi5dq backward: target 29 flows
+[2026-12-03 06:58:10] DONE val/1htr00vc89tvm5wi5dq backward: 29/29 | direction 7.0s | total 313.7 min
+[2026-12-03 06:58:12] [GLOBAL 304/330] [VAL 4/30] 1htr00vwvuiiveli198: 30 frames, 29 flows per direction
+[2026-12-03 06:58:12] START val/1htr00vwvuiiveli198 forward: target 29 flows
+[2026-12-03 06:58:19] DONE val/1htr00vwvuiiveli198 forward: 29/29 | direction 6.9s | total 313.9 min
+[2026-12-03 06:58:21] START val/1htr00vwvuiiveli198 backward: target 29 flows
+[2026-12-03 06:58:28] DONE val/1htr00vwvuiiveli198 backward: 29/29 | direction 7.1s | total 314.0 min
+[2026-12-03 06:58:30] [GLOBAL 305/330] [VAL 5/30] 1rtr00v7xxa16mc2gsr: 30 frames, 29 flows per direction
+[2026-12-03 06:58:30] START val/1rtr00v7xxa16mc2gsr forward: target 29 flows
+[2026-12-03 06:58:37] DONE val/1rtr00v7xxa16mc2gsr forward: 29/29 | direction 7.0s | total 314.2 min
+[2026-12-03 06:58:39] START val/1rtr00v7xxa16mc2gsr backward: target 29 flows
+[2026-12-03 06:58:46] DONE val/1rtr00v7xxa16mc2gsr backward: 29/29 | direction 7.0s | total 314.3 min
+[2026-12-03 06:58:48] [GLOBAL 306/330] [VAL 6/30] 1hhr00vwd17o9s0rb1b: 30 frames, 29 flows per direction
+[2026-12-03 06:58:48] START val/1hhr00vwd17o9s0rb1b forward: target 29 flows
+[2026-12-03 06:58:55] DONE val/1hhr00vwd17o9s0rb1b forward: 29/29 | direction 6.8s | total 314.5 min
+[2026-12-03 06:58:57] START val/1hhr00vwd17o9s0rb1b backward: target 29 flows
+[2026-12-03 06:59:04] DONE val/1hhr00vwd17o9s0rb1b backward: 29/29 | direction 6.9s | total 314.6 min
+[2026-12-03 06:59:06] [GLOBAL 307/330] [VAL 7/30] 1htr00v6xfs2dyzg3d6: 30 frames, 29 flows per direction
+[2026-12-03 06:59:06] START val/1htr00v6xfs2dyzg3d6 forward: target 29 flows
+[2026-12-03 06:59:12] DONE val/1htr00v6xfs2dyzg3d6 forward: 29/29 | direction 6.9s | total 314.7 min
+[2026-12-03 06:59:14] START val/1htr00v6xfs2dyzg3d6 backward: target 29 flows
+[2026-12-03 06:59:21] DONE val/1htr00v6xfs2dyzg3d6 backward: 29/29 | direction 7.0s | total 314.9 min
+[2026-12-03 06:59:23] [GLOBAL 308/330] [VAL 8/30] 1htp00vm9ownry1fbpn: 30 frames, 29 flows per direction
+[2026-12-03 06:59:23] START val/1htp00vm9ownry1fbpn forward: target 29 flows
+[2026-12-03 06:59:30] DONE val/1htp00vm9ownry1fbpn forward: 29/29 | direction 6.8s | total 315.0 min
+[2026-12-03 06:59:32] START val/1htp00vm9ownry1fbpn backward: target 29 flows
+[2026-12-03 06:59:39] DONE val/1htp00vm9ownry1fbpn backward: 29/29 | direction 7.0s | total 315.2 min
+[2026-12-03 06:59:41] [GLOBAL 309/330] [VAL 9/30] 1htp00vs3uos053a88j: 30 frames, 29 flows per direction
+[2026-12-03 06:59:41] START val/1htp00vs3uos053a88j forward: target 29 flows
+[2026-12-03 06:59:48] DONE val/1htp00vs3uos053a88j forward: 29/29 | direction 6.9s | total 315.3 min
+[2026-12-03 06:59:50] START val/1htp00vs3uos053a88j backward: target 29 flows
+[2026-12-03 06:59:57] DONE val/1htp00vs3uos053a88j backward: 29/29 | direction 7.1s | total 315.5 min
+[2026-12-03 06:59:59] [GLOBAL 310/330] [VAL 10/30] 1rtp00v3u4xalt85n9d: 30 frames, 29 flows per direction
+[2026-12-03 06:59:59] START val/1rtp00v3u4xalt85n9d forward: target 29 flows
+[2026-12-03 07:00:06] DONE val/1rtp00v3u4xalt85n9d forward: 29/29 | direction 6.9s | total 315.6 min
+[2026-12-03 07:00:08] START val/1rtp00v3u4xalt85n9d backward: target 29 flows
+[2026-12-03 07:00:15] DONE val/1rtp00v3u4xalt85n9d backward: 29/29 | direction 7.0s | total 315.8 min
+[2026-12-03 07:00:17] [GLOBAL 311/330] [VAL 11/30] 2rhp00vldzcjj5yun84: 30 frames, 29 flows per direction
+[2026-12-03 07:00:17] START val/2rhp00vldzcjj5yun84 forward: target 29 flows
+[2026-12-03 07:00:24] DONE val/2rhp00vldzcjj5yun84 forward: 29/29 | direction 6.9s | total 315.9 min
+[2026-12-03 07:00:26] START val/2rhp00vldzcjj5yun84 backward: target 29 flows
+[2026-12-03 07:00:33] DONE val/2rhp00vldzcjj5yun84 backward: 29/29 | direction 6.9s | total 316.1 min
+[2026-12-03 07:00:35] [GLOBAL 312/330] [VAL 12/30] 2htr00v6p2wu3tsgz9s: 30 frames, 29 flows per direction
+[2026-12-03 07:00:35] START val/2htr00v6p2wu3tsgz9s forward: target 29 flows
+[2026-12-03 07:00:42] DONE val/2htr00v6p2wu3tsgz9s forward: 29/29 | direction 6.9s | total 316.2 min
+[2026-12-03 07:00:44] START val/2htr00v6p2wu3tsgz9s backward: target 29 flows
+[2026-12-03 07:00:51] DONE val/2htr00v6p2wu3tsgz9s backward: 29/29 | direction 7.0s | total 316.4 min
+[2026-12-03 07:00:53] [GLOBAL 313/330] [VAL 13/30] 2rtp00v5yc9295965uh: 30 frames, 29 flows per direction
+[2026-12-03 07:00:53] START val/2rtp00v5yc9295965uh forward: target 29 flows
+[2026-12-03 07:01:00] DONE val/2rtp00v5yc9295965uh forward: 29/29 | direction 7.0s | total 316.5 min
+[2026-12-03 07:01:02] START val/2rtp00v5yc9295965uh backward: target 29 flows
+[2026-12-03 07:01:09] DONE val/2rtp00v5yc9295965uh backward: 29/29 | direction 6.8s | total 316.7 min
+[2026-12-03 07:01:11] [GLOBAL 314/330] [VAL 14/30] 2htp00v9mj23u4vhfhw: 30 frames, 29 flows per direction
+[2026-12-03 07:01:11] START val/2htp00v9mj23u4vhfhw forward: target 29 flows
+[2026-12-03 07:01:18] DONE val/2htp00v9mj23u4vhfhw forward: 29/29 | direction 6.9s | total 316.8 min
+[2026-12-03 07:01:20] START val/2htp00v9mj23u4vhfhw backward: target 29 flows
+[2026-12-03 07:01:27] DONE val/2htp00v9mj23u4vhfhw backward: 29/29 | direction 7.1s | total 317.0 min
+[2026-12-03 07:01:29] [GLOBAL 315/330] [VAL 15/30] 2rtp00vxbs0pp3l1cfd: 30 frames, 29 flows per direction
+[2026-12-03 07:01:29] START val/2rtp00vxbs0pp3l1cfd forward: target 29 flows
+[2026-12-03 07:01:36] DONE val/2rtp00vxbs0pp3l1cfd forward: 29/29 | direction 6.9s | total 317.1 min
+[2026-12-03 07:01:38] START val/2rtp00vxbs0pp3l1cfd backward: target 29 flows
+[2026-12-03 07:01:45] DONE val/2rtp00vxbs0pp3l1cfd backward: 29/29 | direction 7.0s | total 317.3 min
+[2026-12-03 07:01:47] [GLOBAL 316/330] [VAL 16/30] 2rtr00v9n24ebwjn3mw: 30 frames, 29 flows per direction
+[2026-12-03 07:01:47] START val/2rtr00v9n24ebwjn3mw forward: target 29 flows
+[2026-12-03 07:01:53] DONE val/2rtr00v9n24ebwjn3mw forward: 29/29 | direction 6.8s | total 317.4 min
+[2026-12-03 07:01:55] START val/2rtr00v9n24ebwjn3mw backward: target 29 flows
+[2026-12-03 07:02:03] DONE val/2rtr00v9n24ebwjn3mw backward: 29/29 | direction 7.1s | total 317.6 min
+[2026-12-03 07:02:05] [GLOBAL 317/330] [VAL 17/30] 2rhr00v911l8ufeip04: 30 frames, 29 flows per direction
+[2026-12-03 07:02:05] START val/2rhr00v911l8ufeip04 forward: target 29 flows
+[2026-12-03 07:02:12] DONE val/2rhr00v911l8ufeip04 forward: 29/29 | direction 7.1s | total 317.7 min
+[2026-12-03 07:02:14] START val/2rhr00v911l8ufeip04 backward: target 29 flows
+[2026-12-03 07:02:21] DONE val/2rhr00v911l8ufeip04 backward: 29/29 | direction 7.0s | total 317.9 min
+[2026-12-03 07:02:23] [GLOBAL 318/330] [VAL 18/30] 2rtp00vsm8t7xqc1ezg: 30 frames, 29 flows per direction
+[2026-12-03 07:02:23] START val/2rtp00vsm8t7xqc1ezg forward: target 29 flows
+[2026-12-03 07:02:30] DONE val/2rtp00vsm8t7xqc1ezg forward: 29/29 | direction 7.1s | total 318.0 min
+[2026-12-03 07:02:32] START val/2rtp00vsm8t7xqc1ezg backward: target 29 flows
+[2026-12-03 07:02:39] DONE val/2rtp00vsm8t7xqc1ezg backward: 29/29 | direction 7.0s | total 318.2 min
+[2026-12-03 07:02:41] [GLOBAL 319/330] [VAL 19/30] 2rtp00v61jo08iv6k8k: 30 frames, 29 flows per direction
+[2026-12-03 07:02:41] START val/2rtp00v61jo08iv6k8k forward: target 29 flows
+[2026-12-03 07:02:48] DONE val/2rtp00v61jo08iv6k8k forward: 29/29 | direction 6.9s | total 318.3 min
+[2026-12-03 07:02:50] START val/2rtp00v61jo08iv6k8k backward: target 29 flows
+[2026-12-03 07:02:57] DONE val/2rtp00v61jo08iv6k8k backward: 29/29 | direction 7.0s | total 318.5 min
+[2026-12-03 07:02:59] [GLOBAL 320/330] [VAL 20/30] 2rtp00v2dirwu7qvdcu: 30 frames, 29 flows per direction
+[2026-12-03 07:02:59] START val/2rtp00v2dirwu7qvdcu forward: target 29 flows
+[2026-12-03 07:03:06] DONE val/2rtp00v2dirwu7qvdcu forward: 29/29 | direction 6.9s | total 318.6 min
+[2026-12-03 07:03:08] START val/2rtp00v2dirwu7qvdcu backward: target 29 flows
+[2026-12-03 07:03:15] DONE val/2rtp00v2dirwu7qvdcu backward: 29/29 | direction 6.9s | total 318.8 min
+[2026-12-03 07:03:17] [GLOBAL 321/330] [VAL 21/30] 3rtp00vfkgg1n6p8q4z: 30 frames, 29 flows per direction
+[2026-12-03 07:03:17] START val/3rtp00vfkgg1n6p8q4z forward: target 29 flows
+[2026-12-03 07:03:24] DONE val/3rtp00vfkgg1n6p8q4z forward: 29/29 | direction 7.0s | total 318.9 min
+[2026-12-03 07:03:26] START val/3rtp00vfkgg1n6p8q4z backward: target 29 flows
+[2026-12-03 07:03:33] DONE val/3rtp00vfkgg1n6p8q4z backward: 29/29 | direction 6.9s | total 319.1 min
+[2026-12-03 07:03:35] [GLOBAL 322/330] [VAL 22/30] 3rtp00vs0jbyvsycltl: 30 frames, 29 flows per direction
+[2026-12-03 07:03:35] START val/3rtp00vs0jbyvsycltl forward: target 29 flows
+[2026-12-03 07:03:41] DONE val/3rtp00vs0jbyvsycltl forward: 29/29 | direction 6.9s | total 319.2 min
+[2026-12-03 07:03:43] START val/3rtp00vs0jbyvsycltl backward: target 29 flows
+[2026-12-03 07:03:50] DONE val/3rtp00vs0jbyvsycltl backward: 29/29 | direction 7.0s | total 319.4 min
+[2026-12-03 07:03:52] [GLOBAL 323/330] [VAL 23/30] 3htr00vbxtbjvbv7wzd: 30 frames, 29 flows per direction
+[2026-12-03 07:03:52] START val/3htr00vbxtbjvbv7wzd forward: target 29 flows
+[2026-12-03 07:04:00] DONE val/3htr00vbxtbjvbv7wzd forward: 29/29 | direction 7.2s | total 319.5 min
+[2026-12-03 07:04:02] START val/3htr00vbxtbjvbv7wzd backward: target 29 flows
+[2026-12-03 07:04:09] DONE val/3htr00vbxtbjvbv7wzd backward: 29/29 | direction 6.9s | total 319.7 min
+[2026-12-03 07:04:11] [GLOBAL 324/330] [VAL 24/30] 3htp00vqj9l8o8brvu0: 30 frames, 29 flows per direction
+[2026-12-03 07:04:11] START val/3htp00vqj9l8o8brvu0 forward: target 29 flows
+[2026-12-03 07:04:17] DONE val/3htp00vqj9l8o8brvu0 forward: 29/29 | direction 7.0s | total 319.8 min
+[2026-12-03 07:04:19] START val/3htp00vqj9l8o8brvu0 backward: target 29 flows
+[2026-12-03 07:04:27] DONE val/3htp00vqj9l8o8brvu0 backward: 29/29 | direction 7.0s | total 320.0 min
+[2026-12-03 07:04:29] [GLOBAL 325/330] [VAL 25/30] 3htp00v86te5uilb3jv: 30 frames, 29 flows per direction
+[2026-12-03 07:04:29] START val/3htp00v86te5uilb3jv forward: target 29 flows
+[2026-12-03 07:04:35] DONE val/3htp00v86te5uilb3jv forward: 29/29 | direction 7.0s | total 320.1 min
+[2026-12-03 07:04:38] START val/3htp00v86te5uilb3jv backward: target 29 flows
+[2026-12-03 07:04:45] DONE val/3htp00v86te5uilb3jv backward: 29/29 | direction 7.0s | total 320.3 min
+[2026-12-03 07:04:47] [GLOBAL 326/330] [VAL 26/30] 3htr00v2tmpwfrl5kpe: 30 frames, 29 flows per direction
+[2026-12-03 07:04:47] START val/3htr00v2tmpwfrl5kpe forward: target 29 flows
+[2026-12-03 07:04:53] DONE val/3htr00v2tmpwfrl5kpe forward: 29/29 | direction 6.8s | total 320.4 min
+[2026-12-03 07:04:55] START val/3htr00v2tmpwfrl5kpe backward: target 29 flows
+[2026-12-03 07:05:02] DONE val/3htr00v2tmpwfrl5kpe backward: 29/29 | direction 6.4s | total 320.6 min
+[2026-12-03 07:05:04] [GLOBAL 327/330] [VAL 27/30] 3hhp00v77npa66efg4b: 30 frames, 29 flows per direction
+[2026-12-03 07:05:04] START val/3hhp00v77npa66efg4b forward: target 29 flows
+[2026-12-03 07:05:11] DONE val/3hhp00v77npa66efg4b forward: 29/29 | direction 6.8s | total 320.7 min
+[2026-12-03 07:05:13] START val/3hhp00v77npa66efg4b backward: target 29 flows
+[2026-12-03 07:05:20] DONE val/3hhp00v77npa66efg4b backward: 29/29 | direction 7.0s | total 320.9 min
+[2026-12-03 07:05:22] [GLOBAL 328/330] [VAL 28/30] 3htr00vnjdyg5lf75l5: 30 frames, 29 flows per direction
+[2026-12-03 07:05:22] START val/3htr00vnjdyg5lf75l5 forward: target 29 flows
+[2026-12-03 07:05:28] DONE val/3htr00vnjdyg5lf75l5 forward: 29/29 | direction 6.8s | total 321.0 min
+[2026-12-03 07:05:30] START val/3htr00vnjdyg5lf75l5 backward: target 29 flows
+[2026-12-03 07:05:38] DONE val/3htr00vnjdyg5lf75l5 backward: 29/29 | direction 7.2s | total 321.2 min
+[2026-12-03 07:05:40] [GLOBAL 329/330] [VAL 29/30] 3hhr00vpz5338h85r52: 30 frames, 29 flows per direction
+[2026-12-03 07:05:40] START val/3hhr00vpz5338h85r52 forward: target 29 flows
+[2026-12-03 07:05:46] DONE val/3hhr00vpz5338h85r52 forward: 29/29 | direction 6.7s | total 321.3 min
+[2026-12-03 07:05:48] START val/3hhr00vpz5338h85r52 backward: target 29 flows
+[2026-12-03 07:05:55] DONE val/3hhr00vpz5338h85r52 backward: 29/29 | direction 6.8s | total 321.5 min
+[2026-12-03 07:05:57] [GLOBAL 330/330] [VAL 30/30] 3htr00vjuzxdt9bziae: 30 frames, 29 flows per direction
+[2026-12-03 07:05:57] START val/3htr00vjuzxdt9bziae forward: target 29 flows
+[2026-12-03 07:06:04] DONE val/3htr00vjuzxdt9bziae forward: 29/29 | direction 6.8s | total 321.6 min
+[2026-12-03 07:06:06] START val/3htr00vjuzxdt9bziae backward: target 29 flows
+[2026-12-03 07:06:13] DONE val/3htr00vjuzxdt9bziae backward: 29/29 | direction 7.0s | total 321.8 min
+[2026-12-03 07:06:15] 
+[2026-12-03 07:06:15] ========================================================================
+[2026-12-03 07:06:15] VERIFYING ALL REQUESTED SYNTHETIC FLOWS
+[2026-12-03 07:06:15] TRAIN: 300/300 sequences complete
+[2026-12-03 07:06:15] VAL: 30/30 sequences complete
+[2026-12-03 07:06:15] ========================================================================
+[2026-12-03 07:06:15] ALL REQUESTED SYNTHETIC RAFT FLOWS COMPLETE
+[2026-12-03 07:06:15] Total runtime: 5.36 hours
+[2026-12-03 07:06:15] ========================================================================

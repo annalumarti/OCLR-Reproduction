@@ -1,0 +1,110 @@
+[2026-12-02 22:33:03] ============================================================
+[2026-12-02 22:33:03] RAFT labeled-20 flow-generation job started
+[2026-12-02 22:33:03] Python: <USER_HOME>\anaconda3\envs\oclr\python.exe
+[2026-12-02 22:33:03] Project: <PROJECT_ROOT>
+[2026-12-02 22:33:03] Images: <PROJECT_ROOT>\data\DAVIS2017\DAVIS\JPEGImages\480p
+[2026-12-02 22:33:03] Sequences requested: 20
+[2026-12-02 22:33:03] ============================================================
+[2026-12-02 22:33:03] [1/20] breakdance: 84 frames, 83 flows expected per direction
+[2026-12-02 22:33:03] START breakdance forward: target 83 flows
+[2026-12-02 22:33:34] DONE breakdance forward: 83/83 | total elapsed 0.5 min
+[2026-12-02 22:33:44] START breakdance backward: target 83 flows
+[2026-12-02 22:34:17] DONE breakdance backward: 83/83 | total elapsed 1.2 min
+[2026-12-02 22:34:27] [2/20] car-shadow: 40 frames, 39 flows expected per direction
+[2026-12-02 22:34:27] START car-shadow forward: target 39 flows
+[2026-12-02 22:34:50] DONE car-shadow forward: 39/39 | total elapsed 1.8 min
+[2026-12-02 22:35:00] START car-shadow backward: target 39 flows
+[2026-12-02 22:35:23] DONE car-shadow backward: 39/39 | total elapsed 2.3 min
+[2026-12-02 22:35:33] [3/20] cows: 104 frames, 103 flows expected per direction
+[2026-12-02 22:35:33] START cows forward: target 103 flows
+[2026-12-02 22:36:10] DONE cows forward: 103/103 | total elapsed 3.1 min
+[2026-12-02 22:36:20] START cows backward: target 103 flows
+[2026-12-02 22:38:32] DONE cows backward: 103/103 | total elapsed 5.5 min
+[2026-12-02 22:38:42] [4/20] dance-twirl: 90 frames, 89 flows expected per direction
+[2026-12-02 22:38:42] START dance-twirl forward: target 89 flows
+[2026-12-02 22:39:19] DONE dance-twirl forward: 89/89 | total elapsed 6.3 min
+[2026-12-02 22:39:29] START dance-twirl backward: target 89 flows
+[2026-12-02 22:40:05] DONE dance-twirl backward: 89/89 | total elapsed 7.0 min
+[2026-12-02 22:40:15] [5/20] dog: 60 frames, 59 flows expected per direction
+[2026-12-02 22:40:15] START dog forward: target 59 flows
+[2026-12-02 22:40:39] DONE dog forward: 59/59 | total elapsed 7.6 min
+[2026-12-02 22:40:49] START dog backward: target 59 flows
+[2026-12-02 22:41:13] DONE dog backward: 59/59 | total elapsed 8.2 min
+[2026-12-02 22:41:23] [6/20] drift-straight: 50 frames, 49 flows expected per direction
+[2026-12-02 22:41:23] START drift-straight forward: target 49 flows
+[2026-12-02 22:41:44] DONE drift-straight forward: 49/49 | total elapsed 8.7 min
+[2026-12-02 22:41:54] START drift-straight backward: target 49 flows
+[2026-12-02 22:42:19] DONE drift-straight backward: 49/49 | total elapsed 9.3 min
+[2026-12-02 22:42:29] [7/20] goat: 90 frames, 89 flows expected per direction
+[2026-12-02 22:42:29] START goat forward: target 89 flows
+[2026-12-02 22:42:56] DONE goat forward: 89/89 | total elapsed 9.9 min
+[2026-12-02 22:43:06] START goat backward: target 89 flows
+[2026-12-02 22:51:28] DONE goat backward: 89/89 | total elapsed 18.4 min
+[2026-12-02 22:51:38] [8/20] gold-fish: 78 frames, 77 flows expected per direction
+[2026-12-02 22:51:38] START gold-fish forward: target 77 flows
+[2026-12-02 22:52:07] DONE gold-fish forward: 77/77 | total elapsed 19.1 min
+[2026-12-02 22:52:17] START gold-fish backward: target 77 flows
+[2026-12-02 22:52:49] DONE gold-fish backward: 77/77 | total elapsed 19.8 min
+[2026-12-02 22:52:59] [9/20] horsejump-high: 50 frames, 49 flows expected per direction
+[2026-12-02 22:52:59] START horsejump-high forward: target 49 flows
+[2026-12-02 22:53:18] DONE horsejump-high forward: 49/49 | total elapsed 20.3 min
+[2026-12-02 22:53:28] START horsejump-high backward: target 49 flows
+[2026-12-02 22:53:48] DONE horsejump-high backward: 49/49 | total elapsed 20.7 min
+[2026-12-02 22:53:58] [10/20] india: 81 frames, 80 flows expected per direction
+[2026-12-02 22:53:58] START india forward: target 80 flows
+[2026-12-02 22:54:30] DONE india forward: 80/80 | total elapsed 21.5 min
+[2026-12-02 22:54:40] START india backward: target 80 flows
+[2026-12-02 22:55:05] DONE india backward: 80/80 | total elapsed 22.0 min
+[2026-12-02 22:55:15] [11/20] kite-surf: 50 frames, 49 flows expected per direction
+[2026-12-02 22:55:15] START kite-surf forward: target 49 flows
+[2026-12-02 22:55:41] DONE kite-surf forward: 49/49 | total elapsed 22.6 min
+[2026-12-02 22:55:51] START kite-surf backward: target 49 flows
+[2026-12-02 22:56:23] DONE kite-surf backward: 49/49 | total elapsed 23.3 min
+[2026-12-02 23:04:25] [12/20] lab-coat: 47 frames, 46 flows expected per direction
+[2026-12-02 23:04:25] START lab-coat forward: target 46 flows
+[2026-12-02 23:04:47] DONE lab-coat forward: 46/46 | total elapsed 31.7 min
+[2026-12-02 23:04:57] START lab-coat backward: target 46 flows
+[2026-12-02 23:05:15] DONE lab-coat backward: 46/46 | total elapsed 32.2 min
+[2026-12-02 23:05:25] [13/20] libby: 49 frames, 48 flows expected per direction
+[2026-12-02 23:05:25] START libby forward: target 48 flows
+[2026-12-02 23:05:51] DONE libby forward: 48/48 | total elapsed 32.8 min
+[2026-12-02 23:06:01] START libby backward: target 48 flows
+[2026-12-02 23:06:26] DONE libby backward: 48/48 | total elapsed 33.4 min
+[2026-12-02 23:06:36] [14/20] mbike-trick: 79 frames, 78 flows expected per direction
+[2026-12-02 23:06:36] START mbike-trick forward: target 78 flows
+[2026-12-02 23:07:01] DONE mbike-trick forward: 78/78 | total elapsed 34.0 min
+[2026-12-02 23:07:11] START mbike-trick backward: target 78 flows
+[2026-12-02 23:07:43] DONE mbike-trick backward: 78/78 | total elapsed 34.7 min
+[2026-12-02 23:07:53] [15/20] motocross-jump: 40 frames, 39 flows expected per direction
+[2026-12-02 23:07:53] START motocross-jump forward: target 39 flows
+[2026-12-02 23:22:52] DONE motocross-jump forward: 39/39 | total elapsed 49.8 min
+[2026-12-02 23:23:02] START motocross-jump backward: target 39 flows
+[2026-12-02 23:23:16] DONE motocross-jump backward: 39/39 | total elapsed 50.2 min
+[2026-12-02 23:23:26] [16/20] paragliding-launch: 80 frames, 79 flows expected per direction
+[2026-12-02 23:23:26] START paragliding-launch forward: target 79 flows
+[2026-12-02 23:23:52] DONE paragliding-launch forward: 79/79 | total elapsed 50.8 min
+[2026-12-02 23:24:02] START paragliding-launch backward: target 79 flows
+[2026-12-02 23:24:29] DONE paragliding-launch backward: 79/79 | total elapsed 51.4 min
+[2026-12-02 23:24:39] [17/20] parkour: 100 frames, 99 flows expected per direction
+[2026-12-02 23:24:39] START parkour forward: target 99 flows
+[2026-12-02 23:25:22] DONE parkour forward: 99/99 | total elapsed 52.3 min
+[2026-12-02 23:25:32] START parkour backward: target 99 flows
+[2026-12-02 23:26:02] DONE parkour backward: 99/99 | total elapsed 53.0 min
+[2026-12-02 23:26:12] [18/20] scooter-black: 43 frames, 42 flows expected per direction
+[2026-12-02 23:26:12] START scooter-black forward: target 42 flows
+[2026-12-02 23:26:30] DONE scooter-black forward: 42/42 | total elapsed 53.5 min
+[2026-12-02 23:26:40] START scooter-black backward: target 42 flows
+[2026-12-02 23:27:04] DONE scooter-black backward: 42/42 | total elapsed 54.0 min
+[2026-12-02 23:27:14] [19/20] shooting: 40 frames, 39 flows expected per direction
+[2026-12-02 23:27:14] START shooting forward: target 39 flows
+[2026-12-02 23:27:45] DONE shooting forward: 39/39 | total elapsed 54.7 min
+[2026-12-02 23:27:55] START shooting backward: target 39 flows
+[2026-12-02 23:28:26] DONE shooting backward: 39/39 | total elapsed 55.4 min
+[2026-12-02 23:28:36] [20/20] soapbox: 99 frames, 98 flows expected per direction
+[2026-12-02 23:28:36] START soapbox forward: target 98 flows
+[2026-12-02 23:29:12] DONE soapbox forward: 98/98 | total elapsed 56.1 min
+[2026-12-02 23:29:22] START soapbox backward: target 98 flows
+[2026-12-02 23:29:52] DONE soapbox backward: 98/98 | total elapsed 56.8 min
+[2026-12-02 23:30:02] ============================================================
+[2026-12-02 23:30:02] ALL 20 LABELED TRAINING SEQUENCES COMPLETE in 57.0 minutes
+[2026-12-02 23:30:02] ============================================================

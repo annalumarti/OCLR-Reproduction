@@ -1,0 +1,48 @@
+{
+  "seed": 0,
+  "steps": 600,
+  "lr": 2e-06,
+  "eval_every": 50,
+  "frames": 30,
+  "resolution": [
+    128,
+    224
+  ],
+  "queries": 3,
+  "gaps": [
+    1,
+    -1
+  ],
+  "train_sequences": [
+    "breakdance",
+    "car-shadow",
+    "cows",
+    "dance-twirl",
+    "dog",
+    "drift-straight",
+    "goat",
+    "gold-fish",
+    "horsejump-high",
+    "india",
+    "kite-surf",
+    "lab-coat",
+    "libby",
+    "mbike-trick",
+    "motocross-jump",
+    "paragliding-launch",
+    "parkour",
+    "scooter-black",
+    "shooting",
+    "soapbox"
+  ],
+  "val_sequences": [
+    "bike-packing",
+    "blackswan",
+    "car-roundabout",
+    "judo",
+    "pigs"
+  ],
+  "objective": "visible/modal BCE only",
+  "trainable_module": "decoder_am only",
+  "initial_checkpoint": "<PROJECT_ROOT>\\checkpoints\\official_pretrained\\OCLR_flow_only_ckpt.pth"
+}

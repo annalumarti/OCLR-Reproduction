@@ -1,0 +1,157 @@
+[2026-12-02 21:48:56] ============================================================
+[2026-12-02 21:48:56] RAFT overnight flow-generation job started
+[2026-12-02 21:48:56] Python: <USER_HOME>\anaconda3\envs\oclr\python.exe
+[2026-12-02 21:48:56] Project: <PROJECT_ROOT>
+[2026-12-02 21:48:56] Images: <PROJECT_ROOT>\data\DAVIS2017\DAVIS\JPEGImages\480p
+[2026-12-02 21:48:56] ============================================================
+[2026-12-02 21:48:56] [1/30] bear: 82 frames, 81 flows expected per direction
+[2026-12-02 21:48:56] START bear forward: target 81 flows
+[2026-12-02 21:49:28] DONE bear forward: 81/81 | total elapsed 0.5 min
+[2026-12-02 21:49:38] START bear backward: target 81 flows
+[2026-12-02 21:50:11] DONE bear backward: 81/81 | total elapsed 1.3 min
+[2026-12-02 21:50:21] [2/30] bmx-bumps: 90 frames, 89 flows expected per direction
+[2026-12-02 21:50:21] START bmx-bumps forward: target 89 flows
+[2026-12-02 21:50:49] DONE bmx-bumps forward: 89/89 | total elapsed 1.9 min
+[2026-12-02 21:50:59] START bmx-bumps backward: target 89 flows
+[2026-12-02 21:51:27] DONE bmx-bumps backward: 89/89 | total elapsed 2.5 min
+[2026-12-02 21:51:37] [3/30] boat: 75 frames, 74 flows expected per direction
+[2026-12-02 21:51:37] START boat forward: target 74 flows
+[2026-12-02 21:52:02] DONE boat forward: 74/74 | total elapsed 3.1 min
+[2026-12-02 21:52:12] START boat backward: target 74 flows
+[2026-12-02 21:52:36] DONE boat backward: 74/74 | total elapsed 3.7 min
+[2026-12-02 21:52:46] [4/30] boxing-fisheye: 87 frames, 86 flows expected per direction
+[2026-12-02 21:52:46] START boxing-fisheye forward: target 86 flows
+[2026-12-02 21:53:14] DONE boxing-fisheye forward: 86/86 | total elapsed 4.3 min
+[2026-12-02 21:53:24] START boxing-fisheye backward: target 86 flows
+[2026-12-02 21:53:51] DONE boxing-fisheye backward: 86/86 | total elapsed 4.9 min
+[2026-12-02 21:54:01] [5/30] breakdance-flare: 71 frames, 70 flows expected per direction
+[2026-12-02 21:54:01] START breakdance-flare forward: target 70 flows
+[2026-12-02 21:54:24] DONE breakdance-flare forward: 70/70 | total elapsed 5.5 min
+[2026-12-02 21:54:34] START breakdance-flare backward: target 70 flows
+[2026-12-02 21:54:58] DONE breakdance-flare backward: 70/70 | total elapsed 6.0 min
+[2026-12-02 21:55:08] [6/30] bus: 80 frames, 79 flows expected per direction
+[2026-12-02 21:55:08] START bus forward: target 79 flows
+[2026-12-02 21:55:34] DONE bus forward: 79/79 | total elapsed 6.6 min
+[2026-12-02 21:55:44] START bus backward: target 79 flows
+[2026-12-02 21:56:10] DONE bus backward: 79/79 | total elapsed 7.2 min
+[2026-12-02 21:56:20] [7/30] car-turn: 80 frames, 79 flows expected per direction
+[2026-12-02 21:56:20] START car-turn forward: target 79 flows
+[2026-12-02 21:56:54] DONE car-turn forward: 79/79 | total elapsed 8.0 min
+[2026-12-02 21:57:04] START car-turn backward: target 79 flows
+[2026-12-02 21:57:37] DONE car-turn backward: 79/79 | total elapsed 8.7 min
+[2026-12-02 21:57:47] [8/30] cat-girl: 89 frames, 88 flows expected per direction
+[2026-12-02 21:57:47] START cat-girl forward: target 88 flows
+[2026-12-02 21:58:23] DONE cat-girl forward: 88/88 | total elapsed 9.4 min
+[2026-12-02 21:58:33] START cat-girl backward: target 88 flows
+[2026-12-02 21:59:09] DONE cat-girl backward: 88/88 | total elapsed 10.2 min
+[2026-12-02 21:59:19] [9/30] classic-car: 63 frames, 62 flows expected per direction
+[2026-12-02 21:59:19] START classic-car forward: target 62 flows
+[2026-12-02 21:59:47] DONE classic-car forward: 62/62 | total elapsed 10.9 min
+[2026-12-02 21:59:57] START classic-car backward: target 62 flows
+[2026-12-02 22:00:19] DONE classic-car backward: 62/62 | total elapsed 11.4 min
+[2026-12-02 22:00:29] [10/30] crossing: 52 frames, 51 flows expected per direction
+[2026-12-02 22:00:29] START crossing forward: target 51 flows
+[2026-12-02 22:00:49] DONE crossing forward: 51/51 | total elapsed 11.9 min
+[2026-12-02 22:00:59] START crossing backward: target 51 flows
+[2026-12-02 22:01:24] DONE crossing backward: 51/51 | total elapsed 12.5 min
+[2026-12-02 22:01:34] [11/30] dance-jump: 60 frames, 59 flows expected per direction
+[2026-12-02 22:01:34] START dance-jump forward: target 59 flows
+[2026-12-02 22:01:55] DONE dance-jump forward: 59/59 | total elapsed 13.0 min
+[2026-12-02 22:02:05] START dance-jump backward: target 59 flows
+[2026-12-02 22:02:21] DONE dance-jump backward: 59/59 | total elapsed 13.4 min
+[2026-12-02 22:02:31] [12/30] dancing: 62 frames, 61 flows expected per direction
+[2026-12-02 22:02:31] START dancing forward: target 61 flows
+[2026-12-02 22:02:47] DONE dancing forward: 61/61 | total elapsed 13.9 min
+[2026-12-02 22:02:57] START dancing backward: target 61 flows
+[2026-12-02 22:03:13] DONE dancing backward: 61/61 | total elapsed 14.3 min
+[2026-12-02 22:03:23] [13/30] disc-jockey: 76 frames, 75 flows expected per direction
+[2026-12-02 22:03:23] START disc-jockey forward: target 75 flows
+[2026-12-02 22:03:48] DONE disc-jockey forward: 75/75 | total elapsed 14.9 min
+[2026-12-02 22:03:58] START disc-jockey backward: target 75 flows
+[2026-12-02 22:04:24] DONE disc-jockey backward: 75/75 | total elapsed 15.5 min
+[2026-12-02 22:04:34] [14/30] dog-agility: 25 frames, 24 flows expected per direction
+[2026-12-02 22:04:34] SKIP dog-agility forward: 24/24 already complete
+[2026-12-02 22:04:34] SKIP dog-agility backward: 24/24 already complete
+[2026-12-02 22:04:34] [15/30] drift-turn: 64 frames, 63 flows expected per direction
+[2026-12-02 22:04:34] START drift-turn forward: target 63 flows
+[2026-12-02 22:04:52] DONE drift-turn forward: 63/63 | total elapsed 15.9 min
+[2026-12-02 22:05:02] START drift-turn backward: target 63 flows
+[2026-12-02 22:05:21] DONE drift-turn backward: 63/63 | total elapsed 16.4 min
+[2026-12-02 22:05:31] [16/30] elephant: 80 frames, 79 flows expected per direction
+[2026-12-02 22:05:31] START elephant forward: target 79 flows
+[2026-12-02 22:05:53] DONE elephant forward: 79/79 | total elapsed 17.0 min
+[2026-12-02 22:06:03] START elephant backward: target 79 flows
+[2026-12-02 22:06:26] DONE elephant backward: 79/79 | total elapsed 17.5 min
+[2026-12-02 22:06:36] [17/30] flamingo: 80 frames, 79 flows expected per direction
+[2026-12-02 22:06:36] START flamingo forward: target 79 flows
+[2026-12-02 22:06:59] DONE flamingo forward: 79/79 | total elapsed 18.0 min
+[2026-12-02 22:07:09] START flamingo backward: target 79 flows
+[2026-12-02 22:07:32] DONE flamingo backward: 79/79 | total elapsed 18.6 min
+[2026-12-02 22:07:42] [18/30] hike: 80 frames, 79 flows expected per direction
+[2026-12-02 22:07:42] START hike forward: target 79 flows
+[2026-12-02 22:08:08] DONE hike forward: 79/79 | total elapsed 19.2 min
+[2026-12-02 22:08:18] START hike backward: target 79 flows
+[2026-12-02 22:08:44] DONE hike backward: 79/79 | total elapsed 19.8 min
+[2026-12-02 22:08:54] [19/30] hockey: 75 frames, 74 flows expected per direction
+[2026-12-02 22:08:54] START hockey forward: target 74 flows
+[2026-12-02 22:09:26] DONE hockey forward: 74/74 | total elapsed 20.5 min
+[2026-12-02 22:09:36] START hockey backward: target 74 flows
+[2026-12-02 22:10:00] DONE hockey backward: 74/74 | total elapsed 21.1 min
+[2026-12-02 22:10:10] [20/30] horsejump-low: 60 frames, 59 flows expected per direction
+[2026-12-02 22:10:10] START horsejump-low forward: target 59 flows
+[2026-12-02 22:10:32] DONE horsejump-low forward: 59/59 | total elapsed 21.6 min
+[2026-12-02 22:10:42] START horsejump-low backward: target 59 flows
+[2026-12-02 22:11:04] DONE horsejump-low backward: 59/59 | total elapsed 22.1 min
+[2026-12-02 22:11:14] [21/30] bike-packing: 69 frames, 68 flows expected per direction
+[2026-12-02 22:11:14] START bike-packing forward: target 68 flows
+[2026-12-02 22:11:38] DONE bike-packing forward: 68/68 | total elapsed 22.7 min
+[2026-12-02 22:11:48] START bike-packing backward: target 68 flows
+[2026-12-02 22:12:12] DONE bike-packing backward: 68/68 | total elapsed 23.3 min
+[2026-12-02 22:12:22] [22/30] blackswan: 50 frames, 49 flows expected per direction
+[2026-12-02 22:12:22] START blackswan forward: target 49 flows
+[2026-12-02 22:12:42] DONE blackswan forward: 49/49 | total elapsed 23.8 min
+[2026-12-02 22:12:52] START blackswan backward: target 49 flows
+[2026-12-02 22:13:11] DONE blackswan backward: 49/49 | total elapsed 24.3 min
+[2026-12-02 22:13:21] [23/30] car-roundabout: 75 frames, 74 flows expected per direction
+[2026-12-02 22:13:21] START car-roundabout forward: target 74 flows
+[2026-12-02 22:14:04] DONE car-roundabout forward: 74/74 | total elapsed 25.1 min
+[2026-12-02 22:14:14] START car-roundabout backward: target 74 flows
+[2026-12-02 22:14:57] DONE car-roundabout backward: 74/74 | total elapsed 26.0 min
+[2026-12-02 22:15:07] [24/30] judo: 34 frames, 33 flows expected per direction
+[2026-12-02 22:15:07] START judo forward: target 33 flows
+[2026-12-02 22:15:29] DONE judo forward: 33/33 | total elapsed 26.5 min
+[2026-12-02 22:15:39] START judo backward: target 33 flows
+[2026-12-02 22:16:00] DONE judo backward: 33/33 | total elapsed 27.1 min
+[2026-12-02 22:16:10] [25/30] pigs: 79 frames, 78 flows expected per direction
+[2026-12-02 22:16:10] START pigs forward: target 78 flows
+[2026-12-02 22:16:56] DONE pigs forward: 78/78 | total elapsed 28.0 min
+[2026-12-02 22:17:06] START pigs backward: target 78 flows
+[2026-12-02 22:17:52] DONE pigs backward: 78/78 | total elapsed 28.9 min
+[2026-12-02 22:18:02] [26/30] bmx-trees: 80 frames, 79 flows expected per direction
+[2026-12-02 22:18:02] START bmx-trees forward: target 79 flows
+[2026-12-02 22:18:33] DONE bmx-trees forward: 79/79 | total elapsed 29.6 min
+[2026-12-02 22:18:43] START bmx-trees backward: target 79 flows
+[2026-12-02 22:19:15] DONE bmx-trees backward: 79/79 | total elapsed 30.3 min
+[2026-12-02 22:19:25] [27/30] camel: 90 frames, 89 flows expected per direction
+[2026-12-02 22:19:25] START camel forward: target 89 flows
+[2026-12-02 22:19:54] DONE camel forward: 89/89 | total elapsed 31.0 min
+[2026-12-02 22:20:04] START camel backward: target 89 flows
+[2026-12-02 22:20:33] DONE camel backward: 89/89 | total elapsed 31.6 min
+[2026-12-02 22:20:43] [28/30] dogs-jump: 66 frames, 65 flows expected per direction
+[2026-12-02 22:20:43] START dogs-jump forward: target 65 flows
+[2026-12-02 22:21:06] DONE dogs-jump forward: 65/65 | total elapsed 32.2 min
+[2026-12-02 22:21:16] START dogs-jump backward: target 65 flows
+[2026-12-02 22:21:38] DONE dogs-jump backward: 65/65 | total elapsed 32.7 min
+[2026-12-02 22:21:48] [29/30] drift-chicane: 52 frames, 51 flows expected per direction
+[2026-12-02 22:21:48] START drift-chicane forward: target 51 flows
+[2026-12-02 22:22:08] DONE drift-chicane forward: 51/51 | total elapsed 33.2 min
+[2026-12-02 22:22:18] START drift-chicane backward: target 51 flows
+[2026-12-02 22:22:38] DONE drift-chicane backward: 51/51 | total elapsed 33.7 min
+[2026-12-02 22:22:48] [30/30] loading: 50 frames, 49 flows expected per direction
+[2026-12-02 22:22:48] START loading forward: target 49 flows
+[2026-12-02 22:23:14] DONE loading forward: 49/49 | total elapsed 34.3 min
+[2026-12-02 22:23:24] START loading backward: target 49 flows
+[2026-12-02 22:23:42] DONE loading backward: 49/49 | total elapsed 34.8 min
+[2026-12-02 22:23:52] ============================================================
+[2026-12-02 22:23:52] ALL REQUESTED RAFT FLOWS COMPLETE in 34.9 minutes
+[2026-12-02 22:23:52] ============================================================
