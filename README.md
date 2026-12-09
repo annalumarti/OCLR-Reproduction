@@ -953,3 +953,15 @@ The original OCLR repository license and retained third-party license files are 
 External datasets, dataset-derived imagery, and pretrained model weights remain subject to their respective licenses and distribution terms.
 
 The repository should remain private until relevant redistribution permissions have been verified.
+
+## Dataset Attribution
+
+The qualitative comparisons contain selected DAVIS2017 video frames, DAVIS2017-motion annotations curated by the OCLR authors, and locally generated segmentation predictions.
+
+- DAVIS dataset: https://davischallenge.org/
+- DAVIS 2017 paper: https://arxiv.org/abs/1704.00675
+- DAVIS dataset license: https://creativecommons.org/licenses/by-nc/4.0/
+- OCLR research and curated annotations: https://github.com/jyxarthur/oclr_model
+- SegTrack v2: used for research evaluation.
+
+The qualitative figures were assembled for academic research and educational purposes. Original imagery and annotations remain subject to their respective rights and distribution terms. The software license does not override dataset licensing restrictions.
