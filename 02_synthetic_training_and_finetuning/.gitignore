@@ -1,0 +1,32 @@
+# Private datasets and model weights
+/datasets/
+/checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.flo
+
+# Local experimental outputs
+/runs/
+/new_runs/
+/results/visualizations/
+
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Environments and credentials
+.env
+.env.*
+.venv/
+venv/
+*.pem
+*.key
+
+# IDE and operating system files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

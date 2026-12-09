@@ -175,7 +175,7 @@ def save_vis_results(mask_m, mask_am, gt_res, dataset, category, filenames, save
 
 def find_recon_mask(mask, order):
     # Get modal masks from amodal masks and an order
-    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    device = mask.device
     b, t, c, h, w = mask.size()
     # c = order.size()
     recon_mask = torch.clone(mask)
@@ -188,7 +188,7 @@ def find_recon_mask(mask, order):
 
 def find_recon_factor(order_raw):
     # Obtain possibility of each order permutation based on predicted ordering
-    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    device = order_raw.device
     b, t, c = order_raw.size()
     order_raw_rel = order_raw.unsqueeze(3) - order_raw.unsqueeze(2) # b t c c
     tuidx = torch.triu_indices(c, c, 1).to(device)
@@ -200,7 +200,7 @@ def find_recon_factor(order_raw):
     
 def amodal_to_modal_soft(mask_am, order_raw):
     # Construction of modal masks from amodal masks and orders with soft thersholding (used for training)
-    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    device = mask_am.device
     perm_orders = list(permutations(range(mask_am.size()[2])))  # obtain all possible permutation order
     perm_orders = torch.tensor(perm_orders).long().to(device)
     # Reconstruct modal masks from amodal masks and **all** possible order permutations
@@ -280,7 +280,7 @@ def hungarian_iou(masks, gt):
 def hungarian_matcher(mask_am_raw, gt_am, varlist):
     # Hungarian matching of variable lists (varlist) based on **cross-entropy loss** between mask_am_raw and gt_am
     # Here, the input mask (mask_am_raw) requires a further sigmoid to constrain the range within [0, 1]
-    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    device = mask_am_raw.device
     b, t, c, h, w = mask_am_raw.size()
     maskam_match = torch.clone(mask_am_raw)
     maskam_match = maskam_match.sigmoid()
@@ -312,7 +312,7 @@ def hungarian_matcher(mask_am_raw, gt_am, varlist):
 def hungarian_matcher_iou(mask_am, gt_am, varlist):
     # Hungarian matching of variable lists (varlist) based on **IoUs** between mask_am_raw and gt_am
     # Here, the input mask (mask_am_raw) has the range within [0, 1] (no additional sigmoid required)
-    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    device = mask_am.device
     b, t, c, h, w = mask_am.size()
     maskam_match = torch.clone(mask_am)
     gt_am = einops.rearrange(gt_am, 'b t c h w -> (b t) c h w')
@@ -404,12 +404,12 @@ def criterion_order(order_raw, mask_am):
     
     # Below only check if there are overlaps between pairs of layers. 
     # An overlap would suggest that the channel on the front occludes the channel on the back. Otherwise, no order relationship can be judged.
-    device = 'cuda' if torch.cuda.is_available() else 'cpu'
+    device = order_raw.device
     b, t, c, h, w = mask_am.size()
     b, t, c = order_raw.size()
     
     if c == 1: # Order loss only work when there are multiple layers
-        return torch.tensor(0.)
+        return torch.tensor(0., device=device)
     else:
         mask_1 = mask_am.unsqueeze(2)  # b t 1 c h w
         mask_2 = mask_am.unsqueeze(3)  # b t c 1 h w

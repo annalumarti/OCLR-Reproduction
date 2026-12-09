@@ -1,15 +1,15 @@
 # Private datasets and model weights
-/datasets/
-/checkpoints/
+datasets/
+checkpoints/
 *.pth
 *.pt
 *.ckpt
 *.flo
 
 # Local experimental outputs
-/runs/
-/new_runs/
-/results/visualizations/
+runs/
+new_runs/
+**/results/visualizations/
 
 # Python temporary files
 __pycache__/
@@ -30,3 +30,8 @@ venv/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Additional group exclusions
+*.onnx
+*.safetensors
+.ipynb_checkpoints/
