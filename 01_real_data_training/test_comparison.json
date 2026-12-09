@@ -1,0 +1,70 @@
+{
+  "training_performed": false,
+  "test_evaluated": true,
+  "test_sequences": [
+    "dog",
+    "tuk-tuk",
+    "planes-water",
+    "night-race",
+    "kite-walk",
+    "scooter-gray",
+    "scooter-black",
+    "kid-football",
+    "dance-twirl",
+    "walking"
+  ],
+  "models": [
+    {
+      "model": "Real 20-video best",
+      "checkpoint_step": 1400,
+      "mean_test_iou": 0.4049240007593654,
+      "per_sequence_iou": {
+        "dog": 0.5963306995729606,
+        "tuk-tuk": 0.24345995081683336,
+        "planes-water": 0.11119706232688929,
+        "night-race": 0.0575452293434627,
+        "kite-walk": 0.3352002527564764,
+        "scooter-gray": 0.7787138168017069,
+        "scooter-black": 0.6844746803128442,
+        "kid-football": 0.2937301767661291,
+        "dance-twirl": 0.6783050921228196,
+        "walking": 0.2702830467735314
+      }
+    },
+    {
+      "model": "Real 50-video best",
+      "checkpoint_step": 12500,
+      "mean_test_iou": 0.5198823154458031,
+      "per_sequence_iou": {
+        "dog": 0.8085628141959508,
+        "tuk-tuk": 0.2857774121023841,
+        "planes-water": 0.12921023665388165,
+        "night-race": 0.17327340969258448,
+        "kite-walk": 0.687252401933074,
+        "scooter-gray": 0.8291479686896006,
+        "scooter-black": 0.8064723839593488,
+        "kid-football": 0.3675985029720537,
+        "dance-twirl": 0.7774875024954478,
+        "walking": 0.3340405217637049
+      }
+    },
+    {
+      "model": "Official synthetic",
+      "checkpoint_step": 220000,
+      "mean_test_iou": 0.5457636610052161,
+      "per_sequence_iou": {
+        "dog": 0.844233172138532,
+        "tuk-tuk": 0.2527367649442058,
+        "planes-water": 0.1548770163698416,
+        "night-race": 0.27321971114724874,
+        "kite-walk": 0.6707449080422521,
+        "scooter-gray": 0.8685869153340657,
+        "scooter-black": 0.7889084039732467,
+        "kid-football": 0.5129560774520916,
+        "dance-twirl": 0.794467666414049,
+        "walking": 0.2969059742366274
+      }
+    }
+  ],
+  "metric": "Native hard visible-mask Hungarian IoU; repeated frame observations averaged, then frames, then equal-video mean"
+}
