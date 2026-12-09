@@ -1,0 +1,30 @@
+{
+  "records": 225,
+  "first": {
+    "epoch": 1,
+    "target_epochs": 400,
+    "train_bce": 0.2058,
+    "syn_val_iou": 0.8219,
+    "train_seconds": 81.9,
+    "validation_seconds": 7.6
+  },
+  "best": {
+    "epoch": 88,
+    "target_epochs": 400,
+    "train_bce": 0.0094,
+    "syn_val_iou": 0.9179,
+    "train_seconds": 60.9,
+    "validation_seconds": 3.5
+  },
+  "last": {
+    "epoch": 225,
+    "target_epochs": 400,
+    "train_bce": 0.0047,
+    "syn_val_iou": 0.9065,
+    "train_seconds": 58.6,
+    "validation_seconds": 3.3
+  },
+  "mean_last_20_syn_val_iou": 0.906035,
+  "logged_training_seconds": 13450.3,
+  "logged_validation_seconds": 863.3
+}
