@@ -1,1 +1,5 @@
+Prior Run Results
 
+davis16_pilot: CNN Epoch 88 evaluation on DAVIS2016
+davis16_pilot_last: CNN Epoch 225 evaluation on DAVIS2016
+syn_val_pilot_comparison: OCLR Evaluation on Syn-Val as starting point
