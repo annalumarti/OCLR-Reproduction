@@ -18,7 +18,7 @@ class BTNTransformerEnc(nn.Module):
         btn = self.encoder_positime(btn, t, (h, w))  # Position embedding.
         btn = einops.rearrange(btn, 'b t h w c -> b (t h w) c')
         if masked:
-            mask = attn_mask(t, (h, w))
+            mask = attn_mask(t, (h, w), device=btn.device)
             btn = self.transformer_encoder(btn, mask)
         else:
             btn = self.transformer_encoder(btn)
@@ -30,7 +30,6 @@ class BTNTransformerEnc(nn.Module):
 class BTNTransformerDec(nn.Module):
     def __init__(self, btn_features, num_layers, num_heads, num_query):
         super(BTNTransformerDec, self).__init__()
-        self.device = 'cuda' if torch.cuda.is_available() else 'cpu'
         self.transformer_decoder = TransDecoder(btn_features, num_layers, num_heads, dim_feedforward = 512)
         self.encoder_time = SoftTimeEmbed(btn_features)
         self.motion_embed = nn.Embedding(num_query, btn_features)
@@ -39,9 +38,9 @@ class BTNTransformerDec(nn.Module):
     def forward(self, btn):
         # b t h w c
         b, t, h, w, c = btn.size()
-        btn = einops.rearrange(btn, 'b t h w c -> b (t h w) c')  # Flatten spacetime dimensions. #to: b (t h w) c 
-        embed = self.motion_embed(torch.arange(0, self.num_query).expand(b, self.num_query).to(self.device)) #to: b q c 
-        embed = embed.unsqueeze(2).repeat(1, 1, t, 1) #to: b q t c 
+        btn = einops.rearrange(btn, 'b t h w c -> b (t h w) c')  # Flatten spacetime dimensions. #to: b (t h w) c
+        embed = self.motion_embed(torch.arange(0, self.num_query, device=btn.device).expand(b, self.num_query)) #to: b q c
+        embed = embed.unsqueeze(2).repeat(1, 1, t, 1) #to: b q t c
         embed = self.encoder_time(embed, t) #to: b q t c
         embed = einops.rearrange(embed, 'b q t c -> b (q t) c')
         btn = self.transformer_decoder(embed, btn)
@@ -59,7 +58,7 @@ class AttnMap(nn.Module):
         btn_enc = einops.rearrange(btn_enc, 'b t h w (g c) -> (b g) t h w c', g = self.heads)
         btn_dec = einops.rearrange(btn_dec, 'b (q t) (g c) -> (b g) q t c', t = t, g = self.heads)
         btn_out = btn_dec[:, :, :, None, None, :] * btn_enc[:, None, :, :, :, :]
-        btn_out = torch.sum(btn_out, 5) # to: (b g) q t h w 
+        btn_out = torch.sum(btn_out, 5) # to: (b g) q t h w
         btn_out = einops.rearrange(btn_out, '(b g) q t h w -> b (t h w) (q g)', g = self.heads)
         btn_out = self.mlp(btn_out)
         btn_out = einops.rearrange(btn_out, 'b (t h w) c -> b t h w c', t = t, h = h, w = w)
@@ -76,17 +75,16 @@ class OrderingHead(nn.Module):
     def forward(self, btn_dec):
         btn_dec = einops.rearrange(btn_dec, 'b (q t) c -> (b q) t c', q = self.num_query)
         btn_order = torch.max(btn_dec, 1)[0] # to: (b q) c, maxpooling one key frame
-        btn_order = self.mlp(btn_order) 
+        btn_order = self.mlp(btn_order)
         btn_order = einops.rearrange(btn_order, '(b q) c -> b q c', q = self.num_query)
         return btn_order.squeeze(2)
 
 class OCLR(nn.Module):
     def __init__(self, in_channels, out_channels, unet_features = 32, num_layers = 3, num_heads = 8, num_query = 3):
         super(OCLR, self).__init__()
-        btn_features = unet_features * (2 ** 4) 
+        btn_features = unet_features * (2 ** 4)
         self.num_query = num_query
         self.encoder = UNet_encoder(in_channels, unet_features)
-        self.device = 'cuda' if torch.cuda.is_available() else 'cpu'
         self.transformer_enc = BTNTransformerEnc(btn_features, num_layers, num_heads)
         self.transformer_dec = BTNTransformerDec(btn_features, num_layers, num_heads, num_query)
         self.heatmap = AttnMap(btn_features, num_heads, num_query)
@@ -98,7 +96,7 @@ class OCLR(nn.Module):
         # Output segmentation dim: b t c h w
         # Output ordering dim: b t c
         # Notations: batch_size:b; number_of_frames:t; channel_size:c; height:h; width:w; number_of_queries:q
-        
+
         b, t = flow.size()[0:2]
         flow = einops.rearrange(flow, 'b t c h w -> (b t) c h w')
         enc1, enc2, enc3, enc4, btn = self.encoder(flow) # btn dim: (b t) c h w
@@ -109,10 +107,9 @@ class OCLR(nn.Module):
         btn_out = einops.rearrange(btn_out, 'b t h w c -> (b t) c h w')
         out_am = self.decoder_am(enc1, enc2, enc3, enc4, btn_out)
         out_am =  einops.rearrange(out_am, '(b t) c h w -> b t c h w', b = b)
-        
+
         out_order = self.classhead(btn_dec)
         b, t, c, _, _ = out_am.size()
         out_order = out_order[:, None].expand(b, t, c) # to: b t c, which copies the same global ordering for all frames.
-        
+
         return out_am, out_order
-            
