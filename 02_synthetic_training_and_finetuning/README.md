@@ -12,7 +12,7 @@ The final Synthetic-300 model was trained from scratch using only 300 synthetic 
 
 ## Key Results
 
-Using approximately 7.5% of the original reported synthetic training dataset size and 9.09% of the official checkpoint's training update count, the final Synthetic-300 model achieved:
+Using approximately 6.51% of the original reported synthetic training dataset size and 9.09% of the official checkpoint's training update count, the final Synthetic-300 model achieved:
 
 - 61.68% synthetic validation modal IoU.
 - 62.46% synthetic validation amodal IoU.
@@ -362,14 +362,14 @@ Additional controlled experiments would be required to isolate whether dataset d
 
 ## Resource-Constrained Comparison
 
-The original OCLR research reports approximately 4,000 synthetic training sequences.
+The original OCLR paper, supplementary Table 5, reports 4,608 Syn-Train sequences and 384 Syn-Val sequences ([paper](https://arxiv.org/abs/2207.02206)). Each training sequence contains 30 frames.
 
 The downloaded official pretrained checkpoint records 220,000 training iterations.
 
 | Resource | Original OCLR reference | Synthetic-300 |
 |---|---:|---:|
-| Synthetic training sequences | Approximately 4,000 | 300 |
-| Synthetic training frames | Approximately 120,000 | 9,000 |
+| Synthetic training sequences | 4,608 | 300 |
+| Synthetic training frames | 138,240 | 9,000 |
 | Training update budget | 220,000 | 20,000 |
 | Model parameters | 20,660,932 | 20,660,932 |
 
@@ -377,7 +377,7 @@ The downloaded official pretrained checkpoint records 220,000 training iteration
 
 | Metric | Synthetic-300 relative to official reference |
 |---|---:|
-| Reported training dataset size | Approximately 7.50% |
+| Reported training dataset size | 6.51% |
 | Training update budget | 9.09% |
 | Locally reproduced DAVIS performance | 79.36% |
 | Locally reproduced SegTrack performance | 96.13% |
@@ -905,7 +905,7 @@ This investigation demonstrates that the original OCLR architecture can learn me
 
 Increasing the training budget from 3,000 to 20,000 updates improved synthetic modal validation IoU by 14.13 percentage points, DAVIS2017-motion performance by 5.56 percentage points, and SegTrack performance by 4.61 percentage points.
 
-The final model achieved approximately 96.13% of the locally reproduced official SegTrack performance using approximately 7.5% of the original reported synthetic training dataset size and 9.09% of the official checkpoint's training updates.
+The final model achieved approximately 96.13% of the locally reproduced official SegTrack performance using approximately 6.51% of the original reported synthetic training dataset size and 9.09% of the official checkpoint's training updates.
 
 However, a substantial performance gap remains on DAVIS2017-motion and synthetic validation.
 

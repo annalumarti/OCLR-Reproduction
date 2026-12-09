@@ -44,11 +44,11 @@ if torch.cuda.is_available():
 # Project paths
 # ============================================================
 
-from project_paths import REPO_DIR, PROJECT_DIR, SYN_ROOT, SYN_TRAIN_ROOT, SYN_VAL_ROOT, RUN_DIR, MANIFEST_DIR
+from project_paths import REPO_DIR, PROJECT_DIR, SYN_ROOT, SYN_TRAIN_ROOT, SYN_VAL_ROOT, RUN_DIR, MANIFEST_DIR, CHECKPOINT_DIR as BASE_CHECKPOINT_DIR
 
 TRAIN_ROOT = SYN_TRAIN_ROOT
 VAL_ROOT = SYN_VAL_ROOT
-CHECKPOINT_DIR = REPO_DIR / "checkpoints" / "synthetic_subset_from_scratch"
+CHECKPOINT_DIR = BASE_CHECKPOINT_DIR / "synthetic_subset_from_scratch"
 
 TRAIN_MANIFEST = (
     MANIFEST_DIR

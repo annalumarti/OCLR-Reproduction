@@ -1,227 +1,57 @@
-# OCLR: Reproduction and Experimental Investigation
+# Refining Video Segmentation Models for Real-World Applications
 
+ECE4990.01 | Ryan Lui, Annalucia Martinez, Muhammad Haiman Azwan
 
+This academic project investigates training strategies, resource-constrained synthetic learning, and architectural simplification for moving-object segmentation using the flow-only Object-Centric Layered Representation (OCLR) model.
 
-## Overview
+## Experimental studies
 
-
-
-This project investigates Object-Centric Layered Representation (OCLR) for moving object segmentation, originally introduced at NeurIPS 2022.
-
-
-
-The project explores three complementary experimental approaches to investigate training strategies, resource-constrained learning, architectural modifications, and real-world generalization.
-
-
-
-## Original Research
-
-
-
-**Segmenting Moving Objects via an Object-Centric Layered Representation**
-
-
-
-Junyu Xie, Weidi Xie, Andrew Zisserman
-
-
-
-Visual Geometry Group, University of Oxford
-
-
-
-NeurIPS 2022
-
-
-
-- [Original Repository](https://github.com/jyxarthur/oclr_model)
-
-- [Research Paper](https://arxiv.org/abs/2207.02206)
-
-- [Project Page](https://www.robots.ox.ac.uk/~vgg/research/oclr/)
-
-
-
-## Experimental Studies
-
-
-
-| Study | Investigation | Implementation |
-
+| Study | Investigation | Implementation and instructions |
 |---|---|---|
+| 1 | Real-data training and adaptation | [Real-data training](01_real_data_training/README.md) |
+| 2 | Reduced-budget synthetic training and real-data fine-tuning | [Synthetic training and fine-tuning](02_synthetic_training_and_finetuning/README.md) |
+| 3 | Framewise foreground CNN | [Modified architecture](03_modified_architecture/README.md) |
 
-| Study 1 | Real-data training | [Real-data training](01_real_data_training/) |
+### Main findings
 
-| Study 2 | Synthetic-data training and real-world fine-tuning | [Synthetic training and fine-tuning](02_synthetic_training_and_finetuning/) |
+- **Study 1:** Real20 and Real50 achieved 40.49% and 51.99% visible-instance IoU on the same ten reserved videos, versus 54.58% for released OCLR. Both training data size and update budget changed.
+- **Study 2:** Full OCLR trained from scratch on 300 balanced synthetic sequences (6.51% of the published 4,608-sequence Syn-Train split), with a 20,000-update budget, achieved 45.51% on DAVIS2017-motion and 61.34% on SegTrack v2, versus local official baselines of 57.34% and 63.81%. The selected checkpoint was at update 18,750. Fine-tuning did not improve validation IoU under the tested configurations.
+- **Study 3:** The framewise CNN achieved 59.94% foreground IoU versus 65.14% for released OCLR on a ten-video DAVIS 2016 pilot. It processed cached flow at 41.3 versus 8.6 frames/s on CPU, sacrificing separate object masks and depth ordering. The speed comparison excludes optical-flow estimation.
 
-| Study 3 | Modified OCLR architecture | [Modified architecture](03_modified_architecture/) |
+These are reported experimental results, not a common benchmark across all three studies. Dataset membership, evaluation protocols and output tasks differ. Training-update ratios are not direct measurements of compute savings.
 
-
-
-### Study 1: Real-Data Training
-
-
-
-Investigation of OCLR training using real-world video sequences and segmentation annotations.
-
-
-
-Detailed methodology, implementation, and experimental results will be provided in the corresponding study directory.
-
-
-
-### Study 2: Synthetic Training and Fine-Tuning
-
-
-
-Investigation of resource-constrained synthetic training, real-world fine-tuning, training-budget scaling, and cross-dataset generalization using the original OCLR architecture.
-
-
-
-The study includes training from scratch using 300 synthetic video sequences, progressively extended training budgets of 3,000, 10,000, and 20,000 updates, and evaluation against the official pretrained model.
-
-
-
-[Complete study documentation](02_synthetic_training_and_finetuning/README.md)
-
-
-
-### Study 3: Modified Architecture
-
-
-
-Investigation of architectural modifications to the original OCLR implementation.
-
-
-
-Detailed methodology, implementation, and experimental results will be provided in the corresponding study directory.
-
-
-
-## Repository Organization
-
-
-
-Each experimental study is maintained in a separate directory to preserve its implementation, dependencies, configurations, and reproduction workflow.
-
-
-
-The final repository is intended to provide study-specific:
-
-
-
-- Source code.
-
-- Installation requirements.
-
-- Dataset preparation instructions.
-
-- Training and evaluation commands.
-
-- Experimental configurations.
-
-- Numerical results.
-
-- Reproduction instructions.
-
-
-
-## Getting Started
-
-
-
-Clone this repository:
-
-
+## Getting started
 
 ```bash
-
 git clone https://github.com/annalumarti/OCLR-Reproduction.git
-
 cd OCLR-Reproduction
-
 ```
 
+Access to this repository requires appropriate GitHub permissions if it is private. Choose the study directory and follow its README. Use separate Python environments where dependencies differ.
 
+- Study 1 uses Google Colab notebooks and external Google Drive resources. Configure the notebook paths and obtain the datasets, flow caches and checkpoints before execution.
+- Study 2 provides Python scripts, fixed subset manifests, archived histories, numerical results and figures. Follow its environment and dataset setup instructions. See [verification records](02_synthetic_training_and_finetuning/REPRODUCIBILITY.md).
+- Study 3 provides CNN scripts, Colab notebooks, flow preparation instructions and evaluation commands. Follow its setup and checkpoint instructions.
 
-Navigate to the directory corresponding to the experimental study of interest.
+Datasets, optical flows and trained weights are not bundled with this source repository. Obtain them separately according to the study documentation and applicable distribution terms. Full end-to-end reproduction from a fresh environment has not been independently established for all three studies.
 
+### Regenerate Study 2 quantitative figures
 
-
-For example:
-
-
+After installing the plotting dependencies (NumPy, pandas and Matplotlib), run:
 
 ```bash
-
 cd 02_synthetic_training_and_finetuning
-
+python generate_final_figures.py
 ```
 
+The script uses archived numerical records; no GPU, dataset or checkpoint is required for this step.
 
+## Original research and attribution
 
-Follow the README and installation instructions inside that directory.
+This project builds on **Segmenting Moving Objects via an Object-Centric Layered Representation**, Junyu Xie, Weidi Xie and Andrew Zisserman, NeurIPS 2022.
 
+- [Original implementation](https://github.com/jyxarthur/oclr_model)
+- [Research paper and supplementary material](https://arxiv.org/abs/2207.02206)
+- [Project page](https://www.robots.ox.ac.uk/~vgg/research/oclr/)
 
-
-Separate Python environments are recommended when the experimental implementations require different dependencies.
-
-
-
-Datasets, optical flows, and model weights must be obtained separately according to the instructions provided by each study.
-
-
-
-## Reproducibility
-
-
-
-Each study maintains its own implementation to minimize conflicts between different architectures, dataset configurations, dependencies, and experimental workflows.
-
-
-
-The repository is currently undergoing group integration and reproducibility verification.
-
-
-
-Successful execution of all three studies will be verified following integration of the remaining implementations.
-
-
-
-## Research Integrity
-
-
-
-The original OCLR architecture and research contributions belong to the original authors.
-
-
-
-This project investigates additional training strategies, experimental configurations, and architectural approaches for academic research.
-
-
-
-Study-specific results, evaluation methodologies, and experimental limitations are documented within their respective directories.
-
-
-
-Results obtained using different evaluation configurations should not be interpreted as directly comparable without appropriate qualification.
-
-
-
-## Licensing
-
-
-
-The original software licenses and relevant third-party notices are preserved within the experimental study directories.
-
-
-
-External datasets, pretrained model weights, and dataset-derived imagery remain subject to their respective licenses and distribution terms.
-
-
-
-## Acknowledgments
-
-
-
-This project builds upon the original OCLR research by Junyu Xie, Weidi Xie, and Andrew Zisserman, together with the associated open-source research tools and datasets.
+The original architecture and research contributions belong to the original authors. Study-specific changes, results and limitations are described in their corresponding directories. Upstream software licenses and third-party notices are retained where applicable. External datasets, checkpoints and dataset-derived imagery remain subject to their respective terms.
