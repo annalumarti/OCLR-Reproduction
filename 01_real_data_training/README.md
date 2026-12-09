@@ -10,7 +10,6 @@ The experiments explore how training data size and training duration affect moti
 
 The study explores the following experiments:
 
-- **Real5:** Initial training using 5 real video sequences.
 - **Real20:** Expanded training using 20 real video sequences.
 - **Real50:** Further expanded training using 50 real video sequences.
 - **Synthetic-to-Real Fine-Tuning:** Investigates adapting the official synthetic-pretrained OCLR model using real video data.
