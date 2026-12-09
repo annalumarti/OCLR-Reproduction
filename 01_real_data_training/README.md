@@ -1,4 +1,4 @@
-# Study 1: Real-Data Training
+Real-Data Training
 
 ## Overview
 
