@@ -12,7 +12,7 @@ This notebook runs a 2,000-step OCLR training experiment with a GPU-enabled Goog
 
 ## Usage
 
-1. Open `muhammedOCLR_2000_Steps.ipynb` in Google Colab.
+1. Open `OCLR_2000_Steps.ipynb` in Google Colab.
 2. Select a GPU runtime.
 3. Run the cells in order and authorize Google Drive when prompted.
 
