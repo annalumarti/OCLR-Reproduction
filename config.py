@@ -153,10 +153,10 @@ def setup_dataset(args):
 
     elif dataset == 'Segtrack':
 
-        val_basepath = '/path/to/SegTrackv2/'
+        val_basepath = str(DATA_ROOT / 'SegTrackv2_OCLR')
         val_img_dir = val_basepath + '/JPEGImages'
         val_gt_dir = val_basepath + '/Annotations'
-        val_flow_dir = os.path.join(data_root, 'Flows_gap1')
+        val_flow_dir = os.path.join(val_basepath, 'Flows_gap1')
 
         val_seq = [
             'drift', 'birdfall', 'girl', 'cheetah',
@@ -169,7 +169,7 @@ def setup_dataset(args):
             val_flow_dir, val_img_dir, val_gt_dir
         ]
 
-        trn_basepath = '/scratch/shared/beegfs/jyx/SegTrackv2'
+        trn_basepath = val_basepath
         trn_seq = None
         trn_data_dir = val_data_dir
 

@@ -1,0 +1,5 @@
+model,training_budget,selected_step,synthetic_train_sequences,synthetic_modal_iou,synthetic_amodal_iou,davis17m_iou,segtrack_iou
+Official OCLR,220000,220000,4000,85.4940,84.3597,57.34,63.81
+Synthetic-300 (3K),3000,2750,300,47.55,57.50,39.95,56.73
+Synthetic-300 (10K),10000,9250,300,57.287974,62.418992,45.099,60.657
+Synthetic-300 (20K),20000,18750,300,61.675604,62.455941,45.506,61.343
