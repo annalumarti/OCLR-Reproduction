@@ -34,7 +34,7 @@ python prepare_flow.py --upstream upstream --root DAVIS --davis --sequences davi
 
 `prepare_flow.py` uses the pinned RAFT code and weights from the upstream checkout. It estimates both adjacent-frame directions at 480 pixels high with 20 iterations, then resizes and rescales the vectors to 128 × 224. The loader expects `Flows_gap1/<sequence>/<frame>.flo` and `Flows_gap-1/<sequence>/<frame>.flo` within each evaluation root.
 
-For the paper's training inputs, obtain the original forward and backward flow cache from the project team, or use the team's original Colab ZIP. Convert the original fields only if the cache is still at its source resolution. If that cache is unavailable, the second command regenerates fields for the exact training split. Regenerated fields can differ because the original RAFT estimation settings for the received training files were undocumented.
+For the paper's training inputs, obtain the original forward and backward flow cache from experiment 2 from the project team. Convert the original fields only if the cache is still at its source resolution. If that cache is unavailable, the second command regenerates fields for the exact training split.
 
 ```sh
 python convert_flow.py --source raw-flows --out compact-train
@@ -47,6 +47,10 @@ python prepare_flow.py --upstream upstream --root Syn-train --sequences train300
 ```sh
 python package_colab_training.py --flows compact-train
 ```
+Zip and save the following folders and files to Google Drive under the name oclr_colab_train300.zip:
+Folders: data, models, Syn-train, Syn-val
+Scripts: foreground.py, foreground_data.py, utils.py
+Text files from data preparation: train300.txt, val_subset.txt
 
 Use `--flows Syn-train` for regenerated training fields. Upload `oclr_colab_train300.zip` to My Drive and run `oclr_colab_train300.ipynb` in a T4 GPU runtime. The run uses 225 epochs, batch size 8, width 16, Adam at 0.001 and seed 0. It saves `best.pt`, `last.pt`, a training log and alternating resume checkpoints under My Drive. The archive used for the paper was about 4.4 GiB. Colab stages both the archive and its extracted contents. Download `best.pt` and `last.pt` to this folder for evaluation.
 
